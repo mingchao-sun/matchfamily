@@ -34,8 +34,8 @@ sensobsClass <- R6::R6Class(
             null <- if (type == "smd") 0 else 1
             near <- if (r$ci_includes_null) NA_real_ else if (est > null) lo else hi
             ev$addRow(rowKey = 1, values = list(item = "Estimate", value = est, rr = r$rr, e = r$e_point))
-            ev$addRow(rowKey = 2, values = list(item = "Confidence limit closest to the null", value = if (is.na(near)) NaN else near,
-                                                rr = if (is.na(near)) NaN else mf_to_rr(near, type), e = r$e_ci))
+            ev$addRow(rowKey = 2, values = nonan(list(item = "Confidence limit closest to the null", value = if (is.na(near)) NaN else near,
+                                                rr = if (is.na(near)) NaN else mf_to_rr(near, type), e = r$e_ci)))
             conv <- if (type == "smd") "A standardised mean difference d is converted to a risk ratio by exp(0.91 d), an approximation that holds best for common outcomes. "
                     else if (type %in% c("or_common", "hr_common")) "The ratio is converted to an approximate risk ratio for a common outcome. " else ""
             ev$setNote("e", paste0("The E-value is the smallest association, on the risk-ratio scale, that an unmeasured confounder would need with both the treatment and the outcome (beyond the measured covariates) to explain the estimate away. ",

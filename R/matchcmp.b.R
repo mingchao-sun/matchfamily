@@ -32,8 +32,8 @@ matchcmpClass <- R6::R6Class(
                         next
                     }
                     z <- r$effect / r$se
-                    tb$addRow(rowKey = k, values = list(estimand = elab[[e]], method = labs[[r$method]], estimate = r$effect, se = r$se, p = 2 * stats::pnorm(-abs(z)),
-                                                        lo = r$effect - crit * r$se, hi = r$effect + crit * r$se, smd = r$smd_max, above = r$above))
+                    tb$addRow(rowKey = k, values = nonan(list(estimand = elab[[e]], method = labs[[r$method]], estimate = r$effect, se = r$se, p = 2 * stats::pnorm(-abs(z)),
+                                                        lo = r$effect - crit * r$se, hi = r$effect + crit * r$se, smd = r$smd_max, above = r$above)))
                     plotdf <- rbind(plotdf, data.frame(estimand = elab[[e]], method = labs[[r$method]], est = r$effect, lo = r$effect - crit * r$se, hi = r$effect + crit * r$se,
                                                        stringsAsFactors = FALSE))
                     if (!is.null(r$dropped) && r$dropped > 0) notes <- c(notes, sprintf("%s, matching: %d unit(s) without a valid match were left out.", elab[[e]], r$dropped))

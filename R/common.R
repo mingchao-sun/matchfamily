@@ -23,3 +23,6 @@ mf_trimmed <- function(pp, link, rule, lo, hi) {
     out$cl <- if (!is.null(pp$cl)) pp$cl[keep] else NULL
     list(pp = out, ps_all = ps0, keep = keep, n_trim = c(treated = sum(!keep & pp$d == 1), control = sum(!keep & pp$d == 0)))
 }
+
+# Drop the missing (NA or NaN) numeric entries of a row so that jamovi shows the empty cell (a dot) instead of the text "NaN".
+nonan <- function(v) v[!vapply(v, function(x) length(x) == 1L && is.numeric(x) && is.na(x), logical(1))]
