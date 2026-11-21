@@ -75,7 +75,7 @@ nnmatchClass <- R6::R6Class(
             if (pp$n_drop > 0) notes <- c(notes, sprintf("%d observation(s) with missing values were dropped.", pp$n_drop))
             if (opts$metric == "maha" && ncol(Xm) > 10)
                 notes <- c(notes, "With many covariates the nearest neighbours are far away and matching is biased; consider the bias adjustment.")
-            self$results$notes$setContent(if (length(notes)) paste0("<p>", paste(notes, collapse = " "), "</p>") else "")
+            self$results$notes$setContent(if (length(notes)) paste0("<p>", paste(notes, collapse = " "), "</p>") else "<p></p>")
         }
     )
 )

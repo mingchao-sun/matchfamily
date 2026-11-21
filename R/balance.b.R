@@ -70,7 +70,7 @@ balanceClass <- R6::R6Class(
                 notes <- c(notes, "The effective sample size of a group fell below half its size: a few units carry much of the weight.")
             if (pp$n_drop > 0) notes <- c(notes, sprintf("%d observation(s) with missing values were dropped.", pp$n_drop))
             if (any(is.na(b$raw$smd))) notes <- c(notes, "A variable has no variation in the reference group, its standardised difference is not defined.")
-            self$results$notes$setContent(if (length(notes)) paste0("<p>", paste(notes, collapse = " "), "</p>") else "")
+            self$results$notes$setContent(if (length(notes)) paste0("<p>", paste(notes, collapse = " "), "</p>") else "<p></p>")
             if (isTRUE(opts$plot))
                 self$results$lovePlot$setState(list(raw = b$raw, adj = b$adj, thr = thr))
         },

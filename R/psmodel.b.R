@@ -48,7 +48,7 @@ psmodelClass <- R6::R6Class(
             if (pp$n_drop > 0) notes <- c(notes, sprintf("%d observation(s) with missing values were dropped.", pp$n_drop))
             if (a >= b) notes <- c(notes, "The two groups have no common support: there is no overlap in the estimated propensity score.")
             else if ((out_t + out_c) / length(d) > 0.2) notes <- c(notes, "More than 20% of the observations lie outside the common support; overlap is poor and estimates will rely on extrapolation.")
-            self$results$notes$setContent(if (length(notes)) paste0("<p>", paste(notes, collapse = " "), "</p>") else "")
+            self$results$notes$setContent(if (length(notes)) paste0("<p>", paste(notes, collapse = " "), "</p>") else "<p></p>")
             if (isTRUE(opts$plot))
                 self$results$psPlot$setState(list(p = p, d = d, a = a, b = b, trim = opts$trim, lo = opts$trimLo, hi = opts$trimHi))
         },

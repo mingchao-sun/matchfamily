@@ -41,7 +41,7 @@ matchcmpClass <- R6::R6Class(
             }
             tb$setNote("e", "The unadjusted difference does not depend on the estimand. Balance columns are measured after the weighting or matching of each method; regression-based estimators (RA, AIPW, IPWRA) do not reweight the sample and have none. Normal-based intervals.")
             if (pp$n_drop > 0) notes <- c(notes, sprintf("%d observation(s) with missing values were dropped.", pp$n_drop))
-            self$results$notes$setContent(if (length(notes)) paste0("<p>", paste(notes, collapse = " "), "</p>") else "")
+            self$results$notes$setContent(if (length(notes)) paste0("<p>", paste(notes, collapse = " "), "</p>") else "<p></p>")
             if (isTRUE(opts$plot) && !is.null(plotdf)) self$results$forest$setState(plotdf)
         },
 

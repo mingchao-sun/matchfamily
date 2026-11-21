@@ -67,7 +67,7 @@ sensobsClass <- R6::R6Class(
                 if (m$n_dropped > 0) notes <- c(notes, sprintf("%d treated unit(s) had no valid match.", m$n_dropped))
                 notes <- c(notes, "The matched pairs use the ATT with replacement; a control used by several treated units appears in several pairs, which the bounds do not account for.")
             }
-            self$results$notes$setContent(if (length(notes)) paste0("<p>", paste(notes, collapse = " "), "</p>") else "")
+            self$results$notes$setContent(if (length(notes)) paste0("<p>", paste(notes, collapse = " "), "</p>") else "<p></p>")
         },
 
         .plotRos = function(image, ggtheme, theme, ...) {

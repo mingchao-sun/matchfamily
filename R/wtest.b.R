@@ -63,7 +63,7 @@ wtestClass <- R6::R6Class(
             if (identical(opts$link, "cbps")) notes <- c(notes, "CBPS: the propensity score solves the balancing conditions for each estimand (exactly identified), so the weighted covariate means of the groups match exactly; the standard errors use those conditions in place of the likelihood score.")
             if (pp$n_drop > 0) notes <- c(notes, sprintf("%d observation(s) with missing values were dropped.", pp$n_drop))
             if (opts$trim != "none") notes <- c(notes, sprintf("Trimmed by the propensity score: %d treated and %d control observation(s) removed.", tr$n_trim[["treated"]], tr$n_trim[["control"]]))
-            self$results$notes$setContent(if (length(notes)) paste0("<p>", paste(notes, collapse = " "), "</p>") else "")
+            self$results$notes$setContent(if (length(notes)) paste0("<p>", paste(notes, collapse = " "), "</p>") else "<p></p>")
         }
     )
 )

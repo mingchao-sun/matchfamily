@@ -67,7 +67,7 @@ ebalClass <- R6::R6Class(
             if (isTRUE(opts$showBalance))
                 bt$setNote("b", "Standardised difference = difference in means divided by the standard deviation of the target group (pooled for the ATE) in the unadjusted sample.")
             if (pp$n_drop > 0) notes <- c(notes, sprintf("%d observation(s) with missing values were dropped.", pp$n_drop))
-            self$results$notes$setContent(if (length(notes)) paste0("<p>", paste(notes, collapse = " "), "</p>") else "")
+            self$results$notes$setContent(if (length(notes)) paste0("<p>", paste(notes, collapse = " "), "</p>") else "<p></p>")
         }
     )
 )
