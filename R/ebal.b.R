@@ -6,10 +6,11 @@ ebalClass <- R6::R6Class(
     private = list(
 
         .run = function() {
+            mt_tr_set(self)
             opts <- self$options
             mf_show_text(self$results, opts, "ebal")
             if (is.null(opts$outcome) || is.null(opts$treat) || length(opts$covs) == 0) {
-                self$results$notes$setContent("<p>Select an outcome, a binary treatment and at least one covariate.</p>")
+                self$results$notes$setContent(xl("<p>Select an outcome, a binary treatment and at least one covariate.</p>"))
                 return()
             }
             pp <- mf_guard(mf_prepare(self$data, opts$treat, opts$covs, outcome = opts$outcome, weights = opts$weights, cluster = opts$cluster))
@@ -29,7 +30,7 @@ ebalClass <- R6::R6Class(
                     if (length(ests) == 1) jmvcore::reject(r)
                     nfail <- nfail + 1
                     tb$addRow(rowKey = i, values = list(method = elab[[e]]))
-                    notes <- c(notes, sprintf("%s could not be computed: %s", elab[[e]], r))
+                    notes <- c(notes, sprintf(xl("%s could not be computed: %s"), elab[[e]], r))
                     next
                 }
                 nfeat <- r$n_features
@@ -55,18 +56,18 @@ ebalClass <- R6::R6Class(
                     }
                 }
                 ess <- c(mf_ess(r$weights[d == 1]), mf_ess(r$weights[d == 0])); n_g <- c(sum(d == 1), sum(d == 0))
-                if (any(ess < 0.5 * n_g)) notes <- c(notes, sprintf("%s: the effective sample size of a group is below half its size, a few units carry much of the weight.", elab[[e]]))
-                if (r$imbalance > 1e-6) notes <- c(notes, sprintf("%s: the balance conditions are not met to full precision (%s).", elab[[e]], format(r$imbalance, digits = 2)))
-                if (r$moment_check > 1e-6 * max(1, stats::sd(pp$y))) notes <- c(notes, sprintf("%s: the estimating equations are not solved to full precision (%s).", elab[[e]], format(r$moment_check, digits = 2)))
+                if (any(ess < 0.5 * n_g)) notes <- c(notes, sprintf(xl("%s: the effective sample size of a group is below half its size, a few units carry much of the weight."), elab[[e]]))
+                if (r$imbalance > 1e-6) notes <- c(notes, sprintf(xl("%s: the balance conditions are not met to full precision (%s)."), elab[[e]], format(r$imbalance, digits = 2)))
+                if (r$moment_check > 1e-6 * max(1, stats::sd(pp$y))) notes <- c(notes, sprintf(xl("%s: the estimating equations are not solved to full precision (%s)."), elab[[e]], format(r$moment_check, digits = 2)))
             }
             if (nfail == length(ests)) jmvcore::reject(paste(notes, collapse = " "))
-            tb$setNote("e", sprintf("Weighted difference in means after balancing %d moment(s) of the covariates (%s balancing conditions). Standard errors are M-estimation (sandwich) standard errors that include the estimation of the balancing weights%s. Normal-based intervals.",
-                                    mom, if (is.na(nfeat)) "-" else as.character(nfeat), if (is.null(pp$cl)) "" else ", clustered"))
+            tb$setNote("e", sprintf(xl("Weighted difference in means after balancing %d moment(s) of the covariates (%s balancing conditions). Standard errors are M-estimation (sandwich) standard errors that include the estimation of the balancing weights%s. Normal-based intervals."),
+                                    mom, if (is.na(nfeat)) "-" else as.character(nfeat), if (is.null(pp$cl)) "" else xl(", clustered")))
             if (isTRUE(opts$showWeights))
-                wt$setNote("w", "Weights for each estimand; the group that is not reweighted keeps its sampling weights (1 without them). Weights are scaled to sum to the group size.")
+                wt$setNote("w", xl("Weights for each estimand; the group that is not reweighted keeps its sampling weights (1 without them). Weights are scaled to sum to the group size."))
             if (isTRUE(opts$showBalance))
-                bt$setNote("b", "Standardised difference = difference in means divided by the standard deviation of the target group (pooled for the ATE) in the unadjusted sample.")
-            if (pp$n_drop > 0) notes <- c(notes, sprintf("%d observation(s) with missing values were dropped.", pp$n_drop))
+                bt$setNote("b", xl("Standardised difference = difference in means divided by the standard deviation of the target group (pooled for the ATE) in the unadjusted sample."))
+            if (pp$n_drop > 0) notes <- c(notes, sprintf(xl("%d observation(s) with missing values were dropped."), pp$n_drop))
             self$results$notes$setContent(if (length(notes)) paste0("<p>", paste(notes, collapse = " "), "</p>") else "<p></p>")
         }
     )

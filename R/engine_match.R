@@ -1,3 +1,4 @@
+if (!exists("xl", mode = "function")) xl <- function(text) text   # translator; defined in common.R inside the module
 # Nearest-neighbour matching with replacement (Abadie and Imbens 2006, 2011), as in Stata's teffects nnmatch:
 # k nearest neighbours with all ties included, optional exact matching, caliper and bias adjustment, and the Abadie-Imbens
 # heteroskedasticity-consistent standard error. Base R only.
@@ -8,10 +9,10 @@ mf_match_coords <- function(Xm, metric = c("maha", "ivar", "eucl")) {
     Xm <- as.matrix(Xm)
     switch(metric,
            eucl = Xm,
-           ivar = { s <- apply(Xm, 2, stats::var); if (any(!is.finite(s) | s <= 0)) stop("A matching covariate has no variation.", call. = FALSE); sweep(Xm, 2, sqrt(s), "/") },
+           ivar = { s <- apply(Xm, 2, stats::var); if (any(!is.finite(s) | s <= 0)) stop(xl("A matching covariate has no variation."), call. = FALSE); sweep(Xm, 2, sqrt(s), "/") },
            maha = {
                S <- stats::cov(Xm)
-               ch <- tryCatch(chol(S), error = function(e) stop("The covariates are perfectly collinear or constant, the Mahalanobis distance cannot be computed; remove a redundant covariate.", call. = FALSE))
+               ch <- tryCatch(chol(S), error = function(e) stop(xl("The covariates are perfectly collinear or constant, the Mahalanobis distance cannot be computed; remove a redundant covariate."), call. = FALSE))
                Xm %*% backsolve(ch, diag(ncol(Xm)))
            })
 }
@@ -53,8 +54,8 @@ mf_nnmatch <- function(y, d, Xm, estimand = c("ate", "att", "atc"), k = 1, metri
     }
     has <- vapply(from, function(i) length(m_opp[[i]]) > 0, logical(1))
     used <- from[has]; dropped <- from[!has]
-    if (!length(used)) stop("No unit has a valid match; relax the caliper or the exact-matching variables.", call. = FALSE)
-    if (estimand == "att" && !any(d[used] == 1)) stop("No treated unit has a valid match.", call. = FALSE)
+    if (!length(used)) stop(xl("No unit has a valid match; relax the caliper or the exact-matching variables."), call. = FALSE)
+    if (estimand == "att" && !any(d[used] == 1)) stop(xl("No treated unit has a valid match."), call. = FALSE)
     # number of times each unit serves as a match: sum of 1/m (m = number of matches of the unit that uses it) and sum of 1/m^2
     Kc <- numeric(n); Kp <- numeric(n)
     for (i in used) { j <- m_opp[[i]]; Kc[j] <- Kc[j] + 1 / length(j); Kp[j] <- Kp[j] + 1 / length(j)^2 }
@@ -65,7 +66,7 @@ mf_nnmatch <- function(y, d, Xm, estimand = c("ate", "att", "atc"), k = 1, metri
             if (estimand == "att" && g == 1) return(NULL)
             ig <- which(d == g & Kc > 0)
             Zg <- Zb[ig, , drop = FALSE]
-            if (length(ig) < 2) stop("Too few units are used as matches to fit the bias-adjustment regression.", call. = FALSE)
+            if (length(ig) < 2) stop(xl("Too few units are used as matches to fit the bias-adjustment regression."), call. = FALSE)
             b <- stats::lm.wfit(Zg, y[ig], Kc[ig])$coefficients
             b[is.na(b)] <- 0                                      # collinear covariates among the matched units are dropped, as regress does
             drop(Zb %*% b)
@@ -120,7 +121,7 @@ mf_psmatch <- function(y, d, X, estimand = c("ate", "att", "atc"), k = 1, link =
     eta <- drop(X %*% fit$coef)
     f <- if (link == "logit") stats::plogis(eta) * (1 - stats::plogis(eta)) else stats::dnorm(eta)
     base <- mf_nnmatch(y, if (flip) 1 - d else d, matrix(p, ncol = 1), if (flip) "atc" else estimand, k, "eucl", caliper, NULL, NULL, J)
-    if (base$n_dropped > 0) stop("Some units have no match within the caliper; the propensity-score variance adjustment needs every unit to be matched. Widen the caliper.", call. = FALSE)
+    if (base$n_dropped > 0) stop(xl("Some units have no match within the caliper; the propensity-score variance adjustment needs every unit to be matched. Widen the caliper."), call. = FALSE)
     tau <- if (flip) -base$effect else base$effect
     v0 <- base$se^2
     Z <- matrix(p, ncol = 1)

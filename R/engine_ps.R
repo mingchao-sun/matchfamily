@@ -1,3 +1,4 @@
+if (!exists("xl", mode = "function")) xl <- function(text) text   # translator; defined in common.R inside the module
 # Propensity score engine: sample preparation, logit / probit propensity score, overlap, trimming.
 # Base R only; nothing here depends on jamovi, so it can be tested from a plain R session.
 
@@ -19,17 +20,17 @@ mf_design <- function(data, vars, intercept = TRUE) {
 # Build the estimation sample. A two-level factor or text treatment becomes 0/1 with the second level as treated.
 # Rows with a missing value in any used variable are dropped.
 mf_prepare <- function(data, treat, covs, outcome = NULL, extra = NULL, weights = NULL, cluster = NULL, exact = NULL, aux = NULL) {
-    if (is.null(treat)) stop("Select a treatment variable.", call. = FALSE)
-    if (!length(covs)) stop("Select at least one covariate for the propensity score.", call. = FALSE)
+    if (is.null(treat)) stop(xl("Select a treatment variable."), call. = FALSE)
+    if (!length(covs)) stop(xl("Select at least one covariate for the propensity score."), call. = FALSE)
     if (any(duplicated(c(outcome, treat, covs, extra, exact))))
-        stop("A variable appears in more than one role (outcome, treatment, covariates).", call. = FALSE)
+        stop(xl("A variable appears in more than one role (outcome, treatment, covariates)."), call. = FALSE)
     used <- unique(c(outcome, treat, covs, extra, exact, weights, cluster, aux))
     keep <- stats::complete.cases(data[, used, drop = FALSE])
     tv <- data[[treat]]
     labels <- NULL
     if (is.factor(tv) || is.character(tv) || is.logical(tv)) {
         lv <- levels(factor(tv[keep]))
-        if (length(lv) != 2) stop(sprintf("The treatment %s must have exactly two values.", treat), call. = FALSE)
+        if (length(lv) != 2) stop(sprintf(xl("The treatment %s must have exactly two values."), treat), call. = FALSE)
         d_all <- as.numeric(factor(tv, levels = lv)) - 1
         labels <- lv
     } else d_all <- as.numeric(tv)
@@ -39,12 +40,12 @@ mf_prepare <- function(data, treat, covs, outcome = NULL, extra = NULL, weights 
     dd <- data[keep, , drop = FALSE]
     d <- d_all[keep]
     if (!all(d %in% c(0, 1)) || length(unique(d)) < 2)
-        stop(sprintf("The treatment %s must be coded 0/1 with both groups present.", treat), call. = FALSE)
-    if (min(table(d)) < 5) stop("Each treatment group needs at least 5 observations.", call. = FALSE)
+        stop(sprintf(xl("The treatment %s must be coded 0/1 with both groups present."), treat), call. = FALSE)
+    if (min(table(d)) < 5) stop(xl("Each treatment group needs at least 5 observations."), call. = FALSE)
     X <- mf_design(dd, covs)
     W <- if (length(extra)) cbind(X, mf_design(dd, extra, intercept = FALSE)) else X
     sw <- if (!is.null(weights)) mf_num(dd[[weights]]) else rep(1, nrow(dd))
-    if (any(sw <= 0)) stop("Weights must be positive.", call. = FALSE)
+    if (any(sw <= 0)) stop(xl("Weights must be positive."), call. = FALSE)
     list(y = if (!is.null(outcome)) mf_num(dd[[outcome]]) else NULL, d = d, X = X, W = W, sw = sw,
          cl = if (!is.null(cluster)) as.character(dd[[cluster]]) else NULL,
          aux = if (!is.null(aux)) mf_num(dd[[aux]]) else NULL,
@@ -61,7 +62,7 @@ mf_ps_fit <- function(d, X, sw = rep(1, length(d)), link = c("logit", "probit", 
     q <- qr(X)
     if (q$rank < ncol(X)) {
         red <- colnames(X)[q$pivot[(q$rank + 1):ncol(X)]]
-        stop(sprintf("The covariates are perfectly collinear: %s can be written from the other covariates. Remove a redundant covariate; a numeric variable set to Nominal (for example years of education next to an indicator derived from it) is a common cause.",
+        stop(sprintf(xl("The covariates are perfectly collinear: %s can be written from the other covariates. Remove a redundant covariate; a numeric variable set to Nominal (for example years of education next to an indicator derived from it) is a common cause."),
                      paste(sprintf("'%s'", red), collapse = ", ")), call. = FALSE)
     }
     fit <- suppressWarnings(stats::glm.fit(X, d, weights = sw, family = stats::binomial(if (link == "cbps") "logit" else link), control = list(maxit = 100, epsilon = 1e-12)))
@@ -89,9 +90,8 @@ mf_ps_fit <- function(d, X, sw = rep(1, length(d)), link = c("logit", "probit", 
     }
     p <- as.numeric(fit$fitted.values)
     sep <- !fit$converged || any(abs(fit$coefficients) > 25, na.rm = TRUE) || any(p < 1e-8 | p > 1 - 1e-8)
-    if (anyNA(fit$coefficients)) stop("The propensity score model has a perfectly collinear covariate.", call. = FALSE)
-    if (sep) stop("The propensity score model does not converge: a covariate (or a combination) predicts treatment almost perfectly. ",
-                  "Remove it, merge sparse categories, or use fewer covariates.", call. = FALSE)
+    if (anyNA(fit$coefficients)) stop(xl("The propensity score model has a perfectly collinear covariate."), call. = FALSE)
+    if (sep) stop(xl("The propensity score model does not converge: a covariate (or a combination) predicts treatment almost perfectly. Remove it, merge sparse categories, or use fewer covariates."), call. = FALSE)
     list(coef = fit$coefficients, p = p, link = link, converged = fit$converged, X = X)
 }
 

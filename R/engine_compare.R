@@ -1,8 +1,9 @@
+if (!exists("xl", mode = "function")) xl <- function(text) text   # translator; defined in common.R inside the module
 # Side-by-side comparison of the estimators of the matching and weighting family on the same data and estimand. Base R only.
 
-mf_compare_methods <- function() c(naive = "Unadjusted difference in means", ra = "Regression adjustment (RA)", ipw = "Inverse probability weighting (IPW)",
-                                   aipw = "Augmented IPW (AIPW)", ipwra = "IPW regression adjustment (IPWRA)",
-                                   nn = "Nearest-neighbour matching", ebal = "Entropy balancing")
+mf_compare_methods <- function() c(naive = xl("Unadjusted difference in means"), ra = xl("Regression adjustment (RA)"), ipw = xl("Inverse probability weighting (IPW)"),
+                                   aipw = xl("Augmented IPW (AIPW)"), ipwra = xl("IPW regression adjustment (IPWRA)"),
+                                   nn = xl("Nearest-neighbour matching"), ebal = xl("Entropy balancing"))
 
 # pp: prepared sample (mf_prepare with an outcome), covs: covariate names, methods: subset of names(mf_compare_methods()).
 # Each estimator that fails is reported with its message instead of stopping the comparison.

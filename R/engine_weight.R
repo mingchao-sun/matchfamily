@@ -1,3 +1,4 @@
+if (!exists("xl", mode = "function")) xl <- function(text) text   # translator; defined in common.R inside the module
 # Regression adjustment, inverse probability weighting, augmented IPW and IPW regression adjustment.
 # Every estimator is a set of moment conditions in the parameters theta = (propensity score, outcome regressions, potential-outcome
 # means); the covariance is the M-estimation sandwich, so the uncertainty of the estimated propensity score and of the
@@ -15,9 +16,9 @@ mf_scale <- function(M) {
 
 mf_wls <- function(W, y, w) {
     ok <- w > 0
-    if (sum(ok) < ncol(W)) stop("Too few observations to fit an outcome regression in one treatment group.", call. = FALSE)
+    if (sum(ok) < ncol(W)) stop(xl("Too few observations to fit an outcome regression in one treatment group."), call. = FALSE)
     fit <- stats::lm.wfit(W[ok, , drop = FALSE], y[ok], w[ok])
-    if (anyNA(fit$coefficients)) stop("An outcome regression has a collinear covariate in one treatment group; remove it or merge sparse categories.", call. = FALSE)
+    if (anyNA(fit$coefficients)) stop(xl("An outcome regression has a collinear covariate in one treatment group; remove it or merge sparse categories."), call. = FALSE)
     fit$coefficients
 }
 
@@ -26,7 +27,7 @@ mf_wls <- function(W, y, w) {
 mf_estimate <- function(y, d, X, W, sw = rep(1, length(y)), cl = NULL, method = c("ra", "ipw", "aipw", "ipwra"),
                         estimand = c("ate", "att", "atc", "ato"), link = c("logit", "probit", "cbps")) {
     method <- match.arg(method); estimand <- match.arg(estimand); link <- match.arg(link)
-    if (estimand == "ato" && method == "ipwra") stop("Overlap weights are available for regression adjustment, IPW and AIPW, not for IPWRA.", call. = FALSE)
+    if (estimand == "ato" && method == "ipwra") stop(xl("Overlap weights are available for regression adjustment, IPW and AIPW, not for IPWRA."), call. = FALSE)
     if (estimand == "ato" && link == "cbps") link <- "logit"          # the logit score already balances the covariates exactly under overlap weights
     flip <- estimand == "atc"
     if (flip) { d <- 1 - d; estimand <- "att" }
@@ -105,7 +106,7 @@ mf_estimate <- function(y, d, X, W, sw = rep(1, length(y)), cl = NULL, method = 
         step <- 1e-6 * (1 + abs(theta[j])); t1 <- theta; t2 <- theta; t1[j] <- t1[j] + step; t2[j] <- t2[j] - step
         G[, j] <- (colMeans(psi_fun(t1)) - colMeans(psi_fun(t2))) / (2 * step)
     }
-    Gi <- tryCatch(solve(G), error = function(e) stop("The variance matrix could not be computed (singular Jacobian); check collinearity and overlap.", call. = FALSE))
+    Gi <- tryCatch(solve(G), error = function(e) stop(xl("The variance matrix could not be computed (singular Jacobian); check collinearity and overlap."), call. = FALSE))
     Bm <- if (is.null(cl)) crossprod(psi) / n else crossprod(rowsum(psi, cl)) / n
     V <- Gi %*% Bm %*% t(Gi) / n
     cvec <- numeric(q); cvec[i1] <- 1; cvec[i0] <- -1
@@ -132,7 +133,7 @@ mf_weights <- function(d, p, estimand = c("ate", "att", "atc", "ato")) {
 mf_weight_summary <- function(w, d) {
     do.call(rbind, lapply(c(1, 0), function(g) {
         x <- w[d == g]
-        data.frame(group = if (g == 1) "Treated" else "Control", n = length(x), min = min(x), mean = mean(x), max = max(x),
+        data.frame(group = if (g == 1) xl("Treated") else xl("Control"), n = length(x), min = min(x), mean = mean(x), max = max(x),
                    ess = mf_ess(x), share_max = max(x) / sum(x), stringsAsFactors = FALSE)
     }))
 }

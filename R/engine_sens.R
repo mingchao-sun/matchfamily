@@ -1,3 +1,4 @@
+if (!exists("xl", mode = "function")) xl <- function(text) text   # translator; defined in common.R inside the module
 # Sensitivity to unobserved confounding: E-value (VanderWeele and Ding 2017) and Rosenbaum bounds for matched pairs. Base R only.
 
 # Risk-ratio equivalent of an effect measure. `type`: smd (standardised mean difference), rr, or_rare, or_common, hr_rare, hr_common.
@@ -8,7 +9,7 @@ mf_to_rr <- function(x, type) {
            rr = x, or_rare = x, hr_rare = x,
            or_common = sqrt(x),
            hr_common = (1 - 0.5^sqrt(x)) / (1 - 0.5^sqrt(1 / x)),
-           stop("Unknown effect measure.", call. = FALSE))
+           stop(xl("Unknown effect measure."), call. = FALSE))
 }
 
 # E-value for a risk ratio: the minimum strength of association (on the risk-ratio scale) that an unmeasured confounder would need
@@ -24,7 +25,7 @@ mf_evalue_rr <- function(rr) {
 mf_evalue <- function(est, lo, hi, type = c("smd", "rr", "or_rare", "or_common", "hr_rare", "hr_common")) {
     type <- match.arg(type)
     null <- if (type == "smd") 0 else 1
-    if (type != "smd" && (est <= 0 || lo <= 0 || hi <= 0)) stop("Ratio measures must be positive.", call. = FALSE)
+    if (type != "smd" && (est <= 0 || lo <= 0 || hi <= 0)) stop(xl("Ratio measures must be positive."), call. = FALSE)
     if (lo > hi) { t <- lo; lo <- hi; hi <- t }
     rr <- mf_to_rr(est, type); rl <- mf_to_rr(lo, type); rh <- mf_to_rr(hi, type)
     cross <- lo <= null && hi >= null
@@ -38,7 +39,7 @@ mf_evalue <- function(est, lo, hi, type = c("smd", "rr", "or_rare", "or_common",
 mf_rosenbaum <- function(d, gammas) {
     d <- d[is.finite(d) & d != 0]
     n <- length(d)
-    if (n < 5) stop("Fewer than 5 pairs with a non-zero difference; Rosenbaum bounds cannot be computed.", call. = FALSE)
+    if (n < 5) stop(xl("Fewer than 5 pairs with a non-zero difference; Rosenbaum bounds cannot be computed."), call. = FALSE)
     s <- sum(d > 0)
     r <- rank(abs(d)); tstat <- sum(r[d > 0]); sr <- sum(r); sr2 <- sum(r^2)
     rows <- lapply(gammas, function(g) {

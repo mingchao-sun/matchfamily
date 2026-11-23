@@ -1,3 +1,4 @@
+if (!exists("xl", mode = "function")) xl <- function(text) text   # translator; defined in common.R inside the module
 # Covariate balance: standardised mean difference, variance ratio and Kolmogorov-Smirnov statistic, before and after weighting.
 # Base R only.
 

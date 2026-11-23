@@ -1,3 +1,4 @@
+if (!exists("xl", mode = "function")) xl <- function(text) text   # translator; defined in common.R inside the module
 # Entropy balancing (Hainmueller 2012): weights that exactly match the moments of the covariates, closest to the base weights in
 # Kullback-Leibler distance. Solved through the convex dual; the effect and its standard error come from stacked moment
 # conditions (the multipliers and the target means are estimated), as in an M-estimator. Base R only.
@@ -42,8 +43,7 @@ mf_ebal_dual <- function(C, q, maxit = 200, tol = 1e-11) {
     list(lambda = lam, converged = FALSE, iter = maxit)
 }
 
-mf_ebal_fail <- function() stop("Entropy balancing cannot match the requested moments: the target values lie outside the range of the group being reweighted ",
-                                "(no positive weights can reach them). Use fewer covariates or moments, or trim the sample first.", call. = FALSE)
+mf_ebal_fail <- function() stop(xl("Entropy balancing cannot match the requested moments: the target values lie outside the range of the group being reweighted (no positive weights can reach them). Use fewer covariates or moments, or trim the sample first."), call. = FALSE)
 
 # Weights and target means (no outcome needed). `estimand`: the group(s) being reweighted follow it.
 mf_ebal_weights <- function(d, Xc, sw = rep(1, length(d)), estimand = c("ate", "att", "atc"), moments = 1) {
@@ -108,7 +108,7 @@ mf_ebal <- function(y, d, Xc, sw = rep(1, length(y)), cl = NULL, estimand = c("a
         step <- 1e-6 * (1 + abs(theta[j])); t1 <- theta; t2 <- theta; t1[j] <- t1[j] + step; t2[j] <- t2[j] - step
         G[, j] <- (colMeans(psi_fun(t1)) - colMeans(psi_fun(t2))) / (2 * step)
     }
-    Gi <- tryCatch(solve(G), error = function(e) stop("The variance matrix could not be computed (singular Jacobian); check collinearity and overlap.", call. = FALSE))
+    Gi <- tryCatch(solve(G), error = function(e) stop(xl("The variance matrix could not be computed (singular Jacobian); check collinearity and overlap."), call. = FALSE))
     Bm <- if (is.null(cl)) crossprod(psi) / n else crossprod(rowsum(psi, cl)) / n
     V <- Gi %*% Bm %*% t(Gi) / n
     cvec <- numeric(q); cvec[i1] <- 1; cvec[i0] <- -1

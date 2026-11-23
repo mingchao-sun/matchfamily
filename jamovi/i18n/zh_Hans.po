@@ -1,0 +1,1931 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0
+"
+"Content-Type: text/plain; charset=utf-8
+"
+"Content-Transfer-Encoding: 8bit
+"
+"POT-Creation-Date: 2026-11-23 00:00:00+0900
+"
+"Plural-Forms: nplurals=2; plural=(n!=1);
+"
+"Language: zh_Hans
+"
+
+#: nnmatch/results/uses.columns.title
+msgid "3 to 4"
+msgstr "3 到 4"
+
+#: nnmatch/results/uses.columns.title
+msgid "5 or more"
+msgstr "5 个或以上"
+
+#: psmodel/results/overlap.columns.title
+msgid "5th percentile"
+msgstr "第 5 百分位数"
+
+#: package/datasets/LaLondejobtraining(DehejiaandWahbasample).description
+msgid "614 men: treated (NSW job training) and PSID comparison group (lalonde, MatchIt package). Outcome re78 (earnings in 1978), treatment treat, covariates age, educ, race (Nominal), married, nodegree, re74, re75. The experimental benchmark is about 1,800 dollars."
+msgstr "614 名男性：处理组（NSW 职业培训）和 PSID 比较组（lalonde，MatchIt 包）。结果变量 re78（1978 年收入），处理 treat，协变量 age、educ、race（名义）、married、nodegree、re74、re75。实验得到的基准值约为 1,800 美元。"
+
+#: psmodel/results/overlap.columns.title
+msgid "95th percentile"
+msgstr "第 95 百分位数"
+
+#: balance/results/lovePlot.title
+msgid "Absolute standardised differences"
+msgstr "标准化差异的绝对值"
+
+#: wtest/options/extra.title
+msgid "Additional outcome-model covariates"
+msgstr "结果模型中额外的协变量"
+
+#: balance/results/summary.columns.title
+#: balance/results/bal.columns.superTitle
+msgid "Adjusted"
+msgstr "调整后"
+
+#: balance/options/adjust.title
+#: balance/ui[1].label
+msgid "Adjustment"
+msgstr "调整"
+
+#: ebal/results/bal.columns.superTitle
+msgid "After balancing"
+msgstr "平衡后"
+
+#: ebal/options/estimand/all.title
+#: matchcmp/options/estimand/all.title
+#: nnmatch/options/estimand/all.title
+#: wtest/options/estimand/all.title
+msgid "All three: ATE, ATT and ATC"
+msgstr "三者都要：ATE、ATT 和 ATC"
+
+#: matchcmp/options/doAipw.title
+#: wtest/options/doAipw.title
+msgid "Augmented IPW (AIPW)"
+msgstr "增广逆概率加权（AIPW）"
+
+#: balance/options/estimand/ate.title
+#: ebal/options/estimand/ate.title
+#: matchcmp/options/estimand/ate.title
+#: nnmatch/options/estimand/ate.title
+#: sensobs/options/estimand/ate.title
+#: wtest/options/estimand/ate.title
+msgid "Average treatment effect (ATE)"
+msgstr "平均处理效应（ATE）"
+
+#: matchcmp/results/est.columns.superTitle
+msgid "Balance after adjustment"
+msgstr "调整后的平衡"
+
+#: nnmatch/options/showBalance.title
+msgid "Balance after matching"
+msgstr "匹配后的平衡"
+
+#: balance/results/summary.title
+msgid "Balance summary"
+msgstr "平衡汇总"
+
+#: ebal/options/showBalance.title
+msgid "Balance table"
+msgstr "平衡表"
+
+#: balance/ui[2]/threshold.label
+msgid "Balance threshold"
+msgstr "平衡阈值"
+
+#: balance/options/threshold.title
+msgid "Balance threshold (absolute standardised difference)"
+msgstr "平衡阈值（标准化差异的绝对值）"
+
+#: nnmatch/options/biasadj.title
+msgid "Bias adjustment (Abadie and Imbens 2011)"
+msgstr "偏误调整（Abadie and Imbens 2011）"
+
+#: matchcmp/options/biasadj.title
+msgid "Bias adjustment for matching"
+msgstr "匹配的偏误调整"
+
+#: nnmatch/options/adjvars.title
+msgid "Bias-adjustment covariates"
+msgstr "偏误调整的协变量"
+
+#: nnmatch/ui[0][3].label
+msgid "Bias-adjustment covariates (default matching covariates)"
+msgstr "偏误调整的协变量（默认为匹配所用的协变量）"
+
+#: nnmatch/options/caliper.title
+#: nnmatch/ui[1]/caliper.label
+msgid "Caliper (distance units; 0 = none)"
+msgstr "卡尺（距离单位；0 = 无）"
+
+#: ebal/results/effects.columns.title
+#: matchcmp/results/est.columns.title
+#: nnmatch/results/effects.columns.title
+#: psmodel/results/coef.columns.title
+#: sensobs/results/effect.columns.title
+#: wtest/results/effects.columns.title
+msgid "CI lower"
+msgstr "置信区间下限"
+
+#: ebal/results/effects.columns.title
+#: matchcmp/results/est.columns.title
+#: nnmatch/results/effects.columns.title
+#: psmodel/results/coef.columns.title
+#: sensobs/results/effect.columns.title
+#: wtest/results/effects.columns.title
+msgid "CI upper"
+msgstr "置信区间上限"
+
+#: ebal/options/cluster.title
+#: ebal/ui[0][4].label
+#: wtest/options/cluster.title
+#: wtest/ui[0][5].label
+msgid "Cluster variable"
+msgstr "聚类变量"
+
+#: psmodel/results/coef.columns.title
+msgid "Coefficient"
+msgstr "系数"
+
+#: package/analyses/matchcmp.menuTitle
+#: matchcmp/options.menuTitle
+msgid "Compare Estimators"
+msgstr "比较估计量"
+
+#: package/analyses/matchcmp.title
+#: matchcmp/options.title
+#: matchcmp/ui.title
+#: matchcmp/results.title
+msgid "Compare Matching and Weighting Estimators"
+msgstr "比较匹配与加权估计量"
+
+#: ebal/options/level.title
+#: ebal/ui[1]/level.label
+#: matchcmp/options/level.title
+#: matchcmp/ui[1]/level.label
+#: nnmatch/options/level.title
+#: nnmatch/ui[1]/level.label
+#: psmodel/options/level.title
+#: psmodel/ui[1]/level.label
+#: sensobs/options/level.title
+#: sensobs/ui[1]/level.label
+#: wtest/options/level.title
+#: wtest/ui[1]/level.label
+msgid "Confidence level (%)"
+msgstr "置信水平（%）"
+
+#: balance/options/denom/control.title
+msgid "Control group"
+msgstr "控制组"
+
+#: balance/results/bal.columns.title
+#: ebal/results/bal.columns.title
+#: nnmatch/results/bal.columns.title
+msgid "Control mean"
+msgstr "控制组均值"
+
+#: package/analyses/balance.title
+#: package/analyses/balance.menuTitle
+#: balance/options.title
+#: balance/options.menuTitle
+#: balance/ui.title
+#: balance/results.title
+msgid "Covariate Balance"
+msgstr "协变量平衡"
+
+#: balance/results/bal.title
+#: ebal/results/bal.title
+#: nnmatch/results/bal.title
+msgid "Covariate balance"
+msgstr "协变量平衡"
+
+#: balance/options/link/cbps.title
+#: wtest/options/link/cbps.title
+msgid "Covariate balancing (CBPS, exact)"
+msgstr "协变量平衡（CBPS，精确）"
+
+#: balance/options/covs.title
+#: balance/ui[0][1].label
+#: ebal/options/covs.title
+#: ebal/ui[0][2].label
+#: matchcmp/options/covs.title
+#: matchcmp/ui[0][2].label
+#: psmodel/options/covs.title
+#: psmodel/ui[0][1].label
+#: sensobs/options/covs.title
+#: sensobs/ui[0][2].label
+#: wtest/options/covs.title
+msgid "Covariates"
+msgstr "协变量"
+
+#: wtest/ui[0][2].label
+msgid "Covariates (propensity score)"
+msgstr "协变量（倾向得分）"
+
+#: balance/options/showGuide.title
+#: balance/ui[3]/showGuide.label
+#: balance/results/guide.title
+#: ebal/options/showGuide.title
+#: ebal/ui[3]/showGuide.label
+#: ebal/results/guide.title
+#: matchcmp/options/showGuide.title
+#: matchcmp/ui[4]/showGuide.label
+#: matchcmp/results/guide.title
+#: nnmatch/options/showGuide.title
+#: nnmatch/ui[3]/showGuide.label
+#: nnmatch/results/guide.title
+#: psmodel/options/showGuide.title
+#: psmodel/ui[2]/showGuide.label
+#: psmodel/results/guide.title
+#: sensobs/options/showGuide.title
+#: sensobs/ui[4]/showGuide.label
+#: sensobs/results/guide.title
+#: wtest/options/showGuide.title
+#: wtest/ui[4]/showGuide.label
+#: wtest/results/guide.title
+msgid "Data and setup guide"
+msgstr "数据与设置指南"
+
+#: nnmatch/options/metric.title
+msgid "Distance"
+msgstr "距离"
+
+#: sensobs/results/evalue.title
+#: sensobs/results/evalue.columns.title
+msgid "E-value"
+msgstr "E 值（E-value）"
+
+#: package/analyses/sensobs.menuSubtitle
+#: sensobs/options.menuSubtitle
+msgid "E-value and Rosenbaum bounds"
+msgstr "E 值与 Rosenbaum 边界"
+
+#: ebal/results/effects.columns.title
+#: matchcmp/results/est.columns.title
+#: nnmatch/results/effects.columns.title
+#: sensobs/results/effect.columns.title
+#: wtest/results/effects.columns.title
+msgid "Effect"
+msgstr "效应"
+
+#: matchcmp/results/forest.title
+msgid "Effect estimates with confidence intervals"
+msgstr "效应估计值与置信区间"
+
+#: sensobs/options/mType.title
+msgid "Effect measure"
+msgstr "效应度量"
+
+#: balance/options/estimand/atc.title
+#: ebal/options/estimand/atc.title
+#: matchcmp/options/estimand/atc.title
+#: nnmatch/options/estimand/atc.title
+#: sensobs/options/estimand/atc.title
+#: wtest/options/estimand/atc.title
+msgid "Effect on the controls (ATC)"
+msgstr "对控制组的效应（ATC）"
+
+#: balance/options/estimand/att.title
+#: ebal/options/estimand/att.title
+#: matchcmp/options/estimand/att.title
+#: nnmatch/options/estimand/att.title
+#: sensobs/options/estimand/att.title
+#: wtest/options/estimand/att.title
+msgid "Effect on the treated (ATT)"
+msgstr "对处理组的效应（ATT）"
+
+#: sensobs/options/mode.title
+#: sensobs/ui[1].label
+msgid "Effect to assess"
+msgstr "要评估的效应"
+
+#: ebal/results/wdiag.columns.title
+#: wtest/results/wdiag.columns.title
+msgid "Effective N"
+msgstr "有效 N"
+
+#: sensobs/options/mode/manual.title
+msgid "Enter an estimate and its confidence limits"
+msgstr "输入估计值及其置信界限"
+
+#: package/analyses/ebal.title
+#: package/analyses/ebal.menuTitle
+#: ebal/options.title
+#: ebal/options.menuTitle
+#: ebal/ui.title
+#: ebal/results.title
+msgid "Entropy Balancing"
+msgstr "熵平衡"
+
+#: balance/options/adjust/ebal.title
+#: matchcmp/options/doEbal.title
+msgid "Entropy balancing"
+msgstr "熵平衡"
+
+#: ebal/results/wdiag.title
+msgid "Entropy balancing weights"
+msgstr "熵平衡权重"
+
+#: balance/options/estimand.title
+#: ebal/options/estimand.title
+#: ebal/results/effects.columns.title
+#: ebal/results/pom.columns.title
+#: ebal/results/wdiag.columns.title
+#: ebal/results/bal.columns.title
+#: matchcmp/options/estimand.title
+#: matchcmp/results/est.columns.title
+#: nnmatch/options/estimand.title
+#: nnmatch/results/effects.columns.title
+#: nnmatch/results/summary.columns.title
+#: nnmatch/results/uses.columns.title
+#: nnmatch/results/bal.columns.title
+#: sensobs/options/estimand.title
+#: sensobs/results/effect.columns.title
+#: wtest/options/estimand.title
+#: wtest/results/effects.columns.title
+#: wtest/results/pom.columns.title
+#: wtest/results/wdiag.columns.title
+msgid "Estimand"
+msgstr "估计目标"
+
+#: matchcmp/ui[1].label
+#: wtest/ui[1].label
+msgid "Estimand and estimators"
+msgstr "估计目标与估计量"
+
+#: nnmatch/ui[1].label
+msgid "Estimand and matching"
+msgstr "估计目标与匹配"
+
+#: ebal/ui[1].label
+msgid "Estimand and moments"
+msgstr "估计目标与矩"
+
+#: ebal/results/pom.columns.title
+#: sensobs/options/mEst.title
+#: sensobs/ui[2]/mEst.label
+#: wtest/results/pom.columns.title
+msgid "Estimate"
+msgstr "估计值"
+
+#: sensobs/results/effect.title
+msgid "Estimate assessed"
+msgstr "被评估的估计值"
+
+#: sensobs/options/mode/data.title
+msgid "Estimate it from the data (AIPW)"
+msgstr "由数据估计（AIPW）"
+
+#: matchcmp/results/est.title
+msgid "Estimates by method"
+msgstr "各方法的估计值"
+
+#: package/analyses/wtest.menuSubgroup
+#: package/analyses/nnmatch.menuSubgroup
+#: package/analyses/ebal.menuSubgroup
+#: package/analyses/matchcmp.menuSubgroup
+#: ebal/options.menuSubgroup
+#: matchcmp/options.menuSubgroup
+#: nnmatch/options.menuSubgroup
+#: wtest/options.menuSubgroup
+msgid "Estimation"
+msgstr "估计"
+
+#: matchcmp/results/est.columns.title
+#: wtest/results/effects.columns.title
+#: wtest/results/pom.columns.title
+msgid "Estimator"
+msgstr "估计量"
+
+#: nnmatch/options/metric/eucl.title
+msgid "Euclidean"
+msgstr "欧氏距离"
+
+#: nnmatch/options/exact.title
+#: nnmatch/ui[0][4].label
+msgid "Exact-match variables"
+msgstr "要求精确匹配的变量"
+
+#: wtest/ui[0][3].label
+msgid "Extra outcome-model covariates"
+msgstr "结果模型中额外的协变量"
+
+#: balance/options/denom/auto.title
+msgid "Follows the estimand"
+msgstr "跟随估计目标"
+
+#: matchcmp/options/plot.title
+msgid "Forest plot"
+msgstr "森林图"
+
+#: sensobs/options/gammaStep.title
+msgid "Gamma step (Rosenbaum)"
+msgstr "Gamma 的步长（Rosenbaum）"
+
+#: ebal/results/wdiag.columns.title
+#: nnmatch/results/uses.columns.title
+#: psmodel/results/overlap.columns.title
+#: wtest/results/wdiag.columns.title
+msgid "Group"
+msgstr "分组"
+
+#: balance/options/showMeans.title
+msgid "Group means"
+msgstr "各组均值"
+
+#: sensobs/options/mType/hr_common.title
+msgid "Hazard ratio, common outcome"
+msgstr "风险比（常见结局）"
+
+#: sensobs/options/mType/hr_rare.title
+msgid "Hazard ratio, rare outcome"
+msgstr "风险比（罕见结局）"
+
+#: matchcmp/options/doIpw.title
+#: wtest/options/doIpw.title
+msgid "Inverse probability weighting (IPW)"
+msgstr "逆概率加权（IPW）"
+
+#: balance/options/adjust/ipw.title
+msgid "Inverse probability weights"
+msgstr "逆概率权重"
+
+#: nnmatch/options/metric/ivar.title
+msgid "Inverse variance (diagonal)"
+msgstr "逆方差（对角）"
+
+#: wtest/results/wdiag.title
+msgid "Inverse-probability weights"
+msgstr "逆概率权重"
+
+#: matchcmp/options/doIpwra.title
+#: wtest/options/doIpwra.title
+msgid "IPW regression adjustment (IPWRA)"
+msgstr "IPW 回归调整（IPWRA）"
+
+#: balance/options/showKs.title
+msgid "Kolmogorov-Smirnov statistic"
+msgstr "Kolmogorov-Smirnov 统计量"
+
+#: matchcmp/results/est.columns.title
+msgid "Largest |std. diff.|"
+msgstr "标准化差异绝对值的最大值"
+
+#: sensobs/ui[3]/gammaMax.label
+msgid "Largest Gamma"
+msgstr "最大的 Gamma"
+
+#: sensobs/options/gammaMax.title
+msgid "Largest Gamma (Rosenbaum)"
+msgstr "最大的 Gamma（Rosenbaum）"
+
+#: ebal/results/wdiag.columns.title
+#: wtest/results/wdiag.columns.title
+msgid "Largest weight, share of the total"
+msgstr "最大权重（占总数的比例）"
+
+#: balance/options/plot.title
+msgid "Love plot"
+msgstr "Love 图"
+
+#: psmodel/options/trimLo.title
+#: psmodel/ui[1]/trimLo.label
+#: wtest/options/trimLo.title
+#: wtest/ui[2]/trimLo.label
+msgid "Lower bound"
+msgstr "下限"
+
+#: sensobs/options/mLo.title
+#: sensobs/ui[2]/mLo.label
+msgid "Lower confidence limit"
+msgstr "置信下限"
+
+#: nnmatch/options/metric/maha.title
+msgid "Mahalanobis"
+msgstr "马氏距离"
+
+#: sensobs/ui[2].label
+msgid "Manual input"
+msgstr "手动输入"
+
+#: nnmatch/results/bal.columns.superTitle
+msgid "Matched"
+msgstr "匹配后"
+
+#: sensobs/ui[3]/k.label
+msgid "Matches per treated unit"
+msgstr "每个处理个体的匹配个数"
+
+#: sensobs/options/k.title
+msgid "Matches per treated unit (Rosenbaum)"
+msgstr "每个处理个体的匹配个数（Rosenbaum）"
+
+#: nnmatch/options/showMatches.title
+msgid "Matches per unit"
+msgstr "每个个体的匹配个数"
+
+#: package/analyses/psmodel.menuGroup
+#: package/analyses/balance.menuGroup
+#: package/analyses/wtest.menuGroup
+#: package/analyses/nnmatch.menuGroup
+#: package/analyses/ebal.menuGroup
+#: package/analyses/matchcmp.menuGroup
+#: package/analyses/sensobs.menuGroup
+#: balance/options.menuGroup
+#: ebal/options.menuGroup
+#: matchcmp/options.menuGroup
+#: nnmatch/options.menuGroup
+#: psmodel/options.menuGroup
+#: sensobs/options.menuGroup
+#: wtest/options.menuGroup
+msgid "Matching"
+msgstr "匹配"
+
+#: matchcmp/ui[2].label
+msgid "Matching and balancing options"
+msgstr "匹配与平衡选项"
+
+#: package.title
+msgid "Matching and Weighting Family"
+msgstr "匹配与加权家族"
+
+#: nnmatch/options/covs.title
+#: nnmatch/ui[0][2].label
+msgid "Matching covariates"
+msgstr "匹配所用的协变量"
+
+#: package/analyses/nnmatch.title
+#: package/analyses/nnmatch.menuTitle
+#: nnmatch/options.title
+#: nnmatch/options.menuTitle
+#: nnmatch/ui.title
+#: nnmatch/results.title
+msgid "Matching Estimators"
+msgstr "匹配估计量"
+
+#: nnmatch/results/summary.title
+msgid "Matching summary"
+msgstr "匹配汇总"
+
+#: ebal/results/wdiag.columns.title
+#: psmodel/results/overlap.columns.title
+#: wtest/results/wdiag.columns.title
+msgid "Max"
+msgstr "最大"
+
+#: nnmatch/results/uses.columns.title
+msgid "Maximum"
+msgstr "最大"
+
+#: ebal/results/wdiag.columns.title
+#: wtest/results/wdiag.columns.title
+msgid "Mean"
+msgstr "均值"
+
+#: ebal/results/pom.columns.title
+#: wtest/results/pom.columns.title
+msgid "Mean of"
+msgstr "均值："
+
+#: balance/options/moments/m1.title
+#: ebal/options/moments/m1.title
+#: matchcmp/options/moments/m1.title
+msgid "Means"
+msgstr "均值"
+
+#: balance/options/moments/m2.title
+#: ebal/options/moments/m2.title
+#: matchcmp/options/moments/m2.title
+msgid "Means and variances"
+msgstr "均值与方差"
+
+#: balance/options/moments/m3.title
+#: ebal/options/moments/m3.title
+#: matchcmp/options/moments/m3.title
+msgid "Means, variances and skewness"
+msgstr "均值、方差与偏度"
+
+#: psmodel/results/overlap.columns.title
+msgid "Median"
+msgstr "中位数"
+
+#: balance/options/showHelp.title
+#: balance/ui[3]/showHelp.label
+#: balance/results/helpText.title
+#: ebal/options/showHelp.title
+#: ebal/ui[3]/showHelp.label
+#: ebal/results/helpText.title
+#: matchcmp/options/showHelp.title
+#: matchcmp/ui[4]/showHelp.label
+#: matchcmp/results/helpText.title
+#: nnmatch/options/showHelp.title
+#: nnmatch/ui[3]/showHelp.label
+#: nnmatch/results/helpText.title
+#: psmodel/options/showHelp.title
+#: psmodel/ui[2]/showHelp.label
+#: psmodel/results/helpText.title
+#: sensobs/options/showHelp.title
+#: sensobs/ui[4]/showHelp.label
+#: sensobs/results/helpText.title
+#: wtest/options/showHelp.title
+#: wtest/ui[4]/showHelp.label
+#: wtest/results/helpText.title
+msgid "Method notes"
+msgstr "方法说明"
+
+#: ebal/results/wdiag.columns.title
+#: psmodel/results/overlap.columns.title
+#: wtest/results/wdiag.columns.title
+msgid "Min"
+msgstr "最小"
+
+#: psmodel/ui[1].label
+msgid "Model and trimming"
+msgstr "模型与修剪"
+
+#: psmodel/results/summary.title
+msgid "Model summary and common support"
+msgstr "模型汇总与共同支撑"
+
+#: package/analyses/psmodel.menuSubtitle
+#: psmodel/options.menuSubtitle
+msgid "Model, overlap and trimming"
+msgstr "模型、重叠与修剪"
+
+#: matchcmp/options/moments.title
+msgid "Moments for entropy balancing"
+msgstr "熵平衡所用的矩"
+
+#: ebal/options/moments.title
+msgid "Moments to balance"
+msgstr "要平衡的矩"
+
+#: balance/options/moments.title
+msgid "Moments to balance (entropy balancing)"
+msgstr "要平衡的矩（熵平衡）"
+
+#: package/analyses/nnmatch.menuSubtitle
+#: matchcmp/options/doNn.title
+#: nnmatch/options.menuSubtitle
+msgid "Nearest-neighbour matching"
+msgstr "最近邻匹配"
+
+#: nnmatch/options/varNn.title
+#: nnmatch/ui[1]/varNn.label
+msgid "Neighbours for the variance estimate"
+msgstr "估计方差所用的邻居个数"
+
+#: psmodel/options/trim/none.title
+#: wtest/options/trim/none.title
+msgid "No trimming"
+msgstr "不修剪"
+
+#: balance/options/adjust/none.title
+msgid "None (unadjusted only)"
+msgstr "无（仅未调整）"
+
+#: balance/results/notes.title
+#: ebal/results/notes.title
+#: matchcmp/results/notes.title
+#: nnmatch/results/notes.title
+#: psmodel/results/notes.title
+#: sensobs/results/notes.title
+#: wtest/results/notes.title
+msgid "Notes"
+msgstr "说明"
+
+#: nnmatch/options/k.title
+#: nnmatch/ui[1]/k.label
+msgid "Number of neighbours"
+msgstr "邻居个数"
+
+#: matchcmp/options/k.title
+#: matchcmp/ui[2]/k.label
+msgid "Number of neighbours for matching"
+msgstr "匹配的邻居个数"
+
+#: sensobs/options/mType/or_common.title
+msgid "Odds ratio, common outcome"
+msgstr "比值比（常见结局）"
+
+#: sensobs/options/mType/or_rare.title
+msgid "Odds ratio, rare outcome"
+msgstr "比值比（罕见结局）"
+
+#: ebal/options/outcome.title
+#: ebal/ui[0][0].label
+#: matchcmp/options/outcome.title
+#: matchcmp/ui[0][0].label
+#: nnmatch/options/outcome.title
+#: nnmatch/ui[0][0].label
+#: sensobs/options/outcome.title
+#: sensobs/ui[0][0].label
+#: wtest/options/outcome.title
+#: wtest/ui[0][0].label
+msgid "Outcome"
+msgstr "结果变量"
+
+#: balance/ui[3].label
+#: ebal/ui[3].label
+#: matchcmp/ui[4].label
+#: nnmatch/ui[3].label
+#: psmodel/ui[2].label
+#: sensobs/ui[4].label
+#: wtest/ui[4].label
+msgid "Output"
+msgstr "输出"
+
+#: psmodel/options/trim/crump.title
+#: wtest/options/trim/crump.title
+msgid "Outside 0.1 to 0.9"
+msgstr "0.1 至 0.9 之外"
+
+#: psmodel/options/trim/custom.title
+#: wtest/options/trim/custom.title
+msgid "Outside the bounds below"
+msgstr "下列界限之外"
+
+#: psmodel/options/trim/minmax.title
+#: wtest/options/trim/minmax.title
+msgid "Outside the common range of the two groups"
+msgstr "两组共同取值范围之外"
+
+#: balance/options/estimand/ato.title
+#: wtest/options/estimand/ato.title
+msgid "Overlap-weighted effect (ATO)"
+msgstr "重叠加权效应（ATO）"
+
+#: matchcmp/ui[3].label
+msgid "Plot"
+msgstr "图"
+
+#: sensobs/options/plot.title
+msgid "Plot of the p-value bounds"
+msgstr "p 值边界图"
+
+#: balance/options/denom/pooled.title
+msgid "Pooled standard deviation"
+msgstr "合并标准差"
+
+#: ebal/options/showPom.title
+#: ebal/results/pom.title
+#: wtest/options/showPom.title
+#: wtest/results/pom.title
+msgid "Potential-outcome means"
+msgstr "潜在结果的均值"
+
+#: package/analyses/psmodel.menuSubgroup
+#: package/analyses/balance.menuSubgroup
+#: balance/options.menuSubgroup
+#: psmodel/options.menuSubgroup
+msgid "Preparation"
+msgstr "准备"
+
+#: package/analyses/psmodel.title
+#: package/analyses/psmodel.menuTitle
+#: psmodel/options.title
+#: psmodel/options.menuTitle
+#: psmodel/ui.title
+#: psmodel/results.title
+msgid "Propensity Score and Overlap"
+msgstr "倾向得分与重叠"
+
+#: psmodel/results/overlap.title
+msgid "Propensity score by group"
+msgstr "各组的倾向得分"
+
+#: psmodel/options/plot.title
+msgid "Propensity score distribution"
+msgstr "倾向得分的分布"
+
+#: psmodel/results/psPlot.title
+msgid "Propensity score distribution by treatment group"
+msgstr "各处理组的倾向得分分布"
+
+#: balance/options/link.title
+#: matchcmp/options/link.title
+#: psmodel/options/link.title
+#: psmodel/results/coef.title
+#: sensobs/options/link.title
+#: wtest/options/link.title
+msgid "Propensity score model"
+msgstr "倾向得分模型"
+
+#: package/analyses/wtest.menuSubtitle
+#: wtest/options.menuSubtitle
+msgid "RA, IPW, AIPW, IPWRA"
+msgstr "RA、IPW、AIPW、IPWRA"
+
+#: matchcmp/options/doRa.title
+#: wtest/options/doRa.title
+msgid "Regression adjustment (RA)"
+msgstr "回归调整（RA）"
+
+#: sensobs/options/mType/rr.title
+msgid "Risk ratio"
+msgstr "风险比"
+
+#: sensobs/results/evalue.columns.title
+msgid "Risk-ratio equivalent"
+msgstr "折算成风险比的值"
+
+#: sensobs/ui[3].label
+msgid "Rosenbaum bounds"
+msgstr "Rosenbaum 边界"
+
+#: sensobs/options/doRosenbaum.title
+msgid "Rosenbaum bounds (matched pairs)"
+msgstr "Rosenbaum 边界（匹配对）"
+
+#: sensobs/results/rsum.title
+msgid "Rosenbaum bounds: matched pairs"
+msgstr "Rosenbaum 边界：匹配对"
+
+#: sensobs/results/rosen.title
+msgid "Rosenbaum bounds: one-sided p-values"
+msgstr "Rosenbaum 边界：单侧 p 值"
+
+#: balance/options/weights.title
+#: balance/ui[0][2].label
+#: ebal/options/weights.title
+#: ebal/ui[0][3].label
+#: psmodel/options/weights.title
+#: psmodel/ui[0][2].label
+#: wtest/options/weights.title
+#: wtest/ui[0][4].label
+msgid "Sampling weights"
+msgstr "抽样权重"
+
+#: package/analyses/sensobs.menuSubgroup
+#: sensobs/options.menuSubgroup
+msgid "Sensitivity"
+msgstr "敏感性分析"
+
+#: package/analyses/sensobs.title
+#: package/analyses/sensobs.menuTitle
+#: sensobs/options.title
+#: sensobs/options.menuTitle
+#: sensobs/ui.title
+#: sensobs/results.title
+msgid "Sensitivity to Unobserved Confounding"
+msgstr "对未观测混杂的敏感性"
+
+#: package/analyses/matchcmp.menuSubtitle
+#: matchcmp/options.menuSubtitle
+msgid "Side by side, same data and estimand"
+msgstr "在相同数据和估计目标下并排比较"
+
+#: sensobs/results/rosen.columns.title
+msgid "Sign test, lower bound"
+msgstr "符号检验，下界"
+
+#: sensobs/results/rosen.columns.title
+msgid "Sign test, upper bound"
+msgstr "符号检验，上界"
+
+#: sensobs/results/rosen.columns.title
+msgid "Signed rank, lower bound"
+msgstr "符号秩检验，下界"
+
+#: sensobs/results/rosen.columns.title
+msgid "Signed rank, upper bound"
+msgstr "符号秩检验，上界"
+
+#: package/datasets/Simulatedhiddenconfounder.description
+msgid "Simulated, 2,000 rows with a confounder not in the data: outcome y, treatment treat, covariates x1, x2; the true effect is 1."
+msgstr "模拟数据，2,000 行，存在一个不在数据中的混杂因素：结果变量 y，处理 treat，协变量 x1、x2；真实效应为 1。"
+
+#: package/datasets/Simulatedconfoundedtreatment.description
+msgid "Simulated, 3,000 rows, good overlap: outcome y, treatment treat, covariates x1, x2, x3. The effect is 1 + 0.5 x1, so ATE is 0.99, ATT 1.16 and ATC 0.83 in the sample."
+msgstr "模拟数据，3,000 行，重叠良好：结果变量 y，处理 treat，协变量 x1、x2、x3。效应为 1 + 0.5 x1，所以样本中 ATE 为 0.99，ATT 为 1.16，ATC 为 0.83。"
+
+#: package/datasets/Simulatedpooroverlap.description
+msgid "Simulated, 3,000 rows: strong selection on x1 leaves some treated units without comparable controls. Outcome y, treatment treat, covariates x1, x2; the true effect is 1.5."
+msgstr "模拟数据，3,000 行：对 x1 的强烈选择，使一些处理个体没有可比的控制个体。结果变量 y，处理 treat，协变量 x1、x2；真实效应为 1.5。"
+
+#: sensobs/results/effect.columns.title
+msgid "SMD lower"
+msgstr "标准化均值差下限"
+
+#: sensobs/results/effect.columns.title
+msgid "SMD upper"
+msgstr "标准化均值差上限"
+
+#: balance/options/stdBinary.title
+msgid "Standardise binary variables"
+msgstr "对二元变量也做标准化"
+
+#: balance/options/denom.title
+msgid "Standardise by"
+msgstr "标准化所用的基准"
+
+#: package/analyses/balance.menuSubtitle
+#: balance/options.menuSubtitle
+msgid "Standardised differences, before and after weighting"
+msgstr "加权前后的标准化差异"
+
+#: sensobs/options/mType/smd.title
+msgid "Standardised mean difference"
+msgstr "标准化均值差"
+
+#: balance/ui[2].label
+msgid "Statistics"
+msgstr "统计量"
+
+#: balance/results/bal.columns.title
+#: ebal/results/bal.columns.title
+#: nnmatch/results/bal.columns.title
+msgid "Std. diff."
+msgstr "标准化差异"
+
+#: ebal/results/effects.columns.title
+#: ebal/results/pom.columns.title
+#: matchcmp/results/est.columns.title
+#: nnmatch/results/effects.columns.title
+#: psmodel/results/coef.columns.title
+#: sensobs/results/effect.columns.title
+#: wtest/results/effects.columns.title
+#: wtest/results/pom.columns.title
+msgid "Std. error"
+msgstr "标准误"
+
+#: sensobs/results/effect.columns.title
+msgid "Std. mean difference"
+msgstr "标准化均值差"
+
+#: sensobs/ui[3]/gammaStep.label
+msgid "Step"
+msgstr "步长"
+
+#: ebal/ui[2].label
+#: nnmatch/ui[2].label
+#: wtest/ui[3].label
+msgid "Tables"
+msgstr "表"
+
+#: nnmatch/results/uses.title
+msgid "Times a unit is used as a match"
+msgstr "个体被用作匹配的次数"
+
+#: balance/options/denom/treated.title
+msgid "Treated group"
+msgstr "处理组"
+
+#: balance/results/bal.columns.title
+#: ebal/results/bal.columns.title
+#: nnmatch/results/bal.columns.title
+msgid "Treated mean"
+msgstr "处理组均值"
+
+#: balance/options/treat.title
+#: balance/ui[0][0].label
+#: ebal/options/treat.title
+#: ebal/ui[0][1].label
+#: matchcmp/options/treat.title
+#: matchcmp/ui[0][1].label
+#: nnmatch/options/treat.title
+#: nnmatch/ui[0][1].label
+#: psmodel/options/treat.title
+#: psmodel/ui[0][0].label
+#: sensobs/options/treat.title
+#: sensobs/ui[0][1].label
+#: wtest/options/treat.title
+#: wtest/ui[0][1].label
+msgid "Treatment (0/1)"
+msgstr "处理（0/1）"
+
+#: ebal/results/effects.title
+msgid "Treatment effect after entropy balancing"
+msgstr "熵平衡之后的处理效应"
+
+#: nnmatch/results/effects.title
+msgid "Treatment effect by nearest-neighbour matching"
+msgstr "最近邻匹配得到的处理效应"
+
+#: wtest/results/effects.title
+msgid "Treatment effect estimates"
+msgstr "处理效应估计值"
+
+#: package.description
+msgid "Treatment effects under selection on observables: propensity score and overlap, covariate balance, regression adjustment, inverse probability weighting, augmented IPW, IPW regression adjustment, entropy balancing and nearest-neighbour matching, with standard errors that account for the estimated propensity score or the matching; a side-by-side comparison of the estimators; and sensitivity analysis (E-value, Rosenbaum bounds)."
+msgstr "基于可观测变量选择的处理效应：倾向得分与重叠、协变量平衡、回归调整、逆概率加权、增广 IPW、IPW 回归调整、熵平衡和最近邻匹配，标准误考虑了估计的倾向得分或匹配过程；还提供各估计量的并排比较，以及敏感性分析（E 值、Rosenbaum 边界）。"
+
+#: psmodel/options/trim.title
+#: wtest/options/trim.title
+msgid "Trim observations by propensity score"
+msgstr "按倾向得分修剪观测"
+
+#: wtest/ui[2].label
+msgid "Trimming"
+msgstr "修剪"
+
+#: balance/results/summary.columns.title
+#: balance/results/bal.columns.superTitle
+#: ebal/results/bal.columns.superTitle
+#: nnmatch/results/bal.columns.superTitle
+msgid "Unadjusted"
+msgstr "未调整"
+
+#: matchcmp/options/doNaive.title
+msgid "Unadjusted difference in means"
+msgstr "未调整的均值之差"
+
+#: psmodel/options/trimHi.title
+#: psmodel/ui[1]/trimHi.label
+#: wtest/options/trimHi.title
+#: wtest/ui[2]/trimHi.label
+msgid "Upper bound"
+msgstr "上限"
+
+#: sensobs/results/rosPlot.title
+msgid "Upper bound of the p-value as hidden bias grows"
+msgstr "随隐性偏差增大时 p 值的上界"
+
+#: sensobs/options/mHi.title
+#: sensobs/ui[2]/mHi.label
+msgid "Upper confidence limit"
+msgstr "置信上限"
+
+#: sensobs/results/evalue.columns.title
+msgid "Value"
+msgstr "值"
+
+#: balance/results/bal.columns.title
+#: ebal/results/bal.columns.title
+#: nnmatch/results/bal.columns.title
+msgid "Var. ratio"
+msgstr "方差比"
+
+#: balance/results/bal.columns.title
+#: ebal/results/bal.columns.title
+#: nnmatch/results/bal.columns.title
+#: psmodel/results/coef.columns.title
+msgid "Variable"
+msgstr "变量"
+
+#: matchcmp/results/est.columns.title
+msgid "Variables above 0.1"
+msgstr "超过 0.1 的变量个数"
+
+#: balance/options/showVr.title
+msgid "Variance ratio"
+msgstr "方差比"
+
+#: ebal/options/showWeights.title
+#: wtest/options/showWeights.title
+msgid "Weight diagnostics"
+msgstr "权重诊断"
+
+#: package/analyses/wtest.title
+#: package/analyses/wtest.menuTitle
+#: wtest/options.title
+#: wtest/options.menuTitle
+#: wtest/ui.title
+#: wtest/results.title
+msgid "Weighting and Doubly Robust Estimators"
+msgstr "加权与双重稳健估计量"
+
+#: balance/options/adjust/var.title
+msgid "Weights from a variable"
+msgstr "使用变量作为权重"
+
+#: package/analyses/ebal.menuSubtitle
+#: ebal/options.menuSubtitle
+msgid "Weights that match the covariate moments exactly"
+msgstr "使协变量矩精确一致的权重"
+
+#: balance/options/adjW.title
+msgid "Weights variable"
+msgstr "权重变量"
+
+#: balance/ui[0][3].label
+msgid "Weights variable (for 'Weights from a variable')"
+msgstr "权重变量（用于“使用变量作为权重”）"
+
+#: R code
+msgid "<p>Select a binary treatment and at least one covariate.</p>"
+msgstr "<p>请选择二元处理和至少一个协变量。</p>"
+
+#: R code
+msgid "<p>Select the weights variable.</p>"
+msgstr "<p>请选择权重变量。</p>"
+
+#: R code
+msgid "The weights must not be negative."
+msgstr "权重不能为负。"
+
+#: R code
+msgid "The weights are zero for every unit of a treatment group."
+msgstr "某个处理组的所有个体权重都为零。"
+
+#: R code
+msgid "the pooled standard deviation of the two groups"
+msgstr "两组合并的标准差"
+
+#: R code
+msgid "the standard deviation of the treated group"
+msgstr "处理组的标准差"
+
+#: R code
+msgid "the standard deviation of the control group"
+msgstr "控制组的标准差"
+
+#: R code
+msgid "Standardised difference = difference in means divided by %s in the unadjusted sample%s. Variance ratio = treated / control. KS = largest distance between the two distribution functions."
+msgstr "标准化差异 = 均值之差除以调整前样本中的%s%s。方差比 = 处理组 / 控制组。KS = 两个分布函数之间的最大距离。"
+
+#: R code
+msgid " (binary variables: difference in proportions)"
+msgstr "（二元变量：比例之差）"
+
+#: R code
+msgid "Observations"
+msgstr "观测数"
+
+#: R code
+msgid "Treated / control"
+msgstr "处理组 / 控制组"
+
+#: R code
+msgid "Largest absolute standardised difference"
+msgstr "标准化差异绝对值的最大值"
+
+#: R code
+msgid "Mean absolute standardised difference"
+msgstr "标准化差异绝对值的均值"
+
+#: R code
+msgid "Variables above %s"
+msgstr "超过 %s 的变量个数"
+
+#: R code
+msgid "Effective sample size (treated / control)"
+msgstr "有效样本量（处理组 / 控制组）"
+
+#: R code
+msgid "%d variable(s) remain above the threshold after adjustment: the adjustment has not balanced them."
+msgstr "调整之后仍有 %d 个变量高于阈值：调整没有使它们达到平衡。"
+
+#: R code
+msgid "The effective sample size of a group fell below half its size: a few units carry much of the weight."
+msgstr "某个组的有效样本量降到了原来的一半以下：少数个体承担了很大的权重。"
+
+#: R code
+msgid "%d observation(s) with missing values were dropped."
+msgstr "已剔除有缺失值的 %d 个观测。"
+
+#: R code
+msgid "A variable has no variation in the reference group, its standardised difference is not defined."
+msgstr "有变量在基准组内没有变化，其标准化差异无法定义。"
+
+#: R code
+msgid "Absolute standardised difference"
+msgstr "标准化差异的绝对值"
+
+#: R code
+msgid "Trimming leaves fewer than 5 observations in a treatment group; relax the trimming rule."
+msgstr "修剪之后，某个处理组的观测少于 5 个；请放宽修剪规则。"
+
+#: R code
+msgid "<p>Select an outcome, a binary treatment and at least one covariate.</p>"
+msgstr "<p>请选择结果变量、二元处理和至少一个协变量。</p>"
+
+#: R code
+msgid "%s could not be computed: %s"
+msgstr "无法计算 %s：%s"
+
+#: R code
+msgid "%s: the effective sample size of a group is below half its size, a few units carry much of the weight."
+msgstr "%s：某个组的有效样本量低于其原有大小的一半，少数个体承担了很大的权重。"
+
+#: R code
+msgid "%s: the balance conditions are not met to full precision (%s)."
+msgstr "%s：平衡条件没有达到足够的精度（%s）。"
+
+#: R code
+msgid "%s: the estimating equations are not solved to full precision (%s)."
+msgstr "%s：估计方程没有被解到足够的精度（%s）。"
+
+#: R code
+msgid "Weighted difference in means after balancing %d moment(s) of the covariates (%s balancing conditions). Standard errors are M-estimation (sandwich) standard errors that include the estimation of the balancing weights%s. Normal-based intervals."
+msgstr "对协变量的 %d 个矩做平衡之后的加权均值之差（%s 个平衡条件）。标准误是包含平衡权重估计的 M 估计（三明治）标准误%s；区间基于正态近似。"
+
+#: R code
+msgid ", clustered"
+msgstr "（考虑聚类）"
+
+#: R code
+msgid "Weights for each estimand; the group that is not reweighted keeps its sampling weights (1 without them). Weights are scaled to sum to the group size."
+msgstr "各估计目标的权重；不重新加权的组保持其抽样权重（没有则为 1）。权重经过缩放，使其和等于该组的大小。"
+
+#: R code
+msgid "Standardised difference = difference in means divided by the standard deviation of the target group (pooled for the ATE) in the unadjusted sample."
+msgstr "标准化差异 = 均值之差除以调整前样本中目标组的标准差（ATE 时取合并标准差）。"
+
+#: R code
+msgid "Entropy balancing cannot match the requested moments: the target values lie outside the range of the group being reweighted (no positive weights can reach them). Use fewer covariates or moments, or trim the sample first."
+msgstr "熵平衡无法匹配所要求的矩：目标值落在被重新加权的组的取值范围之外（任何正权重都无法达到）。请减少协变量或矩，或先对样本做修剪。"
+
+#: R code
+msgid "The variance matrix could not be computed (singular Jacobian); check collinearity and overlap."
+msgstr "无法计算方差矩阵（雅可比矩阵奇异）；请检查共线性和重叠情况。"
+
+#: R code
+msgid "A matching covariate has no variation."
+msgstr "有匹配所用的协变量没有变化。"
+
+#: R code
+msgid "The covariates are perfectly collinear or constant, the Mahalanobis distance cannot be computed; remove a redundant covariate."
+msgstr "协变量完全共线或为常数，无法计算马氏距离；请去掉多余的协变量。"
+
+#: R code
+msgid "No unit has a valid match; relax the caliper or the exact-matching variables."
+msgstr "没有任何个体有有效的匹配；请放宽卡尺或精确匹配的变量。"
+
+#: R code
+msgid "No treated unit has a valid match."
+msgstr "没有任何处理个体有有效的匹配。"
+
+#: R code
+msgid "Too few units are used as matches to fit the bias-adjustment regression."
+msgstr "被用作匹配的个体太少，无法拟合偏误调整的回归。"
+
+#: R code
+msgid "Some units have no match within the caliper; the propensity-score variance adjustment needs every unit to be matched. Widen the caliper."
+msgstr "有些个体在卡尺范围内没有匹配；倾向得分的方差调整要求每个个体都有匹配。请放宽卡尺。"
+
+#: R code
+msgid "Select a treatment variable."
+msgstr "请选择处理变量。"
+
+#: R code
+msgid "Select at least one covariate for the propensity score."
+msgstr "请至少为倾向得分选择一个协变量。"
+
+#: R code
+msgid "A variable appears in more than one role (outcome, treatment, covariates)."
+msgstr "同一个变量出现在多个角色中（结果变量、处理、协变量）。"
+
+#: R code
+msgid "The treatment %s must have exactly two values."
+msgstr "处理 %s 必须恰好有两个取值。"
+
+#: R code
+msgid "The treatment %s must be coded 0/1 with both groups present."
+msgstr "处理 %s 必须编码为 0/1，且两组都要出现。"
+
+#: R code
+msgid "Each treatment group needs at least 5 observations."
+msgstr "每个处理组至少需要 5 个观测。"
+
+#: R code
+msgid "Weights must be positive."
+msgstr "权重必须为正。"
+
+#: R code
+msgid "The covariates are perfectly collinear: %s can be written from the other covariates. Remove a redundant covariate; a numeric variable set to Nominal (for example years of education next to an indicator derived from it) is a common cause."
+msgstr "协变量完全共线：%s 可以由其他协变量表示。请去掉多余的协变量；常见原因是把数值变量设成了名义变量（例如把受教育年数和由它派生的指示变量放在一起）。"
+
+#: R code
+msgid "The propensity score model has a perfectly collinear covariate."
+msgstr "倾向得分模型中有完全共线的协变量。"
+
+#: R code
+msgid "The propensity score model does not converge: a covariate (or a combination) predicts treatment almost perfectly. Remove it, merge sparse categories, or use fewer covariates."
+msgstr "倾向得分模型没有收敛：某个协变量（或其组合）几乎完美地预测了处理。请去掉它、合并稀疏的类别，或减少协变量。"
+
+#: R code
+msgid "Unknown effect measure."
+msgstr "未知的效应度量。"
+
+#: R code
+msgid "Ratio measures must be positive."
+msgstr "比值类度量必须为正。"
+
+#: R code
+msgid "Fewer than 5 pairs with a non-zero difference; Rosenbaum bounds cannot be computed."
+msgstr "差不为零的配对少于 5 对，无法计算 Rosenbaum 边界。"
+
+#: R code
+msgid "Too few observations to fit an outcome regression in one treatment group."
+msgstr "某个处理组的观测太少，无法拟合结果回归。"
+
+#: R code
+msgid "An outcome regression has a collinear covariate in one treatment group; remove it or merge sparse categories."
+msgstr "某个处理组的结果回归中存在共线的协变量；请去掉它，或合并稀疏的类别。"
+
+#: R code
+msgid "Overlap weights are available for regression adjustment, IPW and AIPW, not for IPWRA."
+msgstr "重叠权重可用于回归调整、IPW 和 AIPW，不能用于 IPWRA。"
+
+#: R code
+msgid "Treated"
+msgstr "处理组"
+
+#: R code
+msgid "Control"
+msgstr "控制组"
+
+#: R code
+msgid "Tick at least one estimator."
+msgstr "请至少勾选一个估计量。"
+
+#: R code
+msgid "%s, %s could not be computed: %s"
+msgstr "无法计算 %s、%s：%s"
+
+#: R code
+msgid "%s, matching: %d unit(s) without a valid match were left out."
+msgstr "%s，匹配：已剔除没有有效匹配的 %d 个个体。"
+
+#: R code
+msgid "The unadjusted difference does not depend on the estimand. Balance columns are measured after the weighting or matching of each method; regression-based estimators (RA, AIPW, IPWRA) do not reweight the sample and have none. Normal-based intervals."
+msgstr "未调整的差与估计目标无关。平衡列是在各方法加权或匹配之后度量的；基于回归的估计量（RA、AIPW、IPWRA）不对样本重新加权，所以没有这些列。区间基于正态近似。"
+
+#: R code
+msgid "Effect estimate"
+msgstr "效应估计值"
+
+#: R code
+msgid "<p>Select an outcome, a binary treatment and at least one matching covariate.</p>"
+msgstr "<p>请选择结果变量、二元处理和至少一个匹配所用的协变量。</p>"
+
+#: R code
+msgid "Units with a counterfactual from matching"
+msgstr "通过匹配得到反事实的个体数"
+
+#: R code
+msgid "Units without a valid match (left out)"
+msgstr "没有有效匹配的个体数（已剔除）"
+
+#: R code
+msgid "Matches per unit (mean / maximum, ties included)"
+msgstr "每个个体的匹配个数（均值 / 最大值，含并列）"
+
+#: R code
+msgid "Units with more matches than requested because of ties"
+msgstr "因并列而匹配数多于所要求个数的个体数"
+
+#: R code
+msgid "%s: %d unit(s) have no valid match (caliper or exact-match conditions) and were left out of the estimate."
+msgstr "%s：有 %d 个个体没有有效匹配（卡尺或精确匹配条件），已从估计中剔除。"
+
+#: R code
+msgid "%s: one unit serves as the match for more than 20%% of the sample; the estimate leans heavily on it."
+msgstr "%s：有一个个体充当了样本中 20%% 以上个体的匹配，估计值严重依赖于它。"
+
+#: R code
+msgid "Matching with replacement on %s distance, %d nearest neighbour(s) with ties included%s. Abadie-Imbens heteroskedasticity-consistent standard error using %d neighbours for the conditional variances. Normal-based intervals. The ATC is obtained by exchanging the groups."
+msgstr "基于 %s 距离的有放回匹配，取最近的 %d 个邻居（含并列）%s。条件方差使用 %d 个邻居，标准误为 Abadie-Imbens 异方差一致标准误；区间基于正态近似。ATC 通过交换两组得到。"
+
+#: R code
+msgid ", with bias adjustment"
+msgstr "，带偏误调整"
+
+#: R code
+msgid "Number of times a unit is used as a match (tied matches share the use). Heavy reuse of a few units makes the estimate depend on them."
+msgstr "个体被用作匹配的次数（并列匹配平分使用次数）。少数个体被大量重复使用时，估计值会依赖它们。"
+
+#: R code
+msgid "Matched columns use the matching weights: a unit counts once if it has a counterfactual, plus the number of times it serves as a match."
+msgstr "匹配后的列使用匹配权重：有反事实的个体计一次，再加上它被用作匹配的次数。"
+
+#: R code
+msgid "With many covariates the nearest neighbours are far away and matching is biased; consider the bias adjustment."
+msgstr "协变量很多时，最近邻会离得很远，匹配会有偏；请考虑使用偏误调整。"
+
+#: R code
+msgid "%s model of the probability of treatment (%s is the treated group). Robust standard errors."
+msgstr "处理概率的 %s 模型（%s 为处理组）。稳健标准误。"
+
+#: R code
+msgid "Logit"
+msgstr "Logit"
+
+#: R code
+msgid "Probit"
+msgstr "Probit"
+
+#: R code
+msgid "c statistic (area under the ROC curve)"
+msgstr "c 统计量（ROC 曲线下面积）"
+
+#: R code
+msgid "Common support"
+msgstr "共同支撑"
+
+#: R code
+msgid "Outside the common support (treated / control)"
+msgstr "共同支撑之外（处理组 / 控制组）"
+
+#: R code
+msgid "Removed by the trimming rule (treated / control)"
+msgstr "被修剪规则剔除的个数（处理组 / 控制组）"
+
+#: R code
+msgid "The two groups have no common support: there is no overlap in the estimated propensity score."
+msgstr "两组没有共同支撑：估计的倾向得分没有任何重叠。"
+
+#: R code
+msgid "More than 20% of the observations lie outside the common support; overlap is poor and estimates will rely on extrapolation."
+msgstr "超过 20% 的观测位于共同支撑之外：重叠情况很差，估计将依赖外推。"
+
+#: R code
+msgid "Estimated propensity score"
+msgstr "估计的倾向得分"
+
+#: R code
+msgid "Density"
+msgstr "密度"
+
+#: R code
+msgid "Enter the estimate and both confidence limits."
+msgstr "请输入估计值和两个置信界限。"
+
+#: R code
+msgid "<p>Select an outcome, a binary treatment and at least one covariate, or switch to manual input.</p>"
+msgstr "<p>请选择结果变量、二元处理和至少一个协变量，或切换为手动输入。</p>"
+
+#: R code
+msgid "The outcome has no variation."
+msgstr "结果变量没有变化。"
+
+#: R code
+msgid "Doubly robust (AIPW) estimate; the standardised difference divides by the pooled within-group standard deviation of the outcome."
+msgstr "双重稳健（AIPW）估计值；标准化差异除以结果变量组内的合并标准差。"
+
+#: R code
+msgid "Confidence limit closest to the null"
+msgstr "最接近原假设的置信界限"
+
+#: R code
+msgid "A standardised mean difference d is converted to a risk ratio by exp(0.91 d), an approximation that holds best for common outcomes. "
+msgstr "标准化均值差 d 按 exp(0.91 d) 换算为风险比，这个近似在常见结局下最为准确。"
+
+#: R code
+msgid "The ratio is converted to an approximate risk ratio for a common outcome. "
+msgstr "该比值被换算为针对常见结局的近似风险比。"
+
+#: R code
+msgid "The E-value is the smallest association, on the risk-ratio scale, that an unmeasured confounder would need with both the treatment and the outcome (beyond the measured covariates) to explain the estimate away. "
+msgstr "E 值是在风险比尺度上，不可观测的混杂因素（在已测量的协变量之外）要与处理和结果变量都具有的最小关联强度，才足以把估计的效应完全解释掉。"
+
+#: R code
+msgid "The confidence interval includes the null, so the E-value of the limit is 1: the result is already compatible with no effect."
+msgstr "置信区间包含原假设值，所以该界限的 E 值为 1：结果本身已经与没有效应相容。"
+
+#: R code
+msgid "One-sided tests of a %s effect among the treated. Gamma is the factor by which unobserved confounding could change the odds of treatment between two matched units. The upper bound is the worst case; at Gamma = 1 both bounds equal the usual p-value."
+msgstr "对处理组中%s效应的单侧检验。Gamma 是不可观测的混杂因素可能使两个匹配个体接受处理的几率相差的倍数。上界是最坏情形；在 Gamma = 1 时，两个边界都等于通常的 p 值。"
+
+#: R code
+msgid "not reached"
+msgstr "未达到"
+
+#: R code
+msgid "Treated units matched"
+msgstr "已匹配的处理个体数"
+
+#: R code
+msgid "Pairs with a non-zero difference"
+msgstr "差不为零的配对数"
+
+#: R code
+msgid "Pairs in the direction of the effect"
+msgstr "与效应方向一致的配对数"
+
+#: R code
+msgid "Gamma at which the signed-rank upper bound passes 0.05"
+msgstr "符号秩检验上界超过 0.05 时的 Gamma"
+
+#: R code
+msgid "Gamma at which the sign-test upper bound passes 0.05"
+msgstr "符号检验上界超过 0.05 时的 Gamma"
+
+#: R code
+msgid "%d treated unit(s) had no valid match."
+msgstr "有 %d 个处理个体没有有效匹配。"
+
+#: R code
+msgid "The matched pairs use the ATT with replacement; a control used by several treated units appears in several pairs, which the bounds do not account for."
+msgstr "匹配对采用有放回的 ATT：被多个处理个体使用的控制个体会出现在多个配对中，而边界没有考虑这一点。"
+
+#: R code
+msgid "Signed rank"
+msgstr "符号秩"
+
+#: R code
+msgid "Sign test"
+msgstr "符号检验"
+
+#: R code
+msgid "Gamma (hidden bias)"
+msgstr "Gamma（隐性偏差）"
+
+#: R code
+msgid "Upper bound of the p-value"
+msgstr "p 值的上界"
+
+#: R code
+msgid "Overlap weights are not available for IPWRA: tick regression adjustment, IPW or AIPW."
+msgstr "重叠权重不能用于 IPWRA：请勾选回归调整、IPW 或 AIPW。"
+
+#: R code
+msgid "IPWRA is not available for overlap weights and was skipped."
+msgstr "IPWRA 不能用于重叠权重，已跳过。"
+
+#: R code
+msgid "%s, %s: the estimating equations are not solved to full precision (%s)."
+msgstr "%s、%s：估计方程没有被解到足够的精度（%s）。"
+
+#: R code
+msgid "Standard errors are M-estimation (sandwich) standard errors that include the estimation of the propensity score and the outcome regressions%s. Normal-based intervals. ATE: effect on the whole sample; ATT: on the treated; ATC: on the controls."
+msgstr "标准误是包含倾向得分和结果回归估计的 M 估计（三明治）标准误%s；区间基于正态近似。ATE：对整个样本的效应；ATT：对处理组的效应；ATC：对控制组的效应。"
+
+#: R code
+msgid "%s: some weights are more than 20 times the average: overlap is poor, IPW is unreliable here."
+msgstr "%s：有些权重超过平均值的 20 倍：重叠很差，这里 IPW 不可靠。"
+
+#: R code
+msgid "%s: the effective sample size of a group is below half its size."
+msgstr "%s：某个组的有效样本量低于其原有大小的一半。"
+
+#: R code
+msgid "Weights for each estimand; they are 1 for the group that is not reweighted. With a few very large weights the IPW estimate is unstable: consider trimming."
+msgstr "各估计目标的权重；不重新加权的组权重为 1。少数权重特别大时，IPW 估计值不稳定：请考虑修剪。"
+
+#: R code
+msgid "ATO: the effect for the population that the overlap weights favour (units whose treatment is most uncertain); it needs no trimming, the weights are bounded, and with the logit model the weighted covariate means are balanced exactly."
+msgstr "ATO：重叠权重所偏重的那部分总体（处理与否最不确定的个体）的效应；它不需要修剪，权重有界，在 logit 模型下加权后的协变量均值会精确平衡。"
+
+#: R code
+msgid "CBPS: the propensity score solves the balancing conditions for each estimand (exactly identified), so the weighted covariate means of the groups match exactly; the standard errors use those conditions in place of the likelihood score."
+msgstr "CBPS：倾向得分满足各估计目标的平衡条件（恰好识别），因此两组加权后的协变量均值精确一致；标准误用这些条件代替似然得分。"
+
+#: R code
+msgid "Trimmed by the propensity score: %d treated and %d control observation(s) removed."
+msgstr "按倾向得分修剪：剔除了 %d 个处理组观测和 %d 个控制组观测。"
+
+#: R code
+msgid "%d of %d"
+msgstr "%d / %d"
+
+#: R code
+msgid "inverse-variance"
+msgstr "逆方差"
+
+#: R code
+msgid "ATO (overlap)"
+msgstr "ATO（重叠）"
+
+#: guide
+msgid "<h3>Propensity Score and Overlap: data and setup</h3>"
+msgstr "<h3>倾向得分与重叠：数据与设置</h3>"
+
+#: guide
+msgid "<p>Estimates the probability of treatment given the covariates and shows whether treated and control units overlap.</p>"
+msgstr "<p>估计给定协变量时接受处理的概率，并展示处理组与控制组是否重叠。</p>"
+
+#: guide
+msgid "<h4>Sample data</h4>"
+msgstr "<h4>示例数据</h4>"
+
+#: guide
+msgid "age, educ, race (Nominal), married, nodegree, re74, re75 (all others Continuous or Nominal as in the file; do not set educ to Nominal)"
+msgstr "age、educ、race（名义）、married、nodegree、re74、re75（其余按文件中的连续或名义设置；不要把 educ 设为名义）"
+
+#: guide
+msgid "<p>Expected: c statistic 0.874; the median propensity score is 0.65 for the 185 treated and 0.08 for the 429 controls, so the PSID controls differ greatly from the trainees and many sit near zero.</p>"
+msgstr "<p>预期结果：c 统计量为 0.874；倾向得分的中位数在 185 名处理组个体中为 0.65，在 429 名控制组个体中为 0.08，说明 PSID 控制组与受培训者差别很大，许多人的得分接近 0。</p>"
+
+#: guide
+msgid "<h4>Data layout</h4><p>One row per unit. The treatment is 0/1, or a variable with two values (the second value is the treated group). Covariates may be numeric or nominal. Rows with a missing value in any used variable are dropped and counted.</p>"
+msgstr "<h4>数据布局</h4><p>每个个体一行。处理为 0/1，或有两个取值的变量（第二个取值为处理组）。协变量可以是数值型或名义变量。所用变量中任一变量有缺失值的行会被剔除并给出个数。</p>"
+
+#: guide
+msgid "<h3>Weighting and Doubly Robust Estimators: data and setup</h3>"
+msgstr "<h3>加权与双重稳健估计量：数据与设置</h3>"
+
+#: guide
+msgid "<p>Estimates the effect of a binary treatment when all confounders are observed, with regression adjustment, weighting and doubly robust estimators.</p>"
+msgstr "<p>当所有混杂因素都被观测到时，用回归调整、加权和双重稳健估计量来估计二元处理的效应。</p>"
+
+#: guide
+msgid "All three (default)"
+msgstr "三者都要（默认）"
+
+#: guide
+msgid "<p>Expected (sample values ATE 0.994, ATT 1.163, ATC 0.835; naive difference 1.70). The estimates are close to the sample values but not equal to them:</p>"
+msgstr "<p>预期结果（样本中的值为 ATE 0.994、ATT 1.163、ATC 0.835；朴素之差为 1.70）。估计值接近样本中的值，但并不相等：</p>"
+
+#: guide
+msgid "<p>Standard errors are about 0.04 to 0.06.</p>"
+msgstr "<p>标准误约为 0.04 到 0.06。</p>"
+
+#: guide
+msgid "<p><b>Overlap weights.</b> Set <i>Estimand</i> to <i>Overlap-weighted effect (ATO)</i>: RA 1.018 (s.e. 0.040), IPW 1.018 (0.040), AIPW 1.016 (0.040); IPWRA is skipped with a note. <b>CBPS.</b> Set <i>Propensity score model</i> to <i>Covariate balancing (CBPS, exact)</i> with all three estimands: IPW 1.014 (0.042) for the ATE, 1.171 (0.046) for the ATT and 0.858 (0.047) for the ATC, close to the doubly robust values, while IPW with the logit score gave 1.037, 1.191 and 0.886.</p>"
+msgstr "<p><b>重叠权重。</b>把<i>估计目标</i>设为<i>重叠加权效应（ATO）</i>：RA 1.018（标准误 0.040），IPW 1.018（0.040），AIPW 1.016（0.040）；IPWRA 会被跳过并给出说明。<b>CBPS。</b>把<i>倾向得分模型</i>设为<i>协变量平衡（CBPS，精确）</i>并同时求三个估计目标：IPW 的 ATE 为 1.014（0.042），ATT 为 1.171（0.046），ATC 为 0.858（0.047），接近双重稳健的值；而用 logit 得分的 IPW 给出的是 1.037、1.191 和 0.886。</p>"
+
+#: guide
+msgid "<p>Covariates are used in the propensity score; covariates in <i>Extra outcome-model covariates</i> enter the outcome regressions in addition to them (a variable can sit in one box only).</p>"
+msgstr "<p>协变量用于倾向得分；放在<i>结果模型中额外的协变量</i>中的变量，除此之外还会进入结果回归（同一个变量只能放在一个框中）。</p>"
+
+#: guide
+msgid "<h3>Covariate Balance: data and setup</h3>"
+msgstr "<h3>协变量平衡：数据与设置</h3>"
+
+#: guide
+msgid "<p>Compares the covariates of treated and control units, with and without weights, to judge whether the comparison is fair.</p>"
+msgstr "<p>比较处理组与控制组的协变量（不加权与加权），判断这样的比较是否公平。</p>"
+
+#: guide
+msgid "<p>Expected: before weighting the largest absolute standardised difference is 1.877 (white) and 8 of the 9 variables exceed 0.1; after weighting the largest is 0.119 (age) and 1 variable exceeds 0.1. The effective sample size of the controls falls from 429 to about 100.</p>"
+msgstr "<p>预期结果：加权之前，标准化差异绝对值的最大值为 1.877（white），9 个变量中有 8 个超过 0.1；加权之后，最大值为 0.119（age），只有 1 个变量超过 0.1。控制组的有效样本量从 429 降到约 100。</p>"
+
+#: guide
+msgid "<h4>Data layout</h4><p>One row per unit; the treatment is 0/1 or has two values (the second is the treated group). Nominal covariates give one row per level. To check weights made elsewhere (for example matching weights), choose <i>Weights from a variable</i> and select the variable.</p>"
+msgstr "<h4>数据布局</h4><p>每个个体一行；处理为 0/1，或有两个取值（第二个为处理组）。名义协变量每个水平占一行。要检查在别处得到的权重（例如匹配权重），请选择<i>使用变量作为权重</i>并选定该变量。</p>"
+
+#: guide
+msgid "<h3>Entropy Balancing: data and setup</h3>"
+msgstr "<h3>熵平衡：数据与设置</h3>"
+
+#: guide
+msgid "<p>Finds weights that make the covariate means (optionally variances and skewness) of the comparison group equal those of the target group, then compares weighted outcomes.</p>"
+msgstr "<p>求出使比较组的协变量均值（还可选方差和偏度）与目标组相等的权重，再比较加权后的结果变量。</p>"
+
+#: guide
+msgid "<p>Expected (sample ATT 1.163): effect 1.171, standard error 0.046; the covariate means match exactly after balancing. On the <b>LaLonde</b> data (outcome re78, ATT, means) the effect is 1,273 with standard error 790.</p>"
+msgstr "<p>预期结果（样本的 ATT 为 1.163）：效应为 1.171，标准误为 0.046；平衡之后协变量均值精确一致。在 <b>LaLonde</b> 数据上（结果变量 re78，ATT，均值），效应为 1,273，标准误为 790。</p>"
+
+#: guide
+msgid "<h3>Matching Estimators: data and setup</h3>"
+msgstr "<h3>匹配估计量：数据与设置</h3>"
+
+#: guide
+msgid "<p>Estimates the effect of a binary treatment by comparing each unit with the most similar units of the other group.</p>"
+msgstr "<p>把每个个体与另一组中最相似的个体相比较，来估计二元处理的效应。</p>"
+
+#: guide
+msgid "<p>Expected (sample ATT 1.163): with one neighbour and Mahalanobis distance the estimate is close to it; with the bias adjustment it is closer and the standard error smaller. Unadjusted nearest-neighbour matching is biased when there are several continuous covariates.</p>"
+msgstr "<p>预期结果（样本的 ATT 为 1.163）：取一个邻居并使用马氏距离时，估计值接近它；加上偏误调整后更接近，标准误也更小。当有多个连续协变量时，未调整的最近邻匹配是有偏的。</p>"
+
+#: guide
+msgid "<h4>Data layout</h4><p>One row per unit. Matching covariates may be numeric or nominal. <i>Exact-match variables</i> must agree exactly between a unit and its matches; units with no match are left out and counted. Bias-adjustment covariates default to the matching covariates.</p>"
+msgstr "<h4>数据布局</h4><p>每个个体一行。匹配所用的协变量可以是数值型或名义变量。<i>要求精确匹配的变量</i>必须在个体与其匹配对象之间完全一致；没有匹配的个体会被剔除并给出个数。偏误调整的协变量默认与匹配所用的协变量相同。</p>"
+
+#: guide
+msgid "<h3>Compare Matching and Weighting Estimators: data and setup</h3>"
+msgstr "<h3>比较匹配与加权估计量：数据与设置</h3>"
+
+#: guide
+msgid "<p>Runs the estimators of this module on the same data, covariates and estimand, so you can see whether the conclusion depends on the method.</p>"
+msgstr "<p>在相同的数据、协变量和估计目标下运行本模块的各个估计量，以便观察结论是否依赖于所用的方法。</p>"
+
+#: guide
+msgid "<p>Expected (sample ATT 1.163): unadjusted 1.704; RA 1.173; IPW 1.191; AIPW 1.172; IPWRA 1.171; matching (one neighbour, bias adjustment) 1.196; entropy balancing 1.171. The unadjusted difference is far off, the adjusted ones agree. On the <b>LaLonde</b> data (ATT) they range from about 30 (matching) to 1,650 (RA), which is the instability the example is known for.</p>"
+msgstr "<p>预期结果（样本的 ATT 为 1.163）：未调整 1.704；RA 1.173；IPW 1.191；AIPW 1.172；IPWRA 1.171；匹配（一个邻居，带偏误调整）1.196；熵平衡 1.171。未调整之差偏离很大，而各调整后的估计值彼此一致。在 <b>LaLonde</b> 数据上（ATT），它们从约 30（匹配）到 1,650（RA）不等，这正是这个例子以不稳定著称的原因。</p>"
+
+#: guide
+msgid "<h3>Sensitivity to Unobserved Confounding: data and setup</h3>"
+msgstr "<h3>对未观测混杂的敏感性：数据与设置</h3>"
+
+#: guide
+msgid "<p>Asks how strong a confounder you did not measure would have to be to overturn the result.</p>"
+msgstr "<p>询问一个你没有测量的混杂因素需要多强，才能推翻这个结果。</p>"
+
+#: guide
+msgid "<b>Simulated hidden confounder</b> (true effect 1.0)"
+msgstr "<b>Simulated hidden confounder</b>（真实效应 1.0）"
+
+#: guide
+msgid "<p>Expected: the doubly robust ATT is 1.477 (the hidden confounder biases it upward); standardised difference 0.90; E-value 3.96, and 3.64 for the confidence limit. Rosenbaum bounds with one match per treated unit (908 pairs): the signed-rank upper bound passes 0.05 at Gamma = 6.97, the sign test at 3.59. Note that the bounds measure how much hidden bias the <i>significance</i> can take, not how large the bias already is.</p>"
+msgstr "<p>预期结果：双重稳健的 ATT 为 1.477（隐藏的混杂因素使它偏高），标准化差异 0.90；E 值为 3.96，置信界限的 E 值为 3.64。每个处理个体取一个匹配的 Rosenbaum 边界（908 对）：符号秩检验的上界在 Gamma = 6.97 处超过 0.05，符号检验在 3.59 处。请注意，这些边界度量的是<i>显著性</i>能够承受多大的隐性偏差，而不是偏差本身已有多大。</p>"
+
+#: guide
+msgid "<h4>Manual input</h4><p>To assess an estimate from elsewhere, choose <i>Enter an estimate</i>, the effect measure, the estimate and its confidence limits.</p>"
+msgstr "<h4>手动输入</h4><p>要评估来自别处的估计值，请选择<i>输入估计值及其置信界限</i>，再给出效应度量、估计值及其置信界限。</p>"
+
+#: guide
+msgid "<h3>Propensity Score and Overlap: method notes</h3>"
+msgstr "<h3>倾向得分与重叠：方法说明</h3>"
+
+#: guide
+msgid "<h4>What it does</h4><p>The propensity score is the probability of being treated given the covariates, estimated by logit or probit. Under selection on observables, comparing units with the same score removes the bias from the covariates (Rosenbaum and Rubin 1983).</p>"
+msgstr "<h4>功能</h4><p>倾向得分是给定协变量时接受处理的概率，用 logit 或 probit 估计。在基于可观测变量的选择下，比较得分相同的个体可以消除协变量带来的偏误（Rosenbaum and Rubin 1983）。</p>"
+
+#: guide
+msgid "<h4>Results</h4><ul><li><b>Model</b>: coefficients with heteroskedasticity-robust standard errors. The c statistic is the area under the ROC curve: 0.5 means the covariates do not predict treatment.</li>"
+msgstr "<h4>结果</h4><ul><li><b>模型</b>：系数及其异方差稳健标准误。c 统计量是 ROC 曲线下面积，0.5 表示协变量无法预测处理。</li>"
+
+#: guide
+msgid "<li><b>Overlap</b>: the score distribution by group. Where one group has no counterpart the effect cannot be estimated without extrapolating. The common support is the range covered by both groups.</li>"
+msgstr "<li><b>重叠</b>：各组的得分分布。当某一组在某个范围内没有对应的对象时，不做外推就无法估计效应。共同支撑是两组都覆盖的范围。</li>"
+
+#: guide
+msgid "<li><b>Trimming</b>: drops observations outside the common range, outside 0.1 to 0.9 (Crump et al. 2009) or outside bounds you set. The count is reported; trimmed estimates describe the retained population.</li></ul>"
+msgstr "<li><b>修剪</b>：剔除共同取值范围之外、0.1 至 0.9 之外（Crump et al. 2009），或你设定的界限之外的观测；会给出个数。修剪后的估计值描述的是保留下来的那部分总体。</li></ul>"
+
+#: guide
+msgid "<h4>Limits</h4><p>The score cannot be estimated when a covariate predicts treatment almost perfectly; the analysis then says so. A well-fitting score is not the goal: balance is (see Covariate Balance).</p>"
+msgstr "<h4>局限</h4><p>当某个协变量几乎完美地预测处理时，无法估计得分，分析会提示这一点。目标不是让得分拟合得好，而是实现平衡（见“协变量平衡”）。</p>"
+
+#: guide
+msgid "<h3>Weighting and Doubly Robust Estimators: method notes</h3>"
+msgstr "<h3>加权与双重稳健估计量：方法说明</h3>"
+
+#: guide
+msgid "<h4>What it does</h4><p>Four estimators of the average treatment effect (ATE), the effect on the treated (ATT) or on the controls (ATC) when all confounders are observed:</p>"
+msgstr "<h4>功能</h4><p>当所有混杂因素都被观测到时，用于估计平均处理效应（ATE）、对处理组的效应（ATT）或对控制组的效应（ATC）的四种估计量：</p>"
+
+#: guide
+msgid "<ul><li><b>RA</b>: separate linear outcome regressions in each group, predicted for everyone.</li>"
+msgstr "<ul><li><b>RA</b>：在每个组内分别做线性的结果回归，并对所有人做预测。</li>"
+
+#: guide
+msgid "<li><b>IPW</b>: weighted means with weights from the propensity score (normalised, as in Stata's teffects ipw).</li>"
+msgstr "<li><b>IPW</b>：用由倾向得分得到的权重求加权均值（与 Stata 的 teffects ipw 一样做了归一化）。</li>"
+
+#: guide
+msgid "<li><b>AIPW</b>: regression adjustment plus a weighted correction of its residuals; consistent if either the outcome model or the score is correct.</li>"
+msgstr "<li><b>AIPW</b>：回归调整再加上对其残差的加权修正；只要结果模型或得分模型之一正确，估计就是一致的。</li>"
+
+#: guide
+msgid "<li><b>IPWRA</b>: outcome regressions weighted by the inverse probabilities; also doubly robust.</li></ul>"
+msgstr "<li><b>IPWRA</b>：用逆概率加权的结果回归；同样是双重稳健的。</li></ul>"
+
+#: guide
+msgid "<h4>Standard errors</h4><p>All estimators are solved as moment conditions and the covariance is the M-estimation sandwich, so the uncertainty of the estimated propensity score and of the regressions is included. With a cluster variable the moments are summed within clusters. The intervals are normal-based.</p>"
+msgstr "<h4>标准误</h4><p>所有估计量都作为矩条件求解，协方差采用 M 估计的三明治形式，所以估计的倾向得分和回归的不确定性都被计入。给定聚类变量时，矩在聚类内求和。区间基于正态近似。</p>"
+
+#: guide
+msgid "<h4>Options</h4><ul><li><b>Estimand</b>: all three (the default, one block of rows per estimand) or one of ATE, ATT, ATC. The ATC is obtained by exchanging the groups.</li>"
+msgstr "<h4>选项</h4><ul><li><b>估计目标</b>：三者都要（默认，每个估计目标一块行），或 ATE、ATT、ATC 之一。ATC 通过交换两组得到。</li>"
+
+#: guide
+msgid "<li><b>Overlap-weighted effect (ATO)</b>: the effect for the population in which treated and control units overlap most (Li, Morgan and Zaslavsky, 2018). Treated units get the weight 1 - e(x) and control units e(x), so units with scores near 0 or 1 count little; the weights are bounded, no trimming is needed, and with the logit model the weighted covariate means of the two groups are exactly equal. Available for RA, IPW and AIPW; the effect is not the ATE, so it can differ from it when effects vary.</li>"
+msgstr "<li><b>重叠加权效应（ATO）</b>：处理组与控制组重叠最多的那部分总体的效应（Li, Morgan and Zaslavsky, 2018）。处理组个体的权重为 1 − e(x)，控制组个体的权重为 e(x)，所以得分接近 0 或 1 的个体几乎不起作用；权重有界，不需要修剪，在 logit 模型下两组加权后的协变量均值完全相等。可用于 RA、IPW 和 AIPW；这个效应不是 ATE，效应因人而异时可能与 ATE 不同。</li>"
+
+#: guide
+msgid "<li><b>Covariate balancing score (CBPS)</b>: the propensity score model whose coefficients make the weighted covariate means of the groups equal exactly (Imai and Ratkovic, 2014, the exactly identified version), instead of maximising the likelihood. It is chosen separately for each estimand. It can cure the poor balance that a misspecified logit gives and the standard errors include its estimation.</li>"
+msgstr "<li><b>协变量平衡得分（CBPS）</b>：这种倾向得分模型的系数，使两组加权后的协变量均值精确相等（Imai and Ratkovic, 2014，恰好识别的版本），而不是最大化似然函数。它针对每个估计目标分别选取。它可以修正设定错误的 logit 造成的平衡不良，标准误也包含了它的估计。</li>"
+
+#: guide
+msgid "<li><b>Trimming</b>: as in Propensity Score and Overlap; the propensity score is first fitted on all units, units are dropped, and everything is re-estimated on the rest.</li>"
+msgstr "<li><b>修剪</b>：与“倾向得分与重叠”相同；先用全部个体拟合倾向得分，剔除个体后，再用其余个体重新估计一切。</li>"
+
+#: guide
+msgid "<li><b>Weight diagnostics</b>: the extreme weights and the effective sample size; a few large weights make IPW unstable.</li></ul>"
+msgstr "<li><b>权重诊断</b>：极端权重与有效样本量；少数很大的权重会使 IPW 不稳定。</li></ul>"
+
+#: guide
+msgid "<h4>Limits</h4><p>Valid only if every confounder is in the data and treated and control units overlap. The outcome models are linear in the covariates; add squares and interactions as variables to relax that.</p>"
+msgstr "<h4>局限</h4><p>只有当每个混杂因素都在数据中，且处理组与控制组有重叠时才成立。结果模型对协变量是线性的；要放宽这一点，请把平方项和交互项作为变量加进来。</p>"
+
+#: guide
+msgid "<h3>Covariate Balance: method notes</h3>"
+msgstr "<h3>协变量平衡：方法说明</h3>"
+
+#: guide
+msgid "<h4>What it does</h4><p>Under selection on observables a comparison is credible only if treated and comparison units look alike on the covariates. This analysis measures the remaining differences, before and after the adjustment you choose.</p>"
+msgstr "<h4>功能</h4><p>在基于可观测变量的选择下，只有当处理组与比较组在协变量上相似时，这样的比较才可信。该分析度量你所选的调整之前和之后仍然存在的差异。</p>"
+
+#: guide
+msgid "<h4>Statistics</h4><ul><li><b>Standardised difference</b>: difference in means divided by a standard deviation taken from the unadjusted sample (pooled for the ATE, treated for the ATT, control for the ATC, unless you choose otherwise). Values above about 0.1 are usually considered imbalance. It does not depend on the sample size, unlike a t test.</li>"
+msgstr "<h4>统计量</h4><ul><li><b>标准化差异</b>：均值之差除以由调整前样本得到的标准差（除非另行选择，ATE 用合并标准差，ATT 用处理组标准差，ATC 用控制组标准差）。超过约 0.1 通常被视为不平衡。与 t 检验不同，它不依赖于样本量。</li>"
+
+#: guide
+msgid "<li><b>Variance ratio</b>: treated over control variance; it should be near 1 (roughly 0.5 to 2).</li>"
+msgstr "<li><b>方差比</b>：处理组方差除以控制组方差，应当接近 1（大致在 0.5 到 2 之间）。</li>"
+
+#: guide
+msgid "<li><b>KS</b>: the largest gap between the two distribution functions; it looks beyond the mean.</li></ul>"
+msgstr "<li><b>KS</b>：两个分布函数之间的最大差距，能看出均值之外的差异。</li></ul>"
+
+#: guide
+msgid "<h4>Adjustments</h4><p>Inverse probability weights come from the propensity score of the chosen link; entropy balancing weights match the means (or more moments) exactly; a weights variable lets you check weights made elsewhere. Weighted statistics use the weights as reliability weights.</p>"
+msgstr "<h4>调整</h4><p>逆概率权重由所选连接函数的倾向得分得出；熵平衡权重使均值（或更多的矩）精确一致；权重变量可以让你检查在别处得到的权重。加权统计量把权重当作可靠性权重使用。</p>"
+
+#: guide
+msgid "<h4>Limits</h4><p>Balance on the observed covariates says nothing about unobserved ones. Binary variables are standardised like the others with a sample standard deviation (the cobalt package uses sqrt(p(1-p)) for them, which differs by a factor of about sqrt((n-1)/n)). Variables are not tested for significance on purpose.</p>"
+msgstr "<h4>局限</h4><p>可观测协变量上的平衡，并不能说明不可观测协变量的情况。二元变量也与其他变量一样，用样本标准差做标准化（cobalt 包对它们使用 sqrt(p(1−p))，两者相差约 sqrt((n−1)/n) 倍）。不对各变量做显著性检验，这是有意为之。</p>"
+
+#: guide
+msgid "<h3>Entropy Balancing: method notes</h3>"
+msgstr "<h3>熵平衡：方法说明</h3>"
+
+#: guide
+msgid "<h4>What it does</h4><p>Entropy balancing (Hainmueller 2012) reweights the comparison group (both groups for the ATE) so that chosen moments of the covariates equal those of the target. Among all weights that do so it takes the ones closest to uniform (Kullback-Leibler distance). Balance is exact by construction, so no balance-and-check loop is needed.</p>"
+msgstr "<h4>功能</h4><p>熵平衡（Hainmueller 2012）对比较组（ATE 时为两组）重新加权，使协变量的指定矩与目标组相等。在所有能做到这一点的权重中，它选取最接近均匀的那一组（Kullback-Leibler 距离）。平衡在构造上就是精确的，所以不需要反复“平衡—检查”。</p>"
+
+#: guide
+msgid "<h4>Options</h4><ul><li><b>Moments</b>: means only, or also variances (squares) or skewness (cubes) of the non-binary covariates.</li>"
+msgstr "<h4>选项</h4><ul><li><b>矩</b>：只平衡均值，或同时平衡非二元协变量的方差（平方）或偏度（立方）。</li>"
+
+#: guide
+msgid "<li><b>Estimand</b>: ATT reweights the controls to the treated; ATC the treated to the controls; ATE both to the whole sample.</li></ul>"
+msgstr "<li><b>估计目标</b>：ATT 把控制组重新加权到处理组，ATC 把处理组重新加权到控制组，ATE 把两组都加权到整个样本。</li></ul>"
+
+#: guide
+msgid "<h4>Standard errors</h4><p>The weights, the target means and the weighted outcome means are solved as moment conditions, and the covariance is the M-estimation sandwich; the uncertainty of the weights is included. With a cluster variable the moments are summed within clusters.</p>"
+msgstr "<h4>标准误</h4><p>权重、目标均值和加权后的结果变量均值都作为矩条件求解，协方差采用 M 估计的三明治形式，权重的不确定性被计入。给定聚类变量时，矩在聚类内求和。</p>"
+
+#: guide
+msgid "<h4>Limits</h4><p>If the target moments lie outside what positive weights can reach, no solution exists and the analysis stops with a message: use fewer covariates or moments. Exact balance on many moments can give a few very large weights; check the effective sample size. It requires that all confounders are observed.</p>"
+msgstr "<h4>局限</h4><p>如果目标矩落在正权重所能达到的范围之外，就没有解，分析会给出提示并停止：请减少协变量或矩。对许多矩要求精确平衡时，可能出现少数非常大的权重；请检查有效样本量。它要求所有混杂因素都被观测到。</p>"
+
+#: guide
+msgid "<h3>Matching Estimators: method notes</h3>"
+msgstr "<h3>匹配估计量：方法说明</h3>"
+
+#: guide
+msgid "<h4>What it does</h4><p>For every unit whose counterfactual is needed (all units for the ATE, the treated for the ATT, the controls for the ATC) the outcome of the nearest units in the other group is used in its place. Matching is with replacement, so a unit can serve many times, and all ties for the k-th neighbour are included (Abadie and Imbens 2006, 2011).</p>"
+msgstr "<h4>功能</h4><p>对每个需要反事实的个体（ATE 为全部个体，ATT 为处理组，ATC 为控制组），用另一组中最近的若干个体的结果来代替。匹配是有放回的，所以一个个体可以被多次使用，与第 k 个邻居并列的个体都会被纳入（Abadie and Imbens 2006, 2011）。</p>"
+
+#: guide
+msgid "<h4>Options</h4><ul><li><b>Distance</b>: Mahalanobis (the covariates are rescaled by their covariance matrix), inverse variance (diagonal), or Euclidean on the raw covariates.</li>"
+msgstr "<h4>选项</h4><ul><li><b>距离</b>：马氏距离（协变量按其协方差矩阵重新标度）、逆方差（对角），或在原始协变量上的欧氏距离。</li>"
+
+#: guide
+msgid "<li><b>Bias adjustment</b>: matching on continuous covariates is biased because matches are not exact; the adjustment corrects each match with a linear outcome regression fitted in the other group.</li>"
+msgstr "<li><b>偏误调整</b>：在连续协变量上匹配会有偏，因为匹配并不精确；调整是用在另一组中拟合的线性结果回归，对每个匹配做修正。</li>"
+
+#: guide
+msgid "<li><b>Exact matching and caliper</b>: restrict matches to the same value of some variables or to a maximum distance. Units left without a match are excluded and counted, and the estimand then refers to the remaining units (Stata's teffects stops instead).</li></ul>"
+msgstr "<li><b>精确匹配与卡尺</b>：把匹配限制在某些变量取值相同的个体，或限制在最大距离之内。没有匹配的个体会被排除并给出个数，此时估计目标指的是其余个体（Stata 的 teffects 则会直接停止）。</li></ul>"
+
+#: guide
+msgid "<h4>Standard errors</h4><p>The Abadie-Imbens heteroskedasticity-consistent estimator, which accounts for the fact that matching reuses units. Each unit's conditional variance is estimated from the unit and its nearest neighbours in the same group (default 2 neighbours). The bootstrap is not valid for matching with a fixed number of neighbours.</p>"
+msgstr "<h4>标准误</h4><p>采用 Abadie-Imbens 异方差一致估计量，它考虑了匹配会重复使用个体这一事实。每个个体的条件方差由该个体及其同组中最近的邻居估计（默认 2 个邻居）。对邻居个数固定的匹配，自助法并不成立。</p>"
+
+#: guide
+msgid "<h4>Limits</h4><p>Requires all confounders to be observed and overlap. With more than a few continuous covariates the matches are far away: use the bias adjustment. The caliper is in the units of the chosen distance.</p>"
+msgstr "<h4>局限</h4><p>要求所有混杂因素都被观测到，并且存在重叠。连续协变量多于几个时，匹配对象会离得很远：请使用偏误调整。卡尺以所选距离的单位计。</p>"
+
+#: guide
+msgid "<h3>Compare Matching and Weighting Estimators: method notes</h3>"
+msgstr "<h3>比较匹配与加权估计量：方法说明</h3>"
+
+#: guide
+msgid "<h4>What it does</h4><p>Estimates the same ATE, ATT or ATC with the unadjusted difference, regression adjustment, IPW, AIPW, IPWRA, nearest-neighbour matching and entropy balancing, using the same covariates. All of them assume that the covariates contain every confounder, so agreement is reassuring about the method, not about that assumption.</p>"
+msgstr "<h4>功能</h4><p>用未调整之差、回归调整、IPW、AIPW、IPWRA、最近邻匹配和熵平衡，在相同的协变量下估计同一个 ATE、ATT 或 ATC。它们都假定协变量包含了所有混杂因素，所以结果一致只能说明方法可靠，并不能说明这一假定成立。</p>"
+
+#: guide
+msgid "<h4>Reading the table</h4><ul><li>Large differences between methods point to poor overlap or a misspecified model; check the overlap and balance analyses.</li>"
+msgstr "<h4>如何阅读表格</h4><ul><li>各方法之间差异很大，提示重叠较差或模型设定有误；请检查重叠与平衡分析。</li>"
+
+#: guide
+msgid "<li>The balance columns give the largest absolute standardised difference after the weighting or matching of each method; entropy balancing is exact for the means by construction.</li>"
+msgstr "<li>平衡列给出各方法在加权或匹配之后标准化差异绝对值的最大值；熵平衡在构造上使均值精确一致。</li>"
+
+#: guide
+msgid "<li>A method that fails (for example entropy balancing when the target moments cannot be reached) is reported in the notes and the others still run.</li></ul>"
+msgstr "<li>失败的方法（例如目标矩无法达到时的熵平衡）会在说明中报告，其余方法照常运行。</li></ul>"
+
+#: guide
+msgid "<h4>Limits</h4><p>Standard errors come from each method (M-estimation for the weighting estimators, Abadie-Imbens for matching) and are not comparable in size when the methods use different parts of the sample. Sampling weights and clusters are not available here; use the individual analyses.</p>"
+msgstr "<h4>局限</h4><p>标准误来自各方法自身（加权估计量用 M 估计，匹配用 Abadie-Imbens），当各方法使用样本的不同部分时，大小并不可比。这里不支持抽样权重和聚类；请使用各个单独的分析。</p>"
+
+#: guide
+msgid "<h3>Sensitivity to Unobserved Confounding: method notes</h3>"
+msgstr "<h3>对未观测混杂的敏感性：方法说明</h3>"
+
+#: guide
+msgid "<h4>E-value</h4><p>VanderWeele and Ding (2017): the minimum strength of association, on the risk-ratio scale, that an unmeasured confounder would need with both treatment and outcome to explain the estimate away. It is reported for the estimate and for the confidence limit closest to the null (1 if the interval includes the null). A standardised mean difference d is converted by RR = exp(0.91 d); odds and hazard ratios of common outcomes are converted by their usual approximations. An E-value is not a probability and has no threshold; judge it against the confounders you can think of.</p>"
+msgstr "<h4>E 值</h4><p>VanderWeele and Ding (2017)：在风险比尺度上，不可观测的混杂因素要与处理和结果变量都具有的最小关联强度，才足以把估计效应完全解释掉。它会针对估计值，以及最接近原假设的置信界限给出（若区间包含原假设值则为 1）。标准化均值差 d 按 RR = exp(0.91 d) 换算；常见结局的比值比和风险比按通常的近似换算。E 值不是概率，也没有阈值；请与你能想到的混杂因素相比较来判断。</p>"
+
+#: guide
+msgid "<h4>Rosenbaum bounds</h4><p>For matched pairs, hidden bias is measured by Gamma, the factor by which two matched units may differ in their odds of treatment. For each Gamma the table gives the lower and upper bound of the one-sided p-value of the sign test (exact) and of the Wilcoxon signed-rank test (normal approximation). The result is considered sensitive at the Gamma where the upper bound crosses 0.05. The pairs come from one-to-one (or k) nearest-neighbour matching of the treated (ATT) without replacement restrictions; controls used more than once make the pairs dependent, which the bounds ignore.</p>"
+msgstr "<h4>Rosenbaum 边界</h4><p>对匹配对，隐性偏差用 Gamma 度量，即两个匹配个体接受处理的几率可以相差的倍数。对每个 Gamma，表中给出符号检验（精确）和 Wilcoxon 符号秩检验（正态近似）的单侧 p 值的下界和上界。当上界超过 0.05 时对应的 Gamma，就认为结果是敏感的。匹配对来自对处理组（ATT）的一对一（或 k 个）最近邻匹配，对有放回没有限制；被多次使用的控制个体会使各配对相互依赖，而边界忽略了这一点。</p>"
+
+#: guide
+msgid "<h4>Limits</h4><p>Both tools assume the measured covariates are properly handled; they say how fragile the result is, not whether it is wrong.</p>"
+msgstr "<h4>局限</h4><p>这两种工具都假定已测量的协变量得到了恰当处理；它们说明结果有多脆弱，而不能说明它是否错误。</p>"
+
+#: guide
+msgid "Dataset"
+msgstr "数据集"
+
+#: guide
+msgid "Field"
+msgstr "字段"
+
+#: guide
+msgid "Set to"
+msgstr "设置为"
+
+#: guide
+msgid "Treatment"
+msgstr "处理"
+
+#: guide
+msgid "Moments"
+msgstr "矩"
+
+#: guide
+msgid "<p><i>Open the sample data from File &gt; Open &gt; Data Library &gt; Matching and Weighting Family; the library lists each data set by the bold name below.</i></p>"
+msgstr "<p><i>示例数据请从 文件 &gt; 打开 &gt; 数据库 &gt; Matching and Weighting Family 中打开；库中各数据集以下面的粗体名称列出。</i></p>"
+
