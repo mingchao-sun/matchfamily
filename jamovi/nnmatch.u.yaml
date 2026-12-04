@@ -25,28 +25,28 @@ children:
                   height: small
                   maxItemCount: 1
           - type: TargetLayoutBox
-            label: Matching covariates
+            label: Matching Covariates
             children:
                 - type: VariablesListBox
                   name: covs
                   isTarget: true
                   height: small
           - type: TargetLayoutBox
-            label: Bias-adjustment covariates (default matching covariates)
+            label: Bias-Adjustment Covariates
             children:
                 - type: VariablesListBox
                   name: adjvars
                   isTarget: true
                   height: small
           - type: TargetLayoutBox
-            label: Exact-match variables
+            label: Exact-Match Variables
             children:
                 - type: VariablesListBox
                   name: exact
                   isTarget: true
                   height: small
     - type: CollapseBox
-      label: Estimand and matching
+      label: Estimand and Matching
       collapsed: true
       children:
           - type: ComboBox
@@ -79,13 +79,3 @@ children:
             name: showMatches
           - type: CheckBox
             name: showBalance
-    - type: CollapseBox
-      label: Output
-      collapsed: true
-      children:
-          - type: CheckBox
-            name: showHelp
-            label: Method notes
-          - type: CheckBox
-            name: showGuide
-            label: Data and setup guide

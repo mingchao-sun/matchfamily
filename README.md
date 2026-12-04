@@ -16,7 +16,7 @@ written in base R (no dependency on `MatchIt`, `WeightIt`, `Matching` or `cobalt
 | **Compare Estimators** | Unadjusted difference, RA, IPW, AIPW, IPWRA, matching and entropy balancing side by side with a forest plot and the balance each achieves |
 | **Sensitivity to Unobserved Confounding** | E-value for an estimate from the data or typed in (standardised mean difference, risk, odds and hazard ratios); Rosenbaum bounds for matched pairs (sign and signed-rank tests, critical Gamma, plot) |
 
-Every analysis has *Method notes* and *Data and setup guide* in its Output section.
+Each analysis has a documentation page with the sample data, the expected results and the method notes in [docs/](docs/en/README.md) (English, [日本語](docs/ja/README.md), [中文](docs/zh/README.md)).
 
 ## Install
 - **jamovi library**: in jamovi open the modules button (top right), *jamovi library*, find *Matching and Weighting Family* and install (once the module is listed).
@@ -62,7 +62,7 @@ Papers and R packages behind each analysis appear in the References section of t
 | Overlap weights (ATO) | `PSweight` | Estimates and standard errors agree |
 | CBPS (exactly identified) | `CBPS` | Balance error 3e-15 (the package itself reaches about 6e-4) |
 
-`../stata_validation/` holds the Stata scripts (`14_teffects.do`, `15_ebalance.do`, `16_nnmatch.do`) and the comparison scripts. `tests/smoke.R` runs every analysis headless (dozens of scenarios, including bad input).
+`../stata_validation/` holds the Stata scripts (`14_teffects.do`, `15_ebalance.do`, `16_nnmatch.do`) and the comparison scripts. `tests/testthat/test-smoke.R` runs every analysis headless (dozens of scenarios, including bad input).
 
 ## Known limitations
 - All estimators assume that the covariates contain every confounder and that treated and control units overlap. The sensitivity analysis says how fragile that assumption is; it does not test it.
@@ -74,8 +74,9 @@ Papers and R packages behind each analysis appear in the References section of t
 
 ## Notes for developers
 - Layout: `R/engine_*.R` is plain R with no jamovi dependency; `R/*.b.R` and `jamovi/*.yaml` are the jamovi front end.
-- Tests: `Rscript tests/smoke.R`, `tests/reference_m2.R` to `reference_m5.R` (need `cobalt`, `WeightIt`, `Matching`, `EValue`, `rbounds`, `PSweight`, `CBPS`, in a library named by `MF_REFLIB`); `tests/ui_checklist.md` lists what to check by hand in jamovi. Run the smoke test in jamovi's own R with the bundled libraries as well.
-- Ribbon icon: `icon/analysis-match.svg` (74 x 44): treated units joined to the comparison units they are matched to. jmvtools 28.17 cannot attach an icon to a module, so `dev/icon_preview.ps1` adds one CSS rule for the menu group to jamovi's client stylesheet (administrator PowerShell, restart jamovi afterwards).
+- Tests: `Rscript tests/testthat.R` (testthat; `test-smoke.R` runs every analysis, `test-reference.R` runs `tests/reference_m2.R` to `reference_m5.R`, which need `cobalt`, `WeightIt`, `Matching`, `EValue`, `rbounds`, `PSweight` and `CBPS` and are skipped when a package is missing; put them in a library named by `MF_REFLIB`). `tests/ui_checklist.md` lists what to check by hand in jamovi.
+- Ribbon icon: `jamovi/icons/matchfamily.svg` (74 x 44): treated units joined to the comparison units they are matched to; it is declared with `menuIcons:` in `jamovi/0000.yaml`.
+- Documentation: the pages in `docs/` are built from `dev/guide_source.R` and the translations in `dev/docs_tr.json` by `dev/make_docs.R` and `dev/html_to_md.py`.
 
 ## How to cite
 Sun, M. *matchfamily: Matching and Weighting Family for jamovi* (jamovi module). https://github.com/mingchao-sun/matchfamily. Please also cite the papers behind the analysis you use (listed in the output).

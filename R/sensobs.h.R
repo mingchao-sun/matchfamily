@@ -21,9 +21,7 @@ sensobsOptions <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
             gammaMax = 3,
             gammaStep = 0.25,
             level = 95,
-            plot = TRUE,
-            showHelp = FALSE,
-            showGuide = FALSE, ...) {
+            plot = TRUE, ...) {
 
             super$initialize(
                 package="matchfamily",
@@ -130,14 +128,6 @@ sensobsOptions <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
                 "plot",
                 plot,
                 default=TRUE)
-            private$..showHelp <- jmvcore::OptionBool$new(
-                "showHelp",
-                showHelp,
-                default=FALSE)
-            private$..showGuide <- jmvcore::OptionBool$new(
-                "showGuide",
-                showGuide,
-                default=FALSE)
 
             self$.addOption(private$..mode)
             self$.addOption(private$..outcome)
@@ -155,8 +145,6 @@ sensobsOptions <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
             self$.addOption(private$..gammaStep)
             self$.addOption(private$..level)
             self$.addOption(private$..plot)
-            self$.addOption(private$..showHelp)
-            self$.addOption(private$..showGuide)
         }),
     active = list(
         mode = function() private$..mode$value,
@@ -174,9 +162,7 @@ sensobsOptions <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
         gammaMax = function() private$..gammaMax$value,
         gammaStep = function() private$..gammaStep$value,
         level = function() private$..level$value,
-        plot = function() private$..plot$value,
-        showHelp = function() private$..showHelp$value,
-        showGuide = function() private$..showGuide$value),
+        plot = function() private$..plot$value),
     private = list(
         ..mode = NA,
         ..outcome = NA,
@@ -193,17 +179,13 @@ sensobsOptions <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
         ..gammaMax = NA,
         ..gammaStep = NA,
         ..level = NA,
-        ..plot = NA,
-        ..showHelp = NA,
-        ..showGuide = NA)
+        ..plot = NA)
 )
 
 sensobsResults <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
     "sensobsResults",
     inherit = jmvcore::Group,
     active = list(
-        guide = function() private$.items[["guide"]],
-        helpText = function() private$.items[["helpText"]],
         notes = function() private$.items[["notes"]],
         effect = function() private$.items[["effect"]],
         evalue = function() private$.items[["evalue"]],
@@ -222,19 +204,9 @@ sensobsResults <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
                     "rosenbaum2002"))
             self$add(jmvcore::Html$new(
                 options=options,
-                name="guide",
-                title="Data and setup guide",
-                visible="(showGuide)"))
-            self$add(jmvcore::Html$new(
-                options=options,
-                name="helpText",
-                title="Method notes",
-                visible="(showHelp)"))
-            self$add(jmvcore::Html$new(
-                options=options,
                 name="notes",
                 title="Notes",
-                visible=TRUE))
+                visible=FALSE))
             self$add(jmvcore::Table$new(
                 options=options,
                 name="effect",
@@ -268,11 +240,11 @@ sensobsResults <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
                         `type`="number"),
                     list(
                         `name`="lo", 
-                        `title`="CI lower", 
+                        `title`="Lower", 
                         `type`="number"),
                     list(
                         `name`="hi", 
-                        `title`="CI upper", 
+                        `title`="Upper", 
                         `type`="number"),
                     list(
                         `name`="d", 
@@ -436,12 +408,8 @@ sensobsBase <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
 #' @param gammaStep .
 #' @param level .
 #' @param plot .
-#' @param showHelp .
-#' @param showGuide .
 #' @return A results object containing:
 #' \tabular{llllll}{
-#'   \code{results$guide} \tab \tab \tab \tab \tab a html \cr
-#'   \code{results$helpText} \tab \tab \tab \tab \tab a html \cr
 #'   \code{results$notes} \tab \tab \tab \tab \tab a html \cr
 #'   \code{results$effect} \tab \tab \tab \tab \tab a table \cr
 #'   \code{results$evalue} \tab \tab \tab \tab \tab a table \cr
@@ -474,9 +442,7 @@ sensobs <- function(
     gammaMax = 3,
     gammaStep = 0.25,
     level = 95,
-    plot = TRUE,
-    showHelp = FALSE,
-    showGuide = FALSE) {
+    plot = TRUE) {
 
     if ( ! requireNamespace("jmvcore", quietly=TRUE))
         stop("sensobs requires jmvcore to be installed (restart may be required)")
@@ -508,9 +474,7 @@ sensobs <- function(
         gammaMax = gammaMax,
         gammaStep = gammaStep,
         level = level,
-        plot = plot,
-        showHelp = showHelp,
-        showGuide = showGuide)
+        plot = plot)
 
     analysis <- sensobsClass$new(
         options = options,

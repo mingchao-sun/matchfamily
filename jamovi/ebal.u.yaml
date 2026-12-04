@@ -32,7 +32,7 @@ children:
                   isTarget: true
                   height: small
           - type: TargetLayoutBox
-            label: Sampling weights
+            label: Sampling Weights
             children:
                 - type: VariablesListBox
                   name: weights
@@ -40,7 +40,7 @@ children:
                   height: small
                   maxItemCount: 1
           - type: TargetLayoutBox
-            label: Cluster variable
+            label: Cluster Variable
             children:
                 - type: VariablesListBox
                   name: cluster
@@ -48,7 +48,7 @@ children:
                   height: small
                   maxItemCount: 1
     - type: CollapseBox
-      label: Estimand and moments
+      label: Estimand and Moments
       collapsed: true
       children:
           - type: ComboBox
@@ -69,13 +69,3 @@ children:
             name: showWeights
           - type: CheckBox
             name: showBalance
-    - type: CollapseBox
-      label: Output
-      collapsed: true
-      children:
-          - type: CheckBox
-            name: showHelp
-            label: Method notes
-          - type: CheckBox
-            name: showGuide
-            label: Data and setup guide

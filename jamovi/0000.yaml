@@ -98,6 +98,8 @@ analyses:
     ns: matchfamily
     category: analyses
 usesNative: true
+menuIcons:
+  Matching: icons/matchfamily.svg
 minApp: 1.0.8
 
 ...

@@ -24,7 +24,7 @@ children:
                   isTarget: true
                   height: small
           - type: TargetLayoutBox
-            label: Sampling weights
+            label: Sampling Weights
             children:
                 - type: VariablesListBox
                   name: weights
@@ -32,7 +32,7 @@ children:
                   height: small
                   maxItemCount: 1
     - type: CollapseBox
-      label: Model and trimming
+      label: Model and Trimming
       collapsed: true
       children:
           - type: ComboBox
@@ -55,13 +55,3 @@ children:
             format: number
           - type: CheckBox
             name: plot
-    - type: CollapseBox
-      label: Output
-      collapsed: true
-      children:
-          - type: CheckBox
-            name: showHelp
-            label: Method notes
-          - type: CheckBox
-            name: showGuide
-            label: Data and setup guide

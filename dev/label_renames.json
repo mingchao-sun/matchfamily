@@ -1,0 +1,18 @@
+{
+ "Sampling weights": "Sampling Weights",
+ "Weights variable (for 'Weights from a variable')": "Weights Variable",
+ "Cluster variable": "Cluster Variable",
+ "Estimand and moments": "Estimand and Moments",
+ "Estimand and estimators": "Estimand and Estimators",
+ "Matching and balancing options": "Matching and Balancing Options",
+ "Matching covariates": "Matching Covariates",
+ "Bias-adjustment covariates (default matching covariates)": "Bias-Adjustment Covariates",
+ "Exact-match variables": "Exact-Match Variables",
+ "Estimand and matching": "Estimand and Matching",
+ "Model and trimming": "Model and Trimming",
+ "Effect to assess": "Effect to Assess",
+ "Manual input": "Manual Input",
+ "Rosenbaum bounds": "Rosenbaum Bounds",
+ "Covariates (propensity score)": "Covariates (Propensity Score)",
+ "Extra outcome-model covariates": "Extra Outcome-Model Covariates"
+}

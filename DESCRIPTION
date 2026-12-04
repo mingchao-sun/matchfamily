@@ -18,3 +18,5 @@ Imports:
     jmvcore (>= 2.3.4),
     R6,
     ggplot2
+Suggests:
+    testthat

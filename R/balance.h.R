@@ -20,9 +20,7 @@ balanceOptions <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
             showMeans = TRUE,
             showVr = TRUE,
             showKs = TRUE,
-            plot = TRUE,
-            showHelp = FALSE,
-            showGuide = FALSE, ...) {
+            plot = TRUE, ...) {
 
             super$initialize(
                 package="matchfamily",
@@ -124,14 +122,6 @@ balanceOptions <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
                 "plot",
                 plot,
                 default=TRUE)
-            private$..showHelp <- jmvcore::OptionBool$new(
-                "showHelp",
-                showHelp,
-                default=FALSE)
-            private$..showGuide <- jmvcore::OptionBool$new(
-                "showGuide",
-                showGuide,
-                default=FALSE)
 
             self$.addOption(private$..treat)
             self$.addOption(private$..covs)
@@ -148,8 +138,6 @@ balanceOptions <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
             self$.addOption(private$..showVr)
             self$.addOption(private$..showKs)
             self$.addOption(private$..plot)
-            self$.addOption(private$..showHelp)
-            self$.addOption(private$..showGuide)
         }),
     active = list(
         treat = function() private$..treat$value,
@@ -166,9 +154,7 @@ balanceOptions <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
         showMeans = function() private$..showMeans$value,
         showVr = function() private$..showVr$value,
         showKs = function() private$..showKs$value,
-        plot = function() private$..plot$value,
-        showHelp = function() private$..showHelp$value,
-        showGuide = function() private$..showGuide$value),
+        plot = function() private$..plot$value),
     private = list(
         ..treat = NA,
         ..covs = NA,
@@ -184,17 +170,13 @@ balanceOptions <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
         ..showMeans = NA,
         ..showVr = NA,
         ..showKs = NA,
-        ..plot = NA,
-        ..showHelp = NA,
-        ..showGuide = NA)
+        ..plot = NA)
 )
 
 balanceResults <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
     "balanceResults",
     inherit = jmvcore::Group,
     active = list(
-        guide = function() private$.items[["guide"]],
-        helpText = function() private$.items[["helpText"]],
         notes = function() private$.items[["notes"]],
         summary = function() private$.items[["summary"]],
         bal = function() private$.items[["bal"]],
@@ -211,19 +193,9 @@ balanceResults <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
                     "hainmueller2012"))
             self$add(jmvcore::Html$new(
                 options=options,
-                name="guide",
-                title="Data and setup guide",
-                visible="(showGuide)"))
-            self$add(jmvcore::Html$new(
-                options=options,
-                name="helpText",
-                title="Method notes",
-                visible="(showHelp)"))
-            self$add(jmvcore::Html$new(
-                options=options,
                 name="notes",
                 title="Notes",
-                visible=TRUE))
+                visible=FALSE))
             self$add(jmvcore::Table$new(
                 options=options,
                 name="summary",
@@ -396,12 +368,8 @@ balanceBase <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
 #' @param showVr .
 #' @param showKs .
 #' @param plot .
-#' @param showHelp .
-#' @param showGuide .
 #' @return A results object containing:
 #' \tabular{llllll}{
-#'   \code{results$guide} \tab \tab \tab \tab \tab a html \cr
-#'   \code{results$helpText} \tab \tab \tab \tab \tab a html \cr
 #'   \code{results$notes} \tab \tab \tab \tab \tab a html \cr
 #'   \code{results$summary} \tab \tab \tab \tab \tab a table \cr
 #'   \code{results$bal} \tab \tab \tab \tab \tab a table \cr
@@ -431,9 +399,7 @@ balance <- function(
     showMeans = TRUE,
     showVr = TRUE,
     showKs = TRUE,
-    plot = TRUE,
-    showHelp = FALSE,
-    showGuide = FALSE) {
+    plot = TRUE) {
 
     if ( ! requireNamespace("jmvcore", quietly=TRUE))
         stop("balance requires jmvcore to be installed (restart may be required)")
@@ -466,9 +432,7 @@ balance <- function(
         showMeans = showMeans,
         showVr = showVr,
         showKs = showKs,
-        plot = plot,
-        showHelp = showHelp,
-        showGuide = showGuide)
+        plot = plot)
 
     analysis <- balanceClass$new(
         options = options,

@@ -14,9 +14,7 @@ psmodelOptions <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
             trimLo = 0.05,
             trimHi = 0.95,
             level = 95,
-            plot = TRUE,
-            showHelp = FALSE,
-            showGuide = FALSE, ...) {
+            plot = TRUE, ...) {
 
             super$initialize(
                 package="matchfamily",
@@ -82,14 +80,6 @@ psmodelOptions <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
                 "plot",
                 plot,
                 default=TRUE)
-            private$..showHelp <- jmvcore::OptionBool$new(
-                "showHelp",
-                showHelp,
-                default=FALSE)
-            private$..showGuide <- jmvcore::OptionBool$new(
-                "showGuide",
-                showGuide,
-                default=FALSE)
 
             self$.addOption(private$..treat)
             self$.addOption(private$..covs)
@@ -100,8 +90,6 @@ psmodelOptions <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
             self$.addOption(private$..trimHi)
             self$.addOption(private$..level)
             self$.addOption(private$..plot)
-            self$.addOption(private$..showHelp)
-            self$.addOption(private$..showGuide)
         }),
     active = list(
         treat = function() private$..treat$value,
@@ -112,9 +100,7 @@ psmodelOptions <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
         trimLo = function() private$..trimLo$value,
         trimHi = function() private$..trimHi$value,
         level = function() private$..level$value,
-        plot = function() private$..plot$value,
-        showHelp = function() private$..showHelp$value,
-        showGuide = function() private$..showGuide$value),
+        plot = function() private$..plot$value),
     private = list(
         ..treat = NA,
         ..covs = NA,
@@ -124,17 +110,13 @@ psmodelOptions <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
         ..trimLo = NA,
         ..trimHi = NA,
         ..level = NA,
-        ..plot = NA,
-        ..showHelp = NA,
-        ..showGuide = NA)
+        ..plot = NA)
 )
 
 psmodelResults <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
     "psmodelResults",
     inherit = jmvcore::Group,
     active = list(
-        guide = function() private$.items[["guide"]],
-        helpText = function() private$.items[["helpText"]],
         notes = function() private$.items[["notes"]],
         coef = function() private$.items[["coef"]],
         overlap = function() private$.items[["overlap"]],
@@ -152,19 +134,9 @@ psmodelResults <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
                     "crump2009"))
             self$add(jmvcore::Html$new(
                 options=options,
-                name="guide",
-                title="Data and setup guide",
-                visible="(showGuide)"))
-            self$add(jmvcore::Html$new(
-                options=options,
-                name="helpText",
-                title="Method notes",
-                visible="(showHelp)"))
-            self$add(jmvcore::Html$new(
-                options=options,
                 name="notes",
                 title="Notes",
-                visible=TRUE))
+                visible=FALSE))
             self$add(jmvcore::Table$new(
                 options=options,
                 name="coef",
@@ -200,11 +172,11 @@ psmodelResults <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
                         `format`="zto,pvalue"),
                     list(
                         `name`="lo", 
-                        `title`="CI lower", 
+                        `title`="Lower", 
                         `type`="number"),
                     list(
                         `name`="hi", 
-                        `title`="CI upper", 
+                        `title`="Upper", 
                         `type`="number"))))
             self$add(jmvcore::Table$new(
                 options=options,
@@ -318,12 +290,8 @@ psmodelBase <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
 #' @param trimHi .
 #' @param level .
 #' @param plot .
-#' @param showHelp .
-#' @param showGuide .
 #' @return A results object containing:
 #' \tabular{llllll}{
-#'   \code{results$guide} \tab \tab \tab \tab \tab a html \cr
-#'   \code{results$helpText} \tab \tab \tab \tab \tab a html \cr
 #'   \code{results$notes} \tab \tab \tab \tab \tab a html \cr
 #'   \code{results$coef} \tab \tab \tab \tab \tab a table \cr
 #'   \code{results$overlap} \tab \tab \tab \tab \tab a table \cr
@@ -348,9 +316,7 @@ psmodel <- function(
     trimLo = 0.05,
     trimHi = 0.95,
     level = 95,
-    plot = TRUE,
-    showHelp = FALSE,
-    showGuide = FALSE) {
+    plot = TRUE) {
 
     if ( ! requireNamespace("jmvcore", quietly=TRUE))
         stop("psmodel requires jmvcore to be installed (restart may be required)")
@@ -375,9 +341,7 @@ psmodel <- function(
         trimLo = trimLo,
         trimHi = trimHi,
         level = level,
-        plot = plot,
-        showHelp = showHelp,
-        showGuide = showGuide)
+        plot = plot)
 
     analysis <- psmodelClass$new(
         options = options,

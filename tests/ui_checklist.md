@@ -46,4 +46,4 @@ Messages: ATO with only IPWRA ticked -> message to tick another estimator.
 - Tables fill as variables are dropped into the boxes and clear when a variable is removed.
 - Number formats, p-values (< .001), long variable names, nominal covariates that expand into dummies.
 - Plots (histogram, Love plot, forest, p-value bounds): legend, axis labels, theme and dark mode.
-- The ribbon icon (after running `dev/icon_preview.ps1` as administrator).
+- The ribbon icon (declared with `menuIcons:`; it shows after installing the module).

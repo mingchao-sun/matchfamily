@@ -74,19 +74,13 @@
             "Bias-adjustment covariates": [
                 "バイアス調整の共変量"
             ],
-            "Bias-adjustment covariates (default matching covariates)": [
+            "Bias-Adjustment Covariates": [
                 "バイアス調整の共変量（既定はマッチングの共変量）"
             ],
             "Caliper (distance units; 0 = none)": [
                 "キャリパー（距離の単位；0 = なし）"
             ],
-            "CI lower": [
-                "信頼区間の下限"
-            ],
-            "CI upper": [
-                "信頼区間の上限"
-            ],
-            "Cluster variable": [
+            "Cluster Variable": [
                 "クラスターの変数"
             ],
             "Coefficient": [
@@ -119,11 +113,8 @@
             "Covariates": [
                 "共変量"
             ],
-            "Covariates (propensity score)": [
+            "Covariates (Propensity Score)": [
                 "共変量（傾向スコア）"
-            ],
-            "Data and setup guide": [
-                "データと設定のガイド"
             ],
             "Distance": [
                 "距離"
@@ -149,7 +140,7 @@
             "Effect on the treated (ATT)": [
                 "処置群への効果（ATT）"
             ],
-            "Effect to assess": [
+            "Effect to Assess": [
                 "評価する効果"
             ],
             "Effective N": [
@@ -170,13 +161,13 @@
             "Estimand": [
                 "推定対象"
             ],
-            "Estimand and estimators": [
+            "Estimand and Estimators": [
                 "推定対象と推定量"
             ],
-            "Estimand and matching": [
+            "Estimand and Matching": [
                 "推定対象とマッチング"
             ],
-            "Estimand and moments": [
+            "Estimand and Moments": [
                 "推定対象とモーメント"
             ],
             "Estimate": [
@@ -200,10 +191,10 @@
             "Euclidean": [
                 "ユークリッド"
             ],
-            "Exact-match variables": [
+            "Exact-Match Variables": [
                 "厳密に一致させる変数"
             ],
-            "Extra outcome-model covariates": [
+            "Extra Outcome-Model Covariates": [
                 "結果のモデルに加える共変量"
             ],
             "Follows the estimand": [
@@ -272,7 +263,7 @@
             "Mahalanobis": [
                 "マハラノビス"
             ],
-            "Manual input": [
+            "Manual Input": [
                 "手動入力"
             ],
             "Matched": [
@@ -290,13 +281,13 @@
             "Matching": [
                 "マッチング"
             ],
-            "Matching and balancing options": [
+            "Matching and Balancing Options": [
                 "マッチングとバランシングのオプション"
             ],
             "Matching and Weighting Family": [
                 "マッチングと重み付けファミリー"
             ],
-            "Matching covariates": [
+            "Matching Covariates": [
                 "マッチングの共変量"
             ],
             "Matching Estimators": [
@@ -329,13 +320,10 @@
             "Median": [
                 "中央値"
             ],
-            "Method notes": [
-                "手法の注記"
-            ],
             "Min": [
                 "最小"
             ],
-            "Model and trimming": [
+            "Model and Trimming": [
                 "モデルとトリミング"
             ],
             "Model summary and common support": [
@@ -382,9 +370,6 @@
             ],
             "Outcome": [
                 "結果変数"
-            ],
-            "Output": [
-                "出力"
             ],
             "Outside 0.1 to 0.9": [
                 "0.1〜0.9の外側"
@@ -443,7 +428,7 @@
             "Risk-ratio equivalent": [
                 "リスク比に換算した値"
             ],
-            "Rosenbaum bounds": [
+            "Rosenbaum Bounds": [
                 "Rosenbaum境界"
             ],
             "Rosenbaum bounds (matched pairs)": [
@@ -455,7 +440,7 @@
             "Rosenbaum bounds: one-sided p-values": [
                 "Rosenbaum境界：片側p値"
             ],
-            "Sampling weights": [
+            "Sampling Weights": [
                 "標本の重み"
             ],
             "Sensitivity": [
@@ -599,7 +584,7 @@
             "Weights variable": [
                 "重みの変数"
             ],
-            "Weights variable (for 'Weights from a variable')": [
+            "Weights Variable": [
                 "重みの変数（「変数から重みを取る」用）"
             ],
             "<p>Select a binary treatment and at least one covariate.</p>": [
@@ -622,12 +607,6 @@
             ],
             "the standard deviation of the control group": [
                 "対照群の標準偏差"
-            ],
-            "Standardised difference = difference in means divided by %s in the unadjusted sample%s. Variance ratio = treated / control. KS = largest distance between the two distribution functions.": [
-                "標準化差 = 平均の差を、調整前の標本での%sで割ったもの%s。分散比 = 処置群 / 対照群。KS = 2つの分布関数の間の最大の距離。"
-            ],
-            " (binary variables: difference in proportions)": [
-                "（2値変数：割合の差）"
             ],
             "Observations": [
                 "観測数"
@@ -679,12 +658,6 @@
             ],
             "%s: the estimating equations are not solved to full precision (%s).": [
                 "%s：推定方程式が十分な精度で解けていません（%s）。"
-            ],
-            "Weighted difference in means after balancing %d moment(s) of the covariates (%s balancing conditions). Standard errors are M-estimation (sandwich) standard errors that include the estimation of the balancing weights%s. Normal-based intervals.": [
-                "共変量の%d個のモーメントをバランスさせたあとの、重みづけした平均の差（バランスの条件は%s個）。標準誤差は、バランシングの重みの推定を含むM推定（サンドイッチ）の標準誤差です%s。正規近似の区間です。"
-            ],
-            ", clustered": [
-                "（クラスターを考慮）"
             ],
             "Weights for each estimand; the group that is not reweighted keeps its sampling weights (1 without them). Weights are scaled to sum to the group size.": [
                 "推定対象ごとの重みです。重みを付け直さない群は、標本の重みのままです（重みがなければ1）。重みは、群の大きさに合計が合うように調整しています。"
@@ -806,12 +779,6 @@
             "%s: one unit serves as the match for more than 20%% of the sample; the estimate leans heavily on it.": [
                 "%s：1つの個体が標本の20%%超のマッチになっていて、推定値はそれに大きく依存しています。"
             ],
-            "Matching with replacement on %s distance, %d nearest neighbour(s) with ties included%s. Abadie-Imbens heteroskedasticity-consistent standard error using %d neighbours for the conditional variances. Normal-based intervals. The ATC is obtained by exchanging the groups.": [
-                "%s距離での復元ありのマッチング。同順位を含む最近傍%d個%s。条件付き分散には、%d個の近傍を使うAbadie-Imbensの不均一分散に頑健な標準誤差を使います。正規近似の区間です。ATCは、群を入れ替えて求めます。"
-            ],
-            ", with bias adjustment": [
-                "、バイアス調整つき"
-            ],
             "Number of times a unit is used as a match (tied matches share the use). Heavy reuse of a few units makes the estimate depend on them.": [
                 "個体がマッチとして使われる回数（同順位のマッチは使用を分け合います）。少数の個体が何度も使われると、推定値がそれらに依存します。"
             ],
@@ -863,21 +830,6 @@
             "Confidence limit closest to the null": [
                 "帰無仮説に最も近い信頼限界"
             ],
-            "A standardised mean difference d is converted to a risk ratio by exp(0.91 d), an approximation that holds best for common outcomes. ": [
-                "標準化平均差dは、exp(0.91 d)でリスク比に換算します。よくある結果変数で最もよく成り立つ近似です。"
-            ],
-            "The ratio is converted to an approximate risk ratio for a common outcome. ": [
-                "この比は、よくある結果変数に対する近似のリスク比に換算しています。"
-            ],
-            "The E-value is the smallest association, on the risk-ratio scale, that an unmeasured confounder would need with both the treatment and the outcome (beyond the measured covariates) to explain the estimate away. ": [
-                "E値は、観測されない交絡因子が、測定済みの共変量を除いたうえで、処置と結果変数の両方との間に持つ必要がある、リスク比の尺度での最小の関連の強さで、推定値を打ち消すのに足ります。"
-            ],
-            "The confidence interval includes the null, so the E-value of the limit is 1: the result is already compatible with no effect.": [
-                "信頼区間が帰無値を含むため、その限界のE値は1です。結果は、すでに効果がないことと両立します。"
-            ],
-            "One-sided tests of a %s effect among the treated. Gamma is the factor by which unobserved confounding could change the odds of treatment between two matched units. The upper bound is the worst case; at Gamma = 1 both bounds equal the usual p-value.": [
-                "処置群での%s効果の片側検定です。Gammaは、観測されない交絡が、マッチした2個体の間で処置のオッズを変えうる倍率です。上限は最悪の場合で、Gamma = 1では、どちらの境界も通常のp値に等しくなります。"
-            ],
             "not reached": [
                 "達しない"
             ],
@@ -923,9 +875,6 @@
             "%s, %s: the estimating equations are not solved to full precision (%s).": [
                 "%s、%s：推定方程式が十分な精度で解けていません（%s）。"
             ],
-            "Standard errors are M-estimation (sandwich) standard errors that include the estimation of the propensity score and the outcome regressions%s. Normal-based intervals. ATE: effect on the whole sample; ATT: on the treated; ATC: on the controls.": [
-                "標準誤差は、傾向スコアと結果の回帰の推定を含むM推定（サンドイッチ）の標準誤差です%s。正規近似の区間です。ATE：標本全体への効果、ATT：処置群への効果、ATC：対照群への効果。"
-            ],
             "%s: some weights are more than 20 times the average: overlap is poor, IPW is unreliable here.": [
                 "%s：平均の20倍を超える重みがあります。オーバーラップが悪く、ここではIPWは信頼できません。"
             ],
@@ -953,266 +902,62 @@
             "ATO (overlap)": [
                 "ATO（オーバーラップ）"
             ],
-            "<h3>Propensity Score and Overlap: data and setup</h3>": [
-                "<h3>傾向スコアとオーバーラップ：データと設定</h3>"
-            ],
-            "<p>Estimates the probability of treatment given the covariates and shows whether treated and control units overlap.</p>": [
-                "<p>共変量を与えたときに処置を受ける確率を推定し、処置群と対照群が重なっているかを示します。</p>"
-            ],
-            "<h4>Sample data</h4>": [
-                "<h4>サンプルデータ</h4>"
-            ],
-            "age, educ, race (Nominal), married, nodegree, re74, re75 (all others Continuous or Nominal as in the file; do not set educ to Nominal)": [
-                "age、educ、race（名義）、married、nodegree、re74、re75（ほかはファイルのとおり連続または名義。educは名義にしないでください）"
-            ],
-            "<p>Expected: c statistic 0.874; the median propensity score is 0.65 for the 185 treated and 0.08 for the 429 controls, so the PSID controls differ greatly from the trainees and many sit near zero.</p>": [
-                "<p>期待される結果：c統計量は0.874。傾向スコアの中央値は、処置群185人で0.65、対照群429人で0.08です。PSIDの対照群は訓練を受けた人々と大きく異なり、多くが0に近い値になります。</p>"
-            ],
-            "<h4>Data layout</h4><p>One row per unit. The treatment is 0/1, or a variable with two values (the second value is the treated group). Covariates may be numeric or nominal. Rows with a missing value in any used variable are dropped and counted.</p>": [
-                "<h4>データの構造</h4><p>個体ごとに1行です。処置は0/1、または2つの値を持つ変数（2番目の値が処置群）です。共変量は数値でも名義でもかまいません。使う変数のどれかに欠測のある行は除かれ、その数が表示されます。</p>"
-            ],
-            "<h3>Weighting and Doubly Robust Estimators: data and setup</h3>": [
-                "<h3>重み付けと二重頑健な推定量：データと設定</h3>"
-            ],
-            "<p>Estimates the effect of a binary treatment when all confounders are observed, with regression adjustment, weighting and doubly robust estimators.</p>": [
-                "<p>すべての交絡因子が観測されているとき、2値の処置の効果を、回帰調整、重み付け、二重頑健な推定量で推定します。</p>"
-            ],
-            "All three (default)": [
-                "3つすべて（既定）"
-            ],
-            "<p>Expected (sample values ATE 0.994, ATT 1.163, ATC 0.835; naive difference 1.70). The estimates are close to the sample values but not equal to them:</p>": [
-                "<p>期待される結果（標本での値はATE 0.994、ATT 1.163、ATC 0.835、単純な差は1.70）。推定値は標本での値に近いですが、等しくはありません：</p>"
-            ],
-            "<p>Standard errors are about 0.04 to 0.06.</p>": [
-                "<p>標準誤差は約0.04〜0.06です。</p>"
-            ],
-            "<p><b>Overlap weights.</b> Set <i>Estimand</i> to <i>Overlap-weighted effect (ATO)</i>: RA 1.018 (s.e. 0.040), IPW 1.018 (0.040), AIPW 1.016 (0.040); IPWRA is skipped with a note. <b>CBPS.</b> Set <i>Propensity score model</i> to <i>Covariate balancing (CBPS, exact)</i> with all three estimands: IPW 1.014 (0.042) for the ATE, 1.171 (0.046) for the ATT and 0.858 (0.047) for the ATC, close to the doubly robust values, while IPW with the logit score gave 1.037, 1.191 and 0.886.</p>": [
-                "<p><b>オーバーラップ重み。</b><i>推定対象</i>を<i>オーバーラップ重みづけの効果（ATO）</i>にすると：RA 1.018（標準誤差0.040）、IPW 1.018（0.040）、AIPW 1.016（0.040）で、IPWRAは注記つきで省略されます。<b>CBPS。</b><i>傾向スコアのモデル</i>を<i>共変量バランシング（CBPS、厳密）</i>にして3つの推定対象すべてを求めると：IPWは、ATEで1.014（0.042）、ATTで1.171（0.046）、ATCで0.858（0.047）で、二重頑健な値に近くなります。ロジットのスコアを使ったIPWでは、1.037、1.191、0.886でした。</p>"
-            ],
-            "<p>Covariates are used in the propensity score; covariates in <i>Extra outcome-model covariates</i> enter the outcome regressions in addition to them (a variable can sit in one box only).</p>": [
-                "<p>共変量は傾向スコアに使われます。<i>結果のモデルに加える共変量</i>に入れたものは、それに加えて結果の回帰にも入ります（1つの変数は、1つのボックスにしか入れられません）。</p>"
-            ],
-            "<h3>Covariate Balance: data and setup</h3>": [
-                "<h3>共変量のバランス：データと設定</h3>"
-            ],
-            "<p>Compares the covariates of treated and control units, with and without weights, to judge whether the comparison is fair.</p>": [
-                "<p>処置群と対照群の共変量を、重みなしと重みつきで比べ、比較が公平かを判断します。</p>"
-            ],
-            "<p>Expected: before weighting the largest absolute standardised difference is 1.877 (white) and 8 of the 9 variables exceed 0.1; after weighting the largest is 0.119 (age) and 1 variable exceeds 0.1. The effective sample size of the controls falls from 429 to about 100.</p>": [
-                "<p>期待される結果：重み付けの前は、標準化差の絶対値の最大が1.877（white）で、9変数のうち8つが0.1を超えます。重み付けの後は、最大が0.119（age）で、0.1を超える変数は1つです。対照群の有効な標本の大きさは、429から約100に下がります。</p>"
-            ],
-            "<h4>Data layout</h4><p>One row per unit; the treatment is 0/1 or has two values (the second is the treated group). Nominal covariates give one row per level. To check weights made elsewhere (for example matching weights), choose <i>Weights from a variable</i> and select the variable.</p>": [
-                "<h4>データの構造</h4><p>個体ごとに1行で、処置は0/1か、2つの値を持つ変数（2番目が処置群）です。名義の共変量は、水準ごとに1行になります。ほかで作った重み（例：マッチングの重み）を確かめるには、<i>変数から重みを取る</i>を選んで、その変数を選びます。</p>"
-            ],
-            "<h3>Entropy Balancing: data and setup</h3>": [
-                "<h3>エントロピーバランシング：データと設定</h3>"
-            ],
-            "<p>Finds weights that make the covariate means (optionally variances and skewness) of the comparison group equal those of the target group, then compares weighted outcomes.</p>": [
-                "<p>比較群の共変量の平均（任意で分散と歪度も）が、対象群と等しくなる重みを求め、重みづけした結果変数を比べます。</p>"
-            ],
-            "<p>Expected (sample ATT 1.163): effect 1.171, standard error 0.046; the covariate means match exactly after balancing. On the <b>LaLonde</b> data (outcome re78, ATT, means) the effect is 1,273 with standard error 790.</p>": [
-                "<p>期待される結果（標本のATTは1.163）：効果は1.171、標準誤差は0.046で、バランシングの後、共変量の平均は厳密に一致します。<b>LaLonde</b>データ（結果変数re78、ATT、平均）では、効果は1,273、標準誤差は790です。</p>"
-            ],
-            "<h3>Matching Estimators: data and setup</h3>": [
-                "<h3>マッチング推定量：データと設定</h3>"
-            ],
-            "<p>Estimates the effect of a binary treatment by comparing each unit with the most similar units of the other group.</p>": [
-                "<p>各個体を、もう一方の群で最も似た個体と比べて、2値の処置の効果を推定します。</p>"
-            ],
-            "<p>Expected (sample ATT 1.163): with one neighbour and Mahalanobis distance the estimate is close to it; with the bias adjustment it is closer and the standard error smaller. Unadjusted nearest-neighbour matching is biased when there are several continuous covariates.</p>": [
-                "<p>期待される結果（標本のATTは1.163）：近傍1個とマハラノビス距離なら、推定値はそれに近くなり、バイアス調整をするとさらに近づき、標準誤差も小さくなります。連続の共変量が複数あると、調整なしの最近傍マッチングにはバイアスがあります。</p>"
-            ],
-            "<h4>Data layout</h4><p>One row per unit. Matching covariates may be numeric or nominal. <i>Exact-match variables</i> must agree exactly between a unit and its matches; units with no match are left out and counted. Bias-adjustment covariates default to the matching covariates.</p>": [
-                "<h4>データの構造</h4><p>個体ごとに1行です。マッチングの共変量は数値でも名義でもかまいません。<i>厳密に一致させる変数</i>は、個体とそのマッチの間で完全に一致する必要があります。マッチのない個体は除かれ、その数が表示されます。バイアス調整の共変量の既定は、マッチングの共変量です。</p>"
-            ],
-            "<h3>Compare Matching and Weighting Estimators: data and setup</h3>": [
-                "<h3>マッチングと重み付けの推定量の比較：データと設定</h3>"
-            ],
-            "<p>Runs the estimators of this module on the same data, covariates and estimand, so you can see whether the conclusion depends on the method.</p>": [
-                "<p>このモジュールの推定量を、同じデータ、共変量、推定対象で実行し、結論が手法に依存するかを確かめられるようにします。</p>"
-            ],
-            "<p>Expected (sample ATT 1.163): unadjusted 1.704; RA 1.173; IPW 1.191; AIPW 1.172; IPWRA 1.171; matching (one neighbour, bias adjustment) 1.196; entropy balancing 1.171. The unadjusted difference is far off, the adjusted ones agree. On the <b>LaLonde</b> data (ATT) they range from about 30 (matching) to 1,650 (RA), which is the instability the example is known for.</p>": [
-                "<p>期待される結果（標本のATTは1.163）：調整前1.704、RA 1.173、IPW 1.191、AIPW 1.172、IPWRA 1.171、マッチング（近傍1個、バイアス調整）1.196、エントロピーバランシング1.171。調整前の差は大きくずれ、調整した推定値どうしは一致します。<b>LaLonde</b>データ（ATT）では、約30（マッチング）から1,650（RA）まで広がります。この例が不安定なことで知られているのは、そのためです。</p>"
-            ],
-            "<h3>Sensitivity to Unobserved Confounding: data and setup</h3>": [
-                "<h3>観測されない交絡への感度：データと設定</h3>"
-            ],
-            "<p>Asks how strong a confounder you did not measure would have to be to overturn the result.</p>": [
-                "<p>測定していない交絡因子が、結果を覆すには、どれだけ強い必要があるかを調べます。</p>"
-            ],
-            "<b>Simulated hidden confounder</b> (true effect 1.0)": [
-                "<b>Simulated hidden confounder</b>（真の効果1.0）"
-            ],
-            "<p>Expected: the doubly robust ATT is 1.477 (the hidden confounder biases it upward); standardised difference 0.90; E-value 3.96, and 3.64 for the confidence limit. Rosenbaum bounds with one match per treated unit (908 pairs): the signed-rank upper bound passes 0.05 at Gamma = 6.97, the sign test at 3.59. Note that the bounds measure how much hidden bias the <i>significance</i> can take, not how large the bias already is.</p>": [
-                "<p>期待される結果：二重頑健なATTは1.477（隠れた交絡因子が、上向きのバイアスをもたらします）、標準化差は0.90、E値は3.96で、信頼限界のE値は3.64です。処置個体1つにマッチ1つ（908ペア）のRosenbaum境界では、符号つき順位検定の上限は、Gamma = 6.97で0.05を超え、符号検定では3.59で超えます。この境界は、<i>有意性</i>がどれだけの隠れたバイアスに耐えられるかを表すもので、すでにあるバイアスの大きさを表すものではありません。</p>"
-            ],
-            "<h4>Manual input</h4><p>To assess an estimate from elsewhere, choose <i>Enter an estimate</i>, the effect measure, the estimate and its confidence limits.</p>": [
-                "<h4>手動入力</h4><p>ほかで得た推定値を評価するには、<i>推定値とその信頼限界を入力</i>を選び、効果の指標、推定値、信頼限界を入力します。</p>"
-            ],
-            "<h3>Propensity Score and Overlap: method notes</h3>": [
-                "<h3>傾向スコアとオーバーラップ：手法の注記</h3>"
-            ],
-            "<h4>What it does</h4><p>The propensity score is the probability of being treated given the covariates, estimated by logit or probit. Under selection on observables, comparing units with the same score removes the bias from the covariates (Rosenbaum and Rubin 1983).</p>": [
-                "<h4>何をするか</h4><p>傾向スコアは、共変量を与えたときに処置を受ける確率で、ロジットまたはプロビットで推定します。観測される変数にもとづく選択のもとでは、同じスコアを持つ個体どうしを比べると、共変量によるバイアスが取り除かれます（Rosenbaum and Rubin 1983）。</p>"
-            ],
-            "<h4>Results</h4><ul><li><b>Model</b>: coefficients with heteroskedasticity-robust standard errors. The c statistic is the area under the ROC curve: 0.5 means the covariates do not predict treatment.</li>": [
-                "<h4>結果</h4><ul><li><b>モデル</b>：不均一分散に頑健な標準誤差つきの係数。c統計量はROC曲線の下の面積で、0.5なら共変量は処置を予測していません。</li>"
-            ],
-            "<li><b>Overlap</b>: the score distribution by group. Where one group has no counterpart the effect cannot be estimated without extrapolating. The common support is the range covered by both groups.</li>": [
-                "<li><b>オーバーラップ</b>：群ごとのスコアの分布。一方の群に対応する相手がいない範囲では、外挿しないと効果を推定できません。共通サポートは、両方の群が覆う範囲です。</li>"
-            ],
-            "<li><b>Trimming</b>: drops observations outside the common range, outside 0.1 to 0.9 (Crump et al. 2009) or outside bounds you set. The count is reported; trimmed estimates describe the retained population.</li></ul>": [
-                "<li><b>トリミング</b>：共通の範囲の外側、0.1〜0.9の外側（Crump et al. 2009）、またはあなたが決めた範囲の外側にある観測を除きます。その数が表示されます。トリミングした推定値は、残った母集団を表します。</li></ul>"
-            ],
-            "<h4>Limits</h4><p>The score cannot be estimated when a covariate predicts treatment almost perfectly; the analysis then says so. A well-fitting score is not the goal: balance is (see Covariate Balance).</p>": [
-                "<h4>限界</h4><p>ある共変量が処置をほぼ完全に予測すると、スコアを推定できず、分析はそう伝えます。目標は、スコアがよく当てはまることではなく、バランスが取れることです（共変量のバランスを参照）。</p>"
-            ],
-            "<h3>Weighting and Doubly Robust Estimators: method notes</h3>": [
-                "<h3>重み付けと二重頑健な推定量：手法の注記</h3>"
-            ],
-            "<h4>What it does</h4><p>Four estimators of the average treatment effect (ATE), the effect on the treated (ATT) or on the controls (ATC) when all confounders are observed:</p>": [
-                "<h4>何をするか</h4><p>すべての交絡因子が観測されているときの、平均処置効果（ATE）、処置群への効果（ATT）、対照群への効果（ATC）の4つの推定量です：</p>"
-            ],
-            "<ul><li><b>RA</b>: separate linear outcome regressions in each group, predicted for everyone.</li>": [
-                "<ul><li><b>RA</b>：各群で別々に線形の結果の回帰を行い、全員について予測します。</li>"
-            ],
-            "<li><b>IPW</b>: weighted means with weights from the propensity score (normalised, as in Stata's teffects ipw).</li>": [
-                "<li><b>IPW</b>：傾向スコアから作った重みでの加重平均（Stataのteffects ipwと同じく正規化）。</li>"
-            ],
-            "<li><b>AIPW</b>: regression adjustment plus a weighted correction of its residuals; consistent if either the outcome model or the score is correct.</li>": [
-                "<li><b>AIPW</b>：回帰調整に、その残差の加重補正を加えたもの。結果のモデルかスコアのどちらかが正しければ一致性があります。</li>"
-            ],
-            "<li><b>IPWRA</b>: outcome regressions weighted by the inverse probabilities; also doubly robust.</li></ul>": [
-                "<li><b>IPWRA</b>：逆確率で重みづけした結果の回帰。これも二重頑健です。</li></ul>"
-            ],
-            "<h4>Standard errors</h4><p>All estimators are solved as moment conditions and the covariance is the M-estimation sandwich, so the uncertainty of the estimated propensity score and of the regressions is included. With a cluster variable the moments are summed within clusters. The intervals are normal-based.</p>": [
-                "<h4>標準誤差</h4><p>すべての推定量をモーメント条件として解き、共分散はM推定のサンドイッチなので、推定した傾向スコアと回帰の不確実性が含まれます。クラスターの変数があるときは、モーメントをクラスター内で合計します。区間は正規近似です。</p>"
-            ],
-            "<h4>Options</h4><ul><li><b>Estimand</b>: all three (the default, one block of rows per estimand) or one of ATE, ATT, ATC. The ATC is obtained by exchanging the groups.</li>": [
-                "<h4>オプション</h4><ul><li><b>推定対象</b>：3つすべて（既定。推定対象ごとに行のブロックが1つ）、またはATE、ATT、ATCのどれか。ATCは群を入れ替えて求めます。</li>"
-            ],
-            "<li><b>Overlap-weighted effect (ATO)</b>: the effect for the population in which treated and control units overlap most (Li, Morgan and Zaslavsky, 2018). Treated units get the weight 1 - e(x) and control units e(x), so units with scores near 0 or 1 count little; the weights are bounded, no trimming is needed, and with the logit model the weighted covariate means of the two groups are exactly equal. Available for RA, IPW and AIPW; the effect is not the ATE, so it can differ from it when effects vary.</li>": [
-                "<li><b>オーバーラップ重みづけの効果（ATO）</b>：処置群と対照群が最も重なる母集団への効果（Li, Morgan and Zaslavsky, 2018）。処置群には重み 1 − e(x)、対照群にはe(x)を与えるので、スコアが0や1に近い個体はほとんど数えられません。重みには上限があり、トリミングは不要で、ロジットモデルでは、2群の重みづけした共変量の平均が厳密に等しくなります。RA、IPW、AIPWで使えます。この効果はATEではないので、効果が人によって違うときは、ATEと異なることがあります。</li>"
-            ],
-            "<li><b>Covariate balancing score (CBPS)</b>: the propensity score model whose coefficients make the weighted covariate means of the groups equal exactly (Imai and Ratkovic, 2014, the exactly identified version), instead of maximising the likelihood. It is chosen separately for each estimand. It can cure the poor balance that a misspecified logit gives and the standard errors include its estimation.</li>": [
-                "<li><b>共変量バランシングのスコア（CBPS）</b>：尤度を最大にする代わりに、2群の重みづけした共変量の平均が厳密に等しくなるように係数を決める傾向スコアのモデルです（Imai and Ratkovic, 2014、丁度識別の版）。推定対象ごとに別々に決めます。誤特定のロジットで生じるバランスの悪さを直せることがあり、標準誤差にはその推定が含まれます。</li>"
-            ],
-            "<li><b>Trimming</b>: as in Propensity Score and Overlap; the propensity score is first fitted on all units, units are dropped, and everything is re-estimated on the rest.</li>": [
-                "<li><b>トリミング</b>：傾向スコアとオーバーラップと同じです。まず全個体で傾向スコアを当てはめ、個体を除いてから、残りですべてを推定し直します。</li>"
-            ],
-            "<li><b>Weight diagnostics</b>: the extreme weights and the effective sample size; a few large weights make IPW unstable.</li></ul>": [
-                "<li><b>重みの診断</b>：極端な重みと、有効な標本の大きさ。大きな重みが少数あると、IPWは不安定になります。</li></ul>"
-            ],
-            "<h4>Limits</h4><p>Valid only if every confounder is in the data and treated and control units overlap. The outcome models are linear in the covariates; add squares and interactions as variables to relax that.</p>": [
-                "<h4>限界</h4><p>すべての交絡因子がデータにあり、処置群と対照群が重なっているときにのみ妥当です。結果のモデルは共変量について線形です。緩めるには、2乗や交互作用を変数として加えてください。</p>"
-            ],
-            "<h3>Covariate Balance: method notes</h3>": [
-                "<h3>共変量のバランス：手法の注記</h3>"
-            ],
-            "<h4>What it does</h4><p>Under selection on observables a comparison is credible only if treated and comparison units look alike on the covariates. This analysis measures the remaining differences, before and after the adjustment you choose.</p>": [
-                "<h4>何をするか</h4><p>観測される変数にもとづく選択のもとでは、処置群と比較群が共変量の点で似ているときにだけ、比較は信頼できます。この分析は、選んだ調整の前後で、残っている差を測ります。</p>"
-            ],
-            "<h4>Statistics</h4><ul><li><b>Standardised difference</b>: difference in means divided by a standard deviation taken from the unadjusted sample (pooled for the ATE, treated for the ATT, control for the ATC, unless you choose otherwise). Values above about 0.1 are usually considered imbalance. It does not depend on the sample size, unlike a t test.</li>": [
-                "<h4>統計量</h4><ul><li><b>標準化差</b>：平均の差を、調整前の標本から求めた標準偏差で割ったもの（特に指定しなければ、ATEではプールした値、ATTでは処置群、ATCでは対照群）。約0.1を超えると、通常はバランスが崩れていると考えます。t検定と違って、標本の大きさに依存しません。</li>"
-            ],
-            "<li><b>Variance ratio</b>: treated over control variance; it should be near 1 (roughly 0.5 to 2).</li>": [
-                "<li><b>分散比</b>：処置群の分散を対照群の分散で割ったもので、1に近いはずです（目安として0.5〜2）。</li>"
-            ],
-            "<li><b>KS</b>: the largest gap between the two distribution functions; it looks beyond the mean.</li></ul>": [
-                "<li><b>KS</b>：2つの分布関数の間の最大の差で、平均を超えた違いも見ます。</li></ul>"
-            ],
-            "<h4>Adjustments</h4><p>Inverse probability weights come from the propensity score of the chosen link; entropy balancing weights match the means (or more moments) exactly; a weights variable lets you check weights made elsewhere. Weighted statistics use the weights as reliability weights.</p>": [
-                "<h4>調整</h4><p>逆確率の重みは、選んだリンクの傾向スコアから作ります。エントロピーバランシングの重みは、平均（またはより多くのモーメント）を厳密に一致させます。重みの変数を使うと、ほかで作った重みを確かめられます。重みつきの統計量では、重みを信頼性の重みとして使います。</p>"
-            ],
-            "<h4>Limits</h4><p>Balance on the observed covariates says nothing about unobserved ones. Binary variables are standardised like the others with a sample standard deviation (the cobalt package uses sqrt(p(1-p)) for them, which differs by a factor of about sqrt((n-1)/n)). Variables are not tested for significance on purpose.</p>": [
-                "<h4>限界</h4><p>観測された共変量でバランスが取れていても、観測されない共変量については何も言えません。2値の変数も、ほかの変数と同じく標本の標準偏差で標準化します（cobaltパッケージはsqrt(p(1−p))を使い、約sqrt((n−1)/n)倍の違いが出ます）。変数ごとの有意性の検定は、意図的に行いません。</p>"
-            ],
-            "<h3>Entropy Balancing: method notes</h3>": [
-                "<h3>エントロピーバランシング：手法の注記</h3>"
-            ],
-            "<h4>What it does</h4><p>Entropy balancing (Hainmueller 2012) reweights the comparison group (both groups for the ATE) so that chosen moments of the covariates equal those of the target. Among all weights that do so it takes the ones closest to uniform (Kullback-Leibler distance). Balance is exact by construction, so no balance-and-check loop is needed.</p>": [
-                "<h4>何をするか</h4><p>エントロピーバランシング（Hainmueller 2012）は、共変量の指定したモーメントが対象群と等しくなるよう、比較群（ATEでは両群）に重みを付け直します。そうなる重みのうち、一様に最も近いもの（Kullback-Leibler距離）を選びます。バランスは作り方から厳密なので、バランスを確かめて繰り返す手順は要りません。</p>"
-            ],
-            "<h4>Options</h4><ul><li><b>Moments</b>: means only, or also variances (squares) or skewness (cubes) of the non-binary covariates.</li>": [
-                "<h4>オプション</h4><ul><li><b>モーメント</b>：平均だけ、または2値でない共変量の分散（2乗）や歪度（3乗）も。</li>"
-            ],
-            "<li><b>Estimand</b>: ATT reweights the controls to the treated; ATC the treated to the controls; ATE both to the whole sample.</li></ul>": [
-                "<li><b>推定対象</b>：ATTは対照群を処置群に、ATCは処置群を対照群に合わせ、ATEは両方を標本全体に合わせます。</li></ul>"
-            ],
-            "<h4>Standard errors</h4><p>The weights, the target means and the weighted outcome means are solved as moment conditions, and the covariance is the M-estimation sandwich; the uncertainty of the weights is included. With a cluster variable the moments are summed within clusters.</p>": [
-                "<h4>標準誤差</h4><p>重み、目標の平均、重みづけした結果変数の平均をモーメント条件として解き、共分散はM推定のサンドイッチです。重みの不確実性が含まれます。クラスターの変数があるときは、モーメントをクラスター内で合計します。</p>"
-            ],
-            "<h4>Limits</h4><p>If the target moments lie outside what positive weights can reach, no solution exists and the analysis stops with a message: use fewer covariates or moments. Exact balance on many moments can give a few very large weights; check the effective sample size. It requires that all confounders are observed.</p>": [
-                "<h4>限界</h4><p>目標のモーメントが、正の重みで届く範囲の外にあると、解がなく、分析はメッセージを出して止まります。その場合は、共変量やモーメントを減らしてください。多くのモーメントで厳密にバランスさせると、非常に大きな重みが少数出ることがあるので、有効な標本の大きさを確認してください。すべての交絡因子が観測されている必要があります。</p>"
-            ],
-            "<h3>Matching Estimators: method notes</h3>": [
-                "<h3>マッチング推定量：手法の注記</h3>"
-            ],
-            "<h4>What it does</h4><p>For every unit whose counterfactual is needed (all units for the ATE, the treated for the ATT, the controls for the ATC) the outcome of the nearest units in the other group is used in its place. Matching is with replacement, so a unit can serve many times, and all ties for the k-th neighbour are included (Abadie and Imbens 2006, 2011).</p>": [
-                "<h4>何をするか</h4><p>反事実が必要な個体（ATEではすべて、ATTでは処置群、ATCでは対照群）ごとに、もう一方の群で最も近い個体の結果変数を、代わりに使います。マッチングは復元ありなので、1つの個体が何度も使われえます。k番目の近傍と同順位のものは、すべて含めます（Abadie and Imbens 2006, 2011）。</p>"
-            ],
-            "<h4>Options</h4><ul><li><b>Distance</b>: Mahalanobis (the covariates are rescaled by their covariance matrix), inverse variance (diagonal), or Euclidean on the raw covariates.</li>": [
-                "<h4>オプション</h4><ul><li><b>距離</b>：マハラノビス（共変量を共分散行列で尺度調整）、逆分散（対角）、または元の共変量でのユークリッド距離。</li>"
-            ],
-            "<li><b>Bias adjustment</b>: matching on continuous covariates is biased because matches are not exact; the adjustment corrects each match with a linear outcome regression fitted in the other group.</li>": [
-                "<li><b>バイアス調整</b>：連続の共変量でのマッチングは、マッチが厳密でないためバイアスが生じます。調整では、もう一方の群で当てはめた線形の結果の回帰で、各マッチを補正します。</li>"
-            ],
-            "<li><b>Exact matching and caliper</b>: restrict matches to the same value of some variables or to a maximum distance. Units left without a match are excluded and counted, and the estimand then refers to the remaining units (Stata's teffects stops instead).</li></ul>": [
-                "<li><b>厳密一致とキャリパー</b>：マッチを、ある変数が同じ値の個体か、最大の距離以内の個体に限ります。マッチのなくなった個体は除かれ、その数が表示されます。推定対象は、残った個体についてのものになります（Stataのteffectsは、代わりに止まります）。</li></ul>"
-            ],
-            "<h4>Standard errors</h4><p>The Abadie-Imbens heteroskedasticity-consistent estimator, which accounts for the fact that matching reuses units. Each unit's conditional variance is estimated from the unit and its nearest neighbours in the same group (default 2 neighbours). The bootstrap is not valid for matching with a fixed number of neighbours.</p>": [
-                "<h4>標準誤差</h4><p>Abadie-Imbensの不均一分散に頑健な推定量で、マッチングが個体を再利用することを考慮します。各個体の条件付き分散は、その個体と、同じ群の最も近い近傍から推定します（既定は2個）。近傍の数を固定したマッチングには、ブートストラップは妥当ではありません。</p>"
-            ],
-            "<h4>Limits</h4><p>Requires all confounders to be observed and overlap. With more than a few continuous covariates the matches are far away: use the bias adjustment. The caliper is in the units of the chosen distance.</p>": [
-                "<h4>限界</h4><p>すべての交絡因子が観測されていて、オーバーラップがあることが必要です。連続の共変量が数個を超えると、マッチが遠くなるので、バイアス調整を使ってください。キャリパーは、選んだ距離の単位です。</p>"
-            ],
-            "<h3>Compare Matching and Weighting Estimators: method notes</h3>": [
-                "<h3>マッチングと重み付けの推定量の比較：手法の注記</h3>"
-            ],
-            "<h4>What it does</h4><p>Estimates the same ATE, ATT or ATC with the unadjusted difference, regression adjustment, IPW, AIPW, IPWRA, nearest-neighbour matching and entropy balancing, using the same covariates. All of them assume that the covariates contain every confounder, so agreement is reassuring about the method, not about that assumption.</p>": [
-                "<h4>何をするか</h4><p>同じATE、ATT、ATCを、調整前の差、回帰調整、IPW、AIPW、IPWRA、最近傍マッチング、エントロピーバランシングで、同じ共変量を使って推定します。どれも共変量にすべての交絡因子が含まれることを仮定するので、結果が一致していても、手法については安心できますが、その仮定については安心できません。</p>"
-            ],
-            "<h4>Reading the table</h4><ul><li>Large differences between methods point to poor overlap or a misspecified model; check the overlap and balance analyses.</li>": [
-                "<h4>表の読み方</h4><ul><li>手法の間で大きな違いがあれば、オーバーラップが悪いか、モデルが誤特定されていることを示唆します。オーバーラップとバランスの分析を確認してください。</li>"
-            ],
-            "<li>The balance columns give the largest absolute standardised difference after the weighting or matching of each method; entropy balancing is exact for the means by construction.</li>": [
-                "<li>バランスの列は、各手法の重み付けやマッチングのあとでの、標準化差の絶対値の最大です。エントロピーバランシングは、作り方から、平均が厳密に一致します。</li>"
-            ],
-            "<li>A method that fails (for example entropy balancing when the target moments cannot be reached) is reported in the notes and the others still run.</li></ul>": [
-                "<li>失敗した手法（例：目標のモーメントに届かないエントロピーバランシング）は注記に報告され、ほかの手法は実行されます。</li></ul>"
-            ],
-            "<h4>Limits</h4><p>Standard errors come from each method (M-estimation for the weighting estimators, Abadie-Imbens for matching) and are not comparable in size when the methods use different parts of the sample. Sampling weights and clusters are not available here; use the individual analyses.</p>": [
-                "<h4>限界</h4><p>標準誤差は各手法のもの（重み付けの推定量はM推定、マッチングはAbadie-Imbens）で、手法ごとに標本の使う部分が違うと、大きさを比べられません。標本の重みとクラスターはここでは使えません。個別の分析を使ってください。</p>"
-            ],
-            "<h3>Sensitivity to Unobserved Confounding: method notes</h3>": [
-                "<h3>観測されない交絡への感度：手法の注記</h3>"
-            ],
-            "<h4>E-value</h4><p>VanderWeele and Ding (2017): the minimum strength of association, on the risk-ratio scale, that an unmeasured confounder would need with both treatment and outcome to explain the estimate away. It is reported for the estimate and for the confidence limit closest to the null (1 if the interval includes the null). A standardised mean difference d is converted by RR = exp(0.91 d); odds and hazard ratios of common outcomes are converted by their usual approximations. An E-value is not a probability and has no threshold; judge it against the confounders you can think of.</p>": [
-                "<h4>E値</h4><p>VanderWeele and Ding (2017)：観測されない交絡因子が、推定値を打ち消すために、処置と結果変数の両方との間に持つ必要がある、リスク比の尺度での最小の関連の強さです。推定値と、帰無に最も近い信頼限界（区間が帰無値を含むときは1）について報告します。標準化平均差dは、RR = exp(0.91 d)で換算し、よくある結果変数のオッズ比とハザード比は、通常の近似で換算します。E値は確率ではなく、閾値もありません。思いつく交絡因子と照らして判断してください。</p>"
-            ],
-            "<h4>Rosenbaum bounds</h4><p>For matched pairs, hidden bias is measured by Gamma, the factor by which two matched units may differ in their odds of treatment. For each Gamma the table gives the lower and upper bound of the one-sided p-value of the sign test (exact) and of the Wilcoxon signed-rank test (normal approximation). The result is considered sensitive at the Gamma where the upper bound crosses 0.05. The pairs come from one-to-one (or k) nearest-neighbour matching of the treated (ATT) without replacement restrictions; controls used more than once make the pairs dependent, which the bounds ignore.</p>": [
-                "<h4>Rosenbaum境界</h4><p>マッチしたペアでは、隠れたバイアスをGammaで測ります。マッチした2個体が、処置を受けるオッズでどれだけ違いうるかの倍率です。各Gammaについて、符号検定（正確）とWilcoxonの符号つき順位検定（正規近似）の片側p値の下限と上限を表に示します。上限が0.05を超えるGammaで、結果は感度があるとみなします。ペアは、処置群（ATT）の1対1（またはk個）の最近傍マッチングで作ります（復元の制限はなし）。対照が複数回使われると、ペアが従属になりますが、境界はそれを無視します。</p>"
-            ],
-            "<h4>Limits</h4><p>Both tools assume the measured covariates are properly handled; they say how fragile the result is, not whether it is wrong.</p>": [
-                "<h4>限界</h4><p>どちらの方法も、測定された共変量が適切に扱われていることを仮定します。結果がどれだけ脆いかは分かりますが、誤っているかどうかは分かりません。</p>"
-            ],
-            "Dataset": [
-                "データセット"
-            ],
-            "Field": [
-                "項目"
-            ],
-            "Set to": [
-                "設定値"
-            ],
             "Treatment": [
                 "処置"
             ],
             "Moments": [
                 "モーメント"
             ],
-            "<p><i>Open the sample data from File &gt; Open &gt; Data Library &gt; Matching and Weighting Family; the library lists each data set by the bold name below.</i></p>": [
-                "<p><i>サンプルデータは、ファイル ＞ 開く ＞ データライブラリ ＞ Matching and Weighting Family から開きます。ライブラリでは、各データセットが下の太字の名前で並んでいます。</i></p>"
+            "%s%% Confidence Interval": [
+                "%s%% 信頼区間"
+            ],
+            "Matching with replacement on %s distance, %d nearest neighbour(s) with ties included, with bias adjustment. Abadie-Imbens heteroskedasticity-consistent standard error using %d neighbours for the conditional variances. Normal-based intervals. The ATC is obtained by exchanging the groups.": [
+                "%s距離による復元抽出マッチング。%d近傍（同順位を含む）、バイアス調整あり。条件付き分散には%d近傍を用いた、Abadie-Imbensの不均一分散に頑健な標準誤差。正規近似に基づく区間。ATCはグループを入れ替えて求める。"
+            ],
+            "Matching with replacement on %s distance, %d nearest neighbour(s) with ties included. Abadie-Imbens heteroskedasticity-consistent standard error using %d neighbours for the conditional variances. Normal-based intervals. The ATC is obtained by exchanging the groups.": [
+                "%s距離による復元抽出マッチング。%d近傍（同順位を含む）。条件付き分散には%d近傍を用いた、Abadie-Imbensの不均一分散に頑健な標準誤差。正規近似に基づく区間。ATCはグループを入れ替えて求める。"
+            ],
+            "One-sided tests of a negative effect among the treated. Gamma is the factor by which unobserved confounding could change the odds of treatment between two matched units. The upper bound is the worst case; at Gamma = 1 both bounds equal the usual p-value.": [
+                "処置群における負の効果の片側検定。Gammaは、マッチした2つの単位の間で、観測されない交絡が処置のオッズを変えうる倍率。上限は最悪の場合で、Gamma = 1では両方の限界が通常のp値に等しい。"
+            ],
+            "One-sided tests of a positive effect among the treated. Gamma is the factor by which unobserved confounding could change the odds of treatment between two matched units. The upper bound is the worst case; at Gamma = 1 both bounds equal the usual p-value.": [
+                "処置群における正の効果の片側検定。Gammaは、マッチした2つの単位の間で、観測されない交絡が処置のオッズを変えうる倍率。上限は最悪の場合で、Gamma = 1では両方の限界が通常のp値に等しい。"
+            ],
+            "Standard errors are M-estimation (sandwich) standard errors that include the estimation of the propensity score and the outcome regressions. Normal-based intervals. ATE: effect on the whole sample; ATT: on the treated; ATC: on the controls.": [
+                "標準誤差は、傾向スコアと結果の回帰の推定を含むM推定（サンドイッチ）標準誤差。正規近似に基づく区間。ATE：標本全体への効果、ATT：処置群への効果、ATC：対照群への効果。"
+            ],
+            "Standard errors are M-estimation (sandwich) standard errors, clustered, that include the estimation of the propensity score and the outcome regressions. Normal-based intervals. ATE: effect on the whole sample; ATT: on the treated; ATC: on the controls.": [
+                "標準誤差は、傾向スコアと結果の回帰の推定を含むM推定（サンドイッチ）標準誤差で、クラスターを考慮している。正規近似に基づく区間。ATE：標本全体への効果、ATT：処置群への効果、ATC：対照群への効果。"
+            ],
+            "Standardised difference = difference in means divided by %s in the unadjusted sample (binary variables: difference in proportions). Variance ratio = treated / control. KS = largest distance between the two distribution functions.": [
+                "標準化差 = 平均の差を、未調整の標本における%sで割った値（2値変数は割合の差）。分散比 = 処置群 / 対照群。KS = 2つの分布関数の最大距離。"
+            ],
+            "Standardised difference = difference in means divided by %s in the unadjusted sample. Variance ratio = treated / control. KS = largest distance between the two distribution functions.": [
+                "標準化差 = 平均の差を、未調整の標本における%sで割った値。分散比 = 処置群 / 対照群。KS = 2つの分布関数の最大距離。"
+            ],
+            "The E-value is the smallest association, on the risk-ratio scale, that an unmeasured confounder would need with both the treatment and the outcome (beyond the measured covariates) to explain the estimate away.": [
+                "E値は、測定された共変量のほかに、観測されない交絡因子が処置と結果の両方とどの程度強く関連すれば推定値を説明し尽くせるかを示す、リスク比尺度での最小の関連の強さです。"
+            ],
+            "The E-value is the smallest association, on the risk-ratio scale, that an unmeasured confounder would need with both the treatment and the outcome (beyond the measured covariates) to explain the estimate away. A standardised mean difference d is converted to a risk ratio by exp(0.91 d), an approximation that holds best for common outcomes.": [
+                "E値は、測定された共変量のほかに、観測されない交絡因子が処置と結果の両方とどの程度強く関連すれば推定値を説明し尽くせるかを示す、リスク比尺度での最小の関連の強さです。標準化平均差dは exp(0.91 d) でリスク比に換算します。この近似は、よくある結果で最もよく成り立ちます。"
+            ],
+            "The E-value is the smallest association, on the risk-ratio scale, that an unmeasured confounder would need with both the treatment and the outcome (beyond the measured covariates) to explain the estimate away. A standardised mean difference d is converted to a risk ratio by exp(0.91 d), an approximation that holds best for common outcomes. The confidence interval includes the null, so the E-value of the limit is 1: the result is already compatible with no effect.": [
+                "E値は、測定された共変量のほかに、観測されない交絡因子が処置と結果の両方とどの程度強く関連すれば推定値を説明し尽くせるかを示す、リスク比尺度での最小の関連の強さです。標準化平均差dは exp(0.91 d) でリスク比に換算します。この近似は、よくある結果で最もよく成り立ちます。信頼区間が帰無値を含むため、限界のE値は1です。結果はすでに効果なしと矛盾しません。"
+            ],
+            "The E-value is the smallest association, on the risk-ratio scale, that an unmeasured confounder would need with both the treatment and the outcome (beyond the measured covariates) to explain the estimate away. The confidence interval includes the null, so the E-value of the limit is 1: the result is already compatible with no effect.": [
+                "E値は、測定された共変量のほかに、観測されない交絡因子が処置と結果の両方とどの程度強く関連すれば推定値を説明し尽くせるかを示す、リスク比尺度での最小の関連の強さです。信頼区間が帰無値を含むため、限界のE値は1です。結果はすでに効果なしと矛盾しません。"
+            ],
+            "The E-value is the smallest association, on the risk-ratio scale, that an unmeasured confounder would need with both the treatment and the outcome (beyond the measured covariates) to explain the estimate away. The ratio is converted to an approximate risk ratio for a common outcome.": [
+                "E値は、測定された共変量のほかに、観測されない交絡因子が処置と結果の両方とどの程度強く関連すれば推定値を説明し尽くせるかを示す、リスク比尺度での最小の関連の強さです。比は、よくある結果に対する近似的なリスク比に換算しています。"
+            ],
+            "The E-value is the smallest association, on the risk-ratio scale, that an unmeasured confounder would need with both the treatment and the outcome (beyond the measured covariates) to explain the estimate away. The ratio is converted to an approximate risk ratio for a common outcome. The confidence interval includes the null, so the E-value of the limit is 1: the result is already compatible with no effect.": [
+                "E値は、測定された共変量のほかに、観測されない交絡因子が処置と結果の両方とどの程度強く関連すれば推定値を説明し尽くせるかを示す、リスク比尺度での最小の関連の強さです。比は、よくある結果に対する近似的なリスク比に換算しています。信頼区間が帰無値を含むため、限界のE値は1です。結果はすでに効果なしと矛盾しません。"
+            ],
+            "Weighted difference in means after balancing %d moment(s) of the covariates (%s balancing conditions). Standard errors are M-estimation (sandwich) standard errors that include the estimation of the balancing weights. Normal-based intervals.": [
+                "バランスさせた共変量の%d個のモーメント（%s個のバランス条件）の後の加重平均差。標準誤差は、バランス用の重みの推定を含むM推定（サンドイッチ）標準誤差。正規近似に基づく区間。"
+            ],
+            "Weighted difference in means after balancing %d moment(s) of the covariates (%s balancing conditions). Standard errors are M-estimation (sandwich) standard errors, clustered, that include the estimation of the balancing weights. Normal-based intervals.": [
+                "バランスさせた共変量の%d個のモーメント（%s個のバランス条件）の後の加重平均差。標準誤差は、バランス用の重みの推定を含むM推定（サンドイッチ）標準誤差で、クラスターを考慮している。正規近似に基づく区間。"
             ]
         }
     }

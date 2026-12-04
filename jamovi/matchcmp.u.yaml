@@ -32,7 +32,7 @@ children:
                   isTarget: true
                   height: small
     - type: CollapseBox
-      label: Estimand and estimators
+      label: Estimand and Estimators
       collapsed: true
       children:
           - type: ComboBox
@@ -58,7 +58,7 @@ children:
             label: Confidence level (%)
             format: number
     - type: CollapseBox
-      label: Matching and balancing options
+      label: Matching and Balancing Options
       collapsed: true
       children:
           - type: TextBox
@@ -75,13 +75,3 @@ children:
       children:
           - type: CheckBox
             name: plot
-    - type: CollapseBox
-      label: Output
-      collapsed: true
-      children:
-          - type: CheckBox
-            name: showHelp
-            label: Method notes
-          - type: CheckBox
-            name: showGuide
-            label: Data and setup guide

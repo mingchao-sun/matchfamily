@@ -16,9 +16,7 @@ ebalOptions <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
             level = 95,
             showPom = FALSE,
             showWeights = TRUE,
-            showBalance = TRUE,
-            showHelp = FALSE,
-            showGuide = FALSE, ...) {
+            showBalance = TRUE, ...) {
 
             super$initialize(
                 package="matchfamily",
@@ -95,14 +93,6 @@ ebalOptions <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
                 "showBalance",
                 showBalance,
                 default=TRUE)
-            private$..showHelp <- jmvcore::OptionBool$new(
-                "showHelp",
-                showHelp,
-                default=FALSE)
-            private$..showGuide <- jmvcore::OptionBool$new(
-                "showGuide",
-                showGuide,
-                default=FALSE)
 
             self$.addOption(private$..outcome)
             self$.addOption(private$..treat)
@@ -115,8 +105,6 @@ ebalOptions <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
             self$.addOption(private$..showPom)
             self$.addOption(private$..showWeights)
             self$.addOption(private$..showBalance)
-            self$.addOption(private$..showHelp)
-            self$.addOption(private$..showGuide)
         }),
     active = list(
         outcome = function() private$..outcome$value,
@@ -129,9 +117,7 @@ ebalOptions <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
         level = function() private$..level$value,
         showPom = function() private$..showPom$value,
         showWeights = function() private$..showWeights$value,
-        showBalance = function() private$..showBalance$value,
-        showHelp = function() private$..showHelp$value,
-        showGuide = function() private$..showGuide$value),
+        showBalance = function() private$..showBalance$value),
     private = list(
         ..outcome = NA,
         ..treat = NA,
@@ -143,17 +129,13 @@ ebalOptions <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
         ..level = NA,
         ..showPom = NA,
         ..showWeights = NA,
-        ..showBalance = NA,
-        ..showHelp = NA,
-        ..showGuide = NA)
+        ..showBalance = NA)
 )
 
 ebalResults <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
     "ebalResults",
     inherit = jmvcore::Group,
     active = list(
-        guide = function() private$.items[["guide"]],
-        helpText = function() private$.items[["helpText"]],
         notes = function() private$.items[["notes"]],
         effects = function() private$.items[["effects"]],
         pom = function() private$.items[["pom"]],
@@ -170,19 +152,9 @@ ebalResults <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
                     "hainmueller2012"))
             self$add(jmvcore::Html$new(
                 options=options,
-                name="guide",
-                title="Data and setup guide",
-                visible="(showGuide)"))
-            self$add(jmvcore::Html$new(
-                options=options,
-                name="helpText",
-                title="Method notes",
-                visible="(showHelp)"))
-            self$add(jmvcore::Html$new(
-                options=options,
                 name="notes",
                 title="Notes",
-                visible=TRUE))
+                visible=FALSE))
             self$add(jmvcore::Table$new(
                 options=options,
                 name="effects",
@@ -221,11 +193,11 @@ ebalResults <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
                         `format`="zto,pvalue"),
                     list(
                         `name`="lo", 
-                        `title`="CI lower", 
+                        `title`="Lower", 
                         `type`="number"),
                     list(
                         `name`="hi", 
-                        `title`="CI upper", 
+                        `title`="Upper", 
                         `type`="number"))))
             self$add(jmvcore::Table$new(
                 options=options,
@@ -395,12 +367,8 @@ ebalBase <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
 #' @param showPom .
 #' @param showWeights .
 #' @param showBalance .
-#' @param showHelp .
-#' @param showGuide .
 #' @return A results object containing:
 #' \tabular{llllll}{
-#'   \code{results$guide} \tab \tab \tab \tab \tab a html \cr
-#'   \code{results$helpText} \tab \tab \tab \tab \tab a html \cr
 #'   \code{results$notes} \tab \tab \tab \tab \tab a html \cr
 #'   \code{results$effects} \tab \tab \tab \tab \tab a table \cr
 #'   \code{results$pom} \tab \tab \tab \tab \tab a table \cr
@@ -427,9 +395,7 @@ ebal <- function(
     level = 95,
     showPom = FALSE,
     showWeights = TRUE,
-    showBalance = TRUE,
-    showHelp = FALSE,
-    showGuide = FALSE) {
+    showBalance = TRUE) {
 
     if ( ! requireNamespace("jmvcore", quietly=TRUE))
         stop("ebal requires jmvcore to be installed (restart may be required)")
@@ -460,9 +426,7 @@ ebal <- function(
         level = level,
         showPom = showPom,
         showWeights = showWeights,
-        showBalance = showBalance,
-        showHelp = showHelp,
-        showGuide = showGuide)
+        showBalance = showBalance)
 
     analysis <- ebalClass$new(
         options = options,

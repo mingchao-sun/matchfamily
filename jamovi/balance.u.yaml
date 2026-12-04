@@ -24,7 +24,7 @@ children:
                   isTarget: true
                   height: small
           - type: TargetLayoutBox
-            label: Sampling weights
+            label: Sampling Weights
             children:
                 - type: VariablesListBox
                   name: weights
@@ -32,7 +32,7 @@ children:
                   height: small
                   maxItemCount: 1
           - type: TargetLayoutBox
-            label: Weights variable (for 'Weights from a variable')
+            label: Weights Variable
             children:
                 - type: VariablesListBox
                   name: adjW
@@ -71,13 +71,3 @@ children:
             name: showKs
           - type: CheckBox
             name: plot
-    - type: CollapseBox
-      label: Output
-      collapsed: true
-      children:
-          - type: CheckBox
-            name: showHelp
-            label: Method notes
-          - type: CheckBox
-            name: showGuide
-            label: Data and setup guide

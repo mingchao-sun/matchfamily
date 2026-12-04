@@ -25,21 +25,21 @@ children:
                   height: small
                   maxItemCount: 1
           - type: TargetLayoutBox
-            label: Covariates (propensity score)
+            label: Covariates (Propensity Score)
             children:
                 - type: VariablesListBox
                   name: covs
                   isTarget: true
                   height: small
           - type: TargetLayoutBox
-            label: Extra outcome-model covariates
+            label: Extra Outcome-Model Covariates
             children:
                 - type: VariablesListBox
                   name: extra
                   isTarget: true
                   height: small
           - type: TargetLayoutBox
-            label: Sampling weights
+            label: Sampling Weights
             children:
                 - type: VariablesListBox
                   name: weights
@@ -47,7 +47,7 @@ children:
                   height: small
                   maxItemCount: 1
           - type: TargetLayoutBox
-            label: Cluster variable
+            label: Cluster Variable
             children:
                 - type: VariablesListBox
                   name: cluster
@@ -55,7 +55,7 @@ children:
                   height: small
                   maxItemCount: 1
     - type: CollapseBox
-      label: Estimand and estimators
+      label: Estimand and Estimators
       collapsed: true
       children:
           - type: ComboBox
@@ -98,13 +98,3 @@ children:
             name: showPom
           - type: CheckBox
             name: showWeights
-    - type: CollapseBox
-      label: Output
-      collapsed: true
-      children:
-          - type: CheckBox
-            name: showHelp
-            label: Method notes
-          - type: CheckBox
-            name: showGuide
-            label: Data and setup guide

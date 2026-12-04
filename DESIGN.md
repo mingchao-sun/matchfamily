@@ -1,7 +1,7 @@
 # matchfamily 设计文档：匹配与加权家族
 
 状态：**已实现，v1.0.0（2026-11-16）**。以下为开工前的设计，与最终实现的差别见本文件末尾“实现后的差别”。模块名暂定 `matchfamily`，菜单组 `Match`，界面与帮助文档用英文。
-沿用 ivfamily、rdfamily 的做法：一个家族一个模块，每个分析配 Method notes、Data and setup guide、示例数据、NEWS、NOTICE，验证从设计阶段就带着对照。
+沿用 ivfamily、rdfamily 的做法：一个家族一个模块，每个分析配 docs/ 中的文档页（示例数据、预期结果、方法说明）、示例数据、NEWS、NOTICE，验证从设计阶段就带着对照。
 
 ## 1. 目标
 
@@ -42,7 +42,6 @@ jamovi 里一个变量只能放一个框（ivover 测试时踩过），所以设
 | 估计目标 | ATE、ATT、ATC |
 | 估计 | `wtest`：估计量（RA、IPW、AIPW、IPWRA）、权重归一化（Hajek 或 Horvitz-Thompson）；`nnmatch`：近邻数 k、距离、卡尺、偏差校正、是否纳入所有并列近邻（默认与 teffects 一致）；`ebal`：平衡的矩阶数 |
 | 推断 | 标准误类型（解析、聚类）、可选自助法（重复次数、种子）、置信水平 |
-| Output（末尾折叠） | Method notes、Data and setup guide |
 
 要求：每个选项组默认折叠；错误提示指出具体原因（处理变量不是 0/1、某一组没有观测、完全分离、重叠不足、极端权重）；
 缺失值删除并计数；每个分析在重叠严重不足时给出警告而不是静默估计。

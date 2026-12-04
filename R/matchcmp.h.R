@@ -22,9 +22,7 @@ matchcmpOptions <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
             biasadj = TRUE,
             moments = "m1",
             level = 95,
-            plot = TRUE,
-            showHelp = FALSE,
-            showGuide = FALSE, ...) {
+            plot = TRUE, ...) {
 
             super$initialize(
                 package="matchfamily",
@@ -126,14 +124,6 @@ matchcmpOptions <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
                 "plot",
                 plot,
                 default=TRUE)
-            private$..showHelp <- jmvcore::OptionBool$new(
-                "showHelp",
-                showHelp,
-                default=FALSE)
-            private$..showGuide <- jmvcore::OptionBool$new(
-                "showGuide",
-                showGuide,
-                default=FALSE)
 
             self$.addOption(private$..outcome)
             self$.addOption(private$..treat)
@@ -152,8 +142,6 @@ matchcmpOptions <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
             self$.addOption(private$..moments)
             self$.addOption(private$..level)
             self$.addOption(private$..plot)
-            self$.addOption(private$..showHelp)
-            self$.addOption(private$..showGuide)
         }),
     active = list(
         outcome = function() private$..outcome$value,
@@ -172,9 +160,7 @@ matchcmpOptions <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
         biasadj = function() private$..biasadj$value,
         moments = function() private$..moments$value,
         level = function() private$..level$value,
-        plot = function() private$..plot$value,
-        showHelp = function() private$..showHelp$value,
-        showGuide = function() private$..showGuide$value),
+        plot = function() private$..plot$value),
     private = list(
         ..outcome = NA,
         ..treat = NA,
@@ -192,17 +178,13 @@ matchcmpOptions <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
         ..biasadj = NA,
         ..moments = NA,
         ..level = NA,
-        ..plot = NA,
-        ..showHelp = NA,
-        ..showGuide = NA)
+        ..plot = NA)
 )
 
 matchcmpResults <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
     "matchcmpResults",
     inherit = jmvcore::Group,
     active = list(
-        guide = function() private$.items[["guide"]],
-        helpText = function() private$.items[["helpText"]],
         notes = function() private$.items[["notes"]],
         est = function() private$.items[["est"]],
         forest = function() private$.items[["forest"]]),
@@ -217,19 +199,9 @@ matchcmpResults <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
                     "imbensrubin2015"))
             self$add(jmvcore::Html$new(
                 options=options,
-                name="guide",
-                title="Data and setup guide",
-                visible="(showGuide)"))
-            self$add(jmvcore::Html$new(
-                options=options,
-                name="helpText",
-                title="Method notes",
-                visible="(showHelp)"))
-            self$add(jmvcore::Html$new(
-                options=options,
                 name="notes",
                 title="Notes",
-                visible=TRUE))
+                visible=FALSE))
             self$add(jmvcore::Table$new(
                 options=options,
                 name="est",
@@ -276,11 +248,11 @@ matchcmpResults <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
                         `format`="zto,pvalue"),
                     list(
                         `name`="lo", 
-                        `title`="CI lower", 
+                        `title`="Lower", 
                         `type`="number"),
                     list(
                         `name`="hi", 
-                        `title`="CI upper", 
+                        `title`="Upper", 
                         `type`="number"),
                     list(
                         `name`="smd", 
@@ -360,12 +332,8 @@ matchcmpBase <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
 #' @param moments .
 #' @param level .
 #' @param plot .
-#' @param showHelp .
-#' @param showGuide .
 #' @return A results object containing:
 #' \tabular{llllll}{
-#'   \code{results$guide} \tab \tab \tab \tab \tab a html \cr
-#'   \code{results$helpText} \tab \tab \tab \tab \tab a html \cr
 #'   \code{results$notes} \tab \tab \tab \tab \tab a html \cr
 #'   \code{results$est} \tab \tab \tab \tab \tab a table \cr
 #'   \code{results$forest} \tab \tab \tab \tab \tab an image \cr
@@ -396,9 +364,7 @@ matchcmp <- function(
     biasadj = TRUE,
     moments = "m1",
     level = 95,
-    plot = TRUE,
-    showHelp = FALSE,
-    showGuide = FALSE) {
+    plot = TRUE) {
 
     if ( ! requireNamespace("jmvcore", quietly=TRUE))
         stop("matchcmp requires jmvcore to be installed (restart may be required)")
@@ -431,9 +397,7 @@ matchcmp <- function(
         biasadj = biasadj,
         moments = moments,
         level = level,
-        plot = plot,
-        showHelp = showHelp,
-        showGuide = showGuide)
+        plot = plot)
 
     analysis <- matchcmpClass$new(
         options = options,

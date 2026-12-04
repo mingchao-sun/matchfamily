@@ -19,9 +19,7 @@ nnmatchOptions <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
             varNn = 2,
             level = 95,
             showMatches = TRUE,
-            showBalance = TRUE,
-            showHelp = FALSE,
-            showGuide = FALSE, ...) {
+            showBalance = TRUE, ...) {
 
             super$initialize(
                 package="matchfamily",
@@ -121,14 +119,6 @@ nnmatchOptions <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
                 "showBalance",
                 showBalance,
                 default=TRUE)
-            private$..showHelp <- jmvcore::OptionBool$new(
-                "showHelp",
-                showHelp,
-                default=FALSE)
-            private$..showGuide <- jmvcore::OptionBool$new(
-                "showGuide",
-                showGuide,
-                default=FALSE)
 
             self$.addOption(private$..outcome)
             self$.addOption(private$..treat)
@@ -144,8 +134,6 @@ nnmatchOptions <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
             self$.addOption(private$..level)
             self$.addOption(private$..showMatches)
             self$.addOption(private$..showBalance)
-            self$.addOption(private$..showHelp)
-            self$.addOption(private$..showGuide)
         }),
     active = list(
         outcome = function() private$..outcome$value,
@@ -161,9 +149,7 @@ nnmatchOptions <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
         varNn = function() private$..varNn$value,
         level = function() private$..level$value,
         showMatches = function() private$..showMatches$value,
-        showBalance = function() private$..showBalance$value,
-        showHelp = function() private$..showHelp$value,
-        showGuide = function() private$..showGuide$value),
+        showBalance = function() private$..showBalance$value),
     private = list(
         ..outcome = NA,
         ..treat = NA,
@@ -178,17 +164,13 @@ nnmatchOptions <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
         ..varNn = NA,
         ..level = NA,
         ..showMatches = NA,
-        ..showBalance = NA,
-        ..showHelp = NA,
-        ..showGuide = NA)
+        ..showBalance = NA)
 )
 
 nnmatchResults <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
     "nnmatchResults",
     inherit = jmvcore::Group,
     active = list(
-        guide = function() private$.items[["guide"]],
-        helpText = function() private$.items[["helpText"]],
         notes = function() private$.items[["notes"]],
         effects = function() private$.items[["effects"]],
         summary = function() private$.items[["summary"]],
@@ -206,19 +188,9 @@ nnmatchResults <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
                     "abadieimbens2011"))
             self$add(jmvcore::Html$new(
                 options=options,
-                name="guide",
-                title="Data and setup guide",
-                visible="(showGuide)"))
-            self$add(jmvcore::Html$new(
-                options=options,
-                name="helpText",
-                title="Method notes",
-                visible="(showHelp)"))
-            self$add(jmvcore::Html$new(
-                options=options,
                 name="notes",
                 title="Notes",
-                visible=TRUE))
+                visible=FALSE))
             self$add(jmvcore::Table$new(
                 options=options,
                 name="effects",
@@ -261,11 +233,11 @@ nnmatchResults <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
                         `format`="zto,pvalue"),
                     list(
                         `name`="lo", 
-                        `title`="CI lower", 
+                        `title`="Lower", 
                         `type`="number"),
                     list(
                         `name`="hi", 
-                        `title`="CI upper", 
+                        `title`="Upper", 
                         `type`="number"))))
             self$add(jmvcore::Table$new(
                 options=options,
@@ -448,12 +420,8 @@ nnmatchBase <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
 #' @param level .
 #' @param showMatches .
 #' @param showBalance .
-#' @param showHelp .
-#' @param showGuide .
 #' @return A results object containing:
 #' \tabular{llllll}{
-#'   \code{results$guide} \tab \tab \tab \tab \tab a html \cr
-#'   \code{results$helpText} \tab \tab \tab \tab \tab a html \cr
 #'   \code{results$notes} \tab \tab \tab \tab \tab a html \cr
 #'   \code{results$effects} \tab \tab \tab \tab \tab a table \cr
 #'   \code{results$summary} \tab \tab \tab \tab \tab a table \cr
@@ -483,9 +451,7 @@ nnmatch <- function(
     varNn = 2,
     level = 95,
     showMatches = TRUE,
-    showBalance = TRUE,
-    showHelp = FALSE,
-    showGuide = FALSE) {
+    showBalance = TRUE) {
 
     if ( ! requireNamespace("jmvcore", quietly=TRUE))
         stop("nnmatch requires jmvcore to be installed (restart may be required)")
@@ -519,9 +485,7 @@ nnmatch <- function(
         varNn = varNn,
         level = level,
         showMatches = showMatches,
-        showBalance = showBalance,
-        showHelp = showHelp,
-        showGuide = showGuide)
+        showBalance = showBalance)
 
     analysis <- nnmatchClass$new(
         options = options,

@@ -5,10 +5,34 @@ mf_fmt <- function(x, d = 3) formatC(x, format = "f", digits = d, drop0trailing 
 # Turn engine errors into readable jamovi messages.
 mf_guard <- function(expr) tryCatch(expr, error = function(e) jmvcore::reject(conditionMessage(e)))
 
-mf_show_text <- function(results, opts, key) {
-    if (isTRUE(opts$showGuide)) results$guide$setContent(mf_guide_html(key))
-    if (isTRUE(opts$showHelp)) results$helpText$setContent(mf_notes_html(key))
+# Empty-state prompt: shown while the analysis is not set up, hidden afterwards.
+mf_prompt <- function(self, text = NULL) {
+    nt <- self$results$notes
+    if (is.null(text)) nt$setVisible(FALSE) else { nt$setContent(text); nt$setVisible(TRUE) }
 }
+
+# Messages about the state of the results (dropped rows, failed estimates, choices made for the user) are jmvcore Notices at the top of
+# the results. info and warn are character vectors of whole sentences; the warnings come first.
+mf_notify <- function(self, info = character(0), warn = character(0)) {
+    items <- c(lapply(seq_along(warn), function(i) list(name = paste0(".warn", i), type = jmvcore::NoticeType$WARNING, text = warn[i])),
+               lapply(seq_along(info), function(i) list(name = paste0(".info", i), type = jmvcore::NoticeType$INFO, text = info[i])))
+    for (it in rev(items))
+        self$results$insert(1, jmvcore::Notice$new(self$options, name = it$name, type = it$type, content = it$text))
+    invisible(NULL)
+}
+
+# Super-title "95% Confidence Interval" over the two interval columns of a table.
+mf_ci_titles <- function(tbl, level, lo = "lo", hi = "hi") {
+    st <- sprintf(xl("%s%% Confidence Interval"), mf_fmt(level, 1))
+    for (cn in c(lo, hi)) tbl$getColumn(cn)$setSuperTitle(st)
+    invisible(NULL)
+}
+
+# Fill a row that was declared in .init(); missing (NA/NaN) cells stay empty instead of printing "NaN".
+mf_set <- function(tbl, key, values) tbl$setRow(rowKey = key, values = nonan(values))
+
+# Labels of the estimands.
+mf_elab <- function() c(ate = "ATE", att = "ATT", atc = "ATC", ato = xl("ATO (overlap)"))
 
 # Estimation sample after the optional trimming on the propensity score. Returns the prepared data restricted to
 # the retained observations, the propensity score fitted on all observations and the number trimmed in each group.

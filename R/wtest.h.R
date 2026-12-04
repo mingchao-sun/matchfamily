@@ -23,9 +23,7 @@ wtestOptions <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
             trimHi = 0.95,
             level = 95,
             showPom = FALSE,
-            showWeights = TRUE,
-            showHelp = FALSE,
-            showGuide = FALSE, ...) {
+            showWeights = TRUE, ...) {
 
             super$initialize(
                 package="matchfamily",
@@ -145,14 +143,6 @@ wtestOptions <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
                 "showWeights",
                 showWeights,
                 default=TRUE)
-            private$..showHelp <- jmvcore::OptionBool$new(
-                "showHelp",
-                showHelp,
-                default=FALSE)
-            private$..showGuide <- jmvcore::OptionBool$new(
-                "showGuide",
-                showGuide,
-                default=FALSE)
 
             self$.addOption(private$..outcome)
             self$.addOption(private$..treat)
@@ -172,8 +162,6 @@ wtestOptions <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
             self$.addOption(private$..level)
             self$.addOption(private$..showPom)
             self$.addOption(private$..showWeights)
-            self$.addOption(private$..showHelp)
-            self$.addOption(private$..showGuide)
         }),
     active = list(
         outcome = function() private$..outcome$value,
@@ -193,9 +181,7 @@ wtestOptions <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
         trimHi = function() private$..trimHi$value,
         level = function() private$..level$value,
         showPom = function() private$..showPom$value,
-        showWeights = function() private$..showWeights$value,
-        showHelp = function() private$..showHelp$value,
-        showGuide = function() private$..showGuide$value),
+        showWeights = function() private$..showWeights$value),
     private = list(
         ..outcome = NA,
         ..treat = NA,
@@ -214,17 +200,13 @@ wtestOptions <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
         ..trimHi = NA,
         ..level = NA,
         ..showPom = NA,
-        ..showWeights = NA,
-        ..showHelp = NA,
-        ..showGuide = NA)
+        ..showWeights = NA)
 )
 
 wtestResults <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
     "wtestResults",
     inherit = jmvcore::Group,
     active = list(
-        guide = function() private$.items[["guide"]],
-        helpText = function() private$.items[["helpText"]],
         notes = function() private$.items[["notes"]],
         effects = function() private$.items[["effects"]],
         pom = function() private$.items[["pom"]],
@@ -243,19 +225,9 @@ wtestResults <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
                     "imbensrubin2015"))
             self$add(jmvcore::Html$new(
                 options=options,
-                name="guide",
-                title="Data and setup guide",
-                visible="(showGuide)"))
-            self$add(jmvcore::Html$new(
-                options=options,
-                name="helpText",
-                title="Method notes",
-                visible="(showHelp)"))
-            self$add(jmvcore::Html$new(
-                options=options,
                 name="notes",
                 title="Notes",
-                visible=TRUE))
+                visible=FALSE))
             self$add(jmvcore::Table$new(
                 options=options,
                 name="effects",
@@ -306,11 +278,11 @@ wtestResults <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
                         `format`="zto,pvalue"),
                     list(
                         `name`="lo", 
-                        `title`="CI lower", 
+                        `title`="Lower", 
                         `type`="number"),
                     list(
                         `name`="hi", 
-                        `title`="CI upper", 
+                        `title`="Upper", 
                         `type`="number"))))
             self$add(jmvcore::Table$new(
                 options=options,
@@ -445,12 +417,8 @@ wtestBase <- if (requireNamespace("jmvcore", quietly=TRUE)) R6::R6Class(
 #' @param level .
 #' @param showPom .
 #' @param showWeights .
-#' @param showHelp .
-#' @param showGuide .
 #' @return A results object containing:
 #' \tabular{llllll}{
-#'   \code{results$guide} \tab \tab \tab \tab \tab a html \cr
-#'   \code{results$helpText} \tab \tab \tab \tab \tab a html \cr
 #'   \code{results$notes} \tab \tab \tab \tab \tab a html \cr
 #'   \code{results$effects} \tab \tab \tab \tab \tab a table \cr
 #'   \code{results$pom} \tab \tab \tab \tab \tab a table \cr
@@ -483,9 +451,7 @@ wtest <- function(
     trimHi = 0.95,
     level = 95,
     showPom = FALSE,
-    showWeights = TRUE,
-    showHelp = FALSE,
-    showGuide = FALSE) {
+    showWeights = TRUE) {
 
     if ( ! requireNamespace("jmvcore", quietly=TRUE))
         stop("wtest requires jmvcore to be installed (restart may be required)")
@@ -525,9 +491,7 @@ wtest <- function(
         trimHi = trimHi,
         level = level,
         showPom = showPom,
-        showWeights = showWeights,
-        showHelp = showHelp,
-        showGuide = showGuide)
+        showWeights = showWeights)
 
     analysis <- wtestClass$new(
         options = options,

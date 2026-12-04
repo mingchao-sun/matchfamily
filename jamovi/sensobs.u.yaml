@@ -32,7 +32,7 @@ children:
                   isTarget: true
                   height: small
     - type: CollapseBox
-      label: Effect to assess
+      label: Effect to Assess
       collapsed: false
       children:
           - type: ComboBox
@@ -46,7 +46,7 @@ children:
             label: Confidence level (%)
             format: number
     - type: CollapseBox
-      label: Manual input
+      label: Manual Input
       collapsed: true
       children:
           - type: ComboBox
@@ -67,7 +67,7 @@ children:
             format: number
             enable: (mode:manual)
     - type: CollapseBox
-      label: Rosenbaum bounds
+      label: Rosenbaum Bounds
       collapsed: true
       children:
           - type: CheckBox
@@ -86,13 +86,3 @@ children:
             format: number
           - type: CheckBox
             name: plot
-    - type: CollapseBox
-      label: Output
-      collapsed: true
-      children:
-          - type: CheckBox
-            name: showHelp
-            label: Method notes
-          - type: CheckBox
-            name: showGuide
-            label: Data and setup guide
